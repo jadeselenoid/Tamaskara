@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 320">
+<defs><linearGradient id="bsi" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#8b8173"/><stop offset=".35" stop-color="#ded3bd"/><stop offset=".72" stop-color="#9a9183"/><stop offset="1" stop-color="#565048"/></linearGradient></defs>
+<g fill="url(#bsi)" stroke="#3a352e" stroke-width="2">
+<path d="M150 20a56 56 0 1 0 .1 0zm0 15a41 41 0 1 1-.1 0z"/>
+<g transform="translate(-40,0) rotate(-20 150 90)">
+  <path d="M150 96a20 20 0 1 0 .1 0zm0 11a9 9 0 1 1-.1 0z"/>
+  <path d="M143 120h14v110h-14z"/>
+  <path d="M157 186h26v14h-26zM157 210h19v14h-19z"/>
+</g>
+<g transform="rotate(2 150 90)">
+  <path d="M150 100a21 21 0 1 0 .1 0zm0 11a10 10 0 1 1-.1 0z"/>
+  <path d="M142 124h16v124h-16z"/>
+  <path d="M158 198h28v15h-28zM158 224h20v15h-20z"/>
+</g>
+<g transform="translate(40,0) rotate(22 150 90)">
+  <path d="M150 96a18 18 0 1 0 .1 0zm0 10a8 8 0 1 1-.1 0z"/>
+  <path d="M144 116h12v96h-12z"/>
+  <path d="M156 170h22v12h-22zM156 192h16v12h-16z"/>
+</g>
+</g>
+</svg>

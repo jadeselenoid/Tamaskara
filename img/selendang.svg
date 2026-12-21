@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300">
+<defs>
+<linearGradient id="k1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9a496"/><stop offset=".55" stop-color="#807c71"/><stop offset="1" stop-color="#5c594f"/></linearGradient>
+<linearGradient id="k2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8e8a7e"/><stop offset="1" stop-color="#4f4c44"/></linearGradient>
+</defs>
+<path d="M18 206c58-52 108 14 166-26s106-56 170-30 122 48 186 26c-6 44-40 66-94 64-82-4-120-48-182-30-56 16-96 54-158 52-46-2-74-24-88-56z" fill="url(#k2)"/>
+<path d="M24 186c56-50 104 12 160-26s102-54 164-30 118 46 180 26c-8 34-36 50-82 50-80 0-124-44-184-28-54 14-92 48-152 46-42-2-70-18-86-38z" fill="url(#k1)"/>
+<g stroke="#4a473f" stroke-width="2" fill="none" opacity=".55">
+<path d="M70 176c10 18 10 34 4 48M128 170c6 18 4 34-4 46M198 160c8 16 8 32 2 46M268 142c10 16 12 32 6 46M340 140c8 16 10 32 6 46M416 154c6 16 6 32 0 44M486 172c4 16 2 30-4 42"/>
+</g>
+<g stroke="#6d6a60" stroke-width="3" stroke-linecap="round">
+<path d="M520 190l20 16M528 180l22 14M534 168l24 12"/>
+</g>
+</svg>

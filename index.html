@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id" data-kertas="rontal" data-ukuran="m" data-mode="lembar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kidung Tamaskara</title>
+<meta name="description" content="Kidung Tamaskara, novel anggitané Vaneshia. Dibaca lembar demi lembar dari sebuah lontar.">
+<meta name="theme-color" content="#120f0c">
+<link rel="icon" href="img/stempel.svg">
+<link rel="preload" href="fonts/cormorant-garamond-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/lora-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="v-sampul" class="layar" aria-label="Sampul">
+  <img class="barang seret pelita p1" src="img/pelita.svg" alt="" draggable="false">
+  <img class="barang seret pelita p2" src="img/pelita.svg" alt="" draggable="false">
+  <img class="barang seret kendi" src="img/kendi.svg" alt="" draggable="false">
+  <img class="barang seret kunci" src="img/kunci.svg" alt="" draggable="false">
+  <img class="barang seret kantil" src="img/kantil.svg" alt="" draggable="false">
+  <img class="barang seret jembar wayang" src="img/wayang.svg" alt="" draggable="false">
+  <img class="barang seret jembar cangkir" src="img/cangkir.svg" alt="" draggable="false">
+
+  <div class="sampul-isi">
+    <div class="meja">
+      <img class="selendang" src="img/selendang.svg" alt="" aria-hidden="true" draggable="false">
+      <div class="tatakan" aria-hidden="true"><i></i><i></i></div>
+      <button class="lontar" id="bukak-lontar" aria-label="Bukak lontar, mulai membaca">
+        <span class="daun d3" aria-hidden="true"></span>
+        <span class="daun d2" aria-hidden="true"></span>
+        <span class="daun d1">
+          <span class="lubang l1" aria-hidden="true"></span>
+          <span class="lubang l2" aria-hidden="true"></span>
+          <span class="jw">&#43407;&#43446;&#43426;&#43448;&#43393;</span>
+          <span class="jdl">Kidung Tamaskara</span>
+          <span class="jdl2">Novel anggitan&eacute; Vaneshia</span>
+        </span>
+        <span class="tali t1" aria-hidden="true"></span>
+        <span class="tali t2" aria-hidden="true"></span>
+      </button>
+      <span class="dhasar" aria-hidden="true"></span>
+    </div>
+
+    <div class="secarik-wadhah">
+      <button class="secarik" id="s-bukak"><i class="lakban"></i><span>Bukak lontar</span><small>mulai dari prolog</small></button>
+      <button class="secarik s-tenger" id="s-tenger"><i class="lakban"></i><i class="pita" aria-hidden="true"></i><span>Terusake</span><small>lanjut dari tenger</small></button>
+    </div>
+
+    <div class="sampul-tombol">
+      <button class="pemain gendhing-btn" aria-label="Gendhing">
+        <span class="piringan" aria-hidden="true"><i></i></span>
+        <span class="pm-teks"><span class="pm-jdl" data-judul-gendhing>Gendhing</span><span class="pm-kahanan">Mandheg</span></span>
+      </button>
+      <button class="slip" data-buka="setelan">Setelan</button>
+    </div>
+  </div>
+</section>
+
+<section id="v-pratelan" class="layar" aria-label="Pratelan" hidden>
+  <nav class="tab-tab" aria-label="Navigasi">
+    <button class="tab" data-menyang="sampul">&lsaquo; Sampul</button>
+    <span class="tab tab-jdl">Pratelan</span>
+    <button class="tab gendhing-btn" aria-label="Gendhing"><i class="cakram"></i><span class="g-teks">Gendhing</span></button>
+    <button class="tab" data-buka="setelan">Setelan</button>
+  </nav>
+  <div class="gelaran">
+    <div class="buku">
+      <span class="jepit" aria-hidden="true"></span>
+      <h2 class="buku-jdl">Pratelan Lontar</h2>
+        <div class="buku-kolom" aria-hidden="true"><span>No.</span><span>Judul</span><span>Lawas</span></div>
+      <ol class="larik" id="larik"></ol>
+    </div>
+  </div>
+</section>
+
+<section id="v-waca" class="layar" aria-label="Lembar bacaan" hidden>
+  <nav class="tab-tab" aria-label="Navigasi">
+    <button class="tab" data-menyang="pratelan">&lsaquo; Pratelan</button>
+    <span class="tab tab-jdl" id="waca-jdl"></span>
+    <button class="tab tenger-btn" aria-pressed="false">Tenger</button>
+    <button class="tab gendhing-btn" aria-label="Gendhing"><i class="cakram"></i><span class="g-teks">Gendhing</span></button>
+    <button class="tab" data-buka="setelan">Setelan</button>
+  </nav>
+
+  <div class="barang-pinggir" aria-hidden="true">
+    <img class="barang seret bp1" src="img/pelita.svg" alt="" draggable="false">
+    <img class="barang seret bp2" src="img/kantil.svg" alt="" draggable="false">
+    <img class="barang seret bp3" src="img/kendi.svg" alt="" draggable="false">
+    <img class="barang seret bp4" src="img/kunci.svg" alt="" draggable="false">
+  </div>
+
+  <div class="rangkep" id="rangkep">
+    <div class="ngisor n1" aria-hidden="true"></div>
+    <div class="ngisor n2" aria-hidden="true"></div>
+    <article class="lembar" id="lembar" lang="id"></article>
+    <i class="pita pita-lembar" id="pita-lembar" hidden aria-hidden="true"></i>
+    </div>
+
+  <footer class="walikan">
+    <button class="wlk" id="w-mundur">&lsaquo; Wangsul</button>
+    <span class="wlk-cacah" id="w-cacah"></span>
+    <button class="wlk" id="w-maju">Lajeng &rsaquo;</button>
+  </footer>
+  <div class="garis-waca"><i id="garis-isi"></i></div>
+</section>
+
+<div class="tirai" id="tirai" hidden></div>
+<div class="jendhela" id="setelan" hidden role="dialog" aria-modal="true" aria-labelledby="set-h">
+  <div class="blangko">
+    <span class="jepit" aria-hidden="true"></span>
+    <h2 id="set-h">Setelan maca</h2>
+    <p class="cilik">Pilih satu di tiap baris.</p>
+    <div class="baris"><span>Cara maca</span>
+      <div class="pilihan" data-kunci="mode"><button data-v="lembar">Lembar</button><button data-v="gulung">Gulung</button></div></div>
+    <div class="baris"><span>Ukuran aksara</span>
+      <div class="pilihan" data-kunci="ukuran"><button data-v="s">S</button><button data-v="m">M</button><button data-v="l">L</button><button data-v="xl">XL</button></div></div>
+    <div class="baris"><span>Daun</span>
+      <div class="pilihan" data-kunci="kertas"><button data-v="rontal">Rontal</button><button data-v="wengi">Wengi</button></div></div>
+    <div class="baris"><span>Gendhing</span>
+      <div class="pilihan" data-kunci="gendhing"><button data-v="urip">Urip</button><button data-v="mati">Mati</button></div>
+      <label class="swara">Swara <input type="range" id="swara" min="0" max="100" step="5"></label></div>
+    <div class="baris baris-busak"><span>Tenger</span>
+      <button class="slip slip-cilik" id="busak-tenger">Busak kabeh tenger</button></div>
+    <button class="tombol-gedhe" id="set-tutup">Rampung</button>
+  </div>
+</div>
+
+<div class="unjuk" id="unjuk" role="status"></div>
+<audio id="gendhing" loop preload="none"></audio>
+
+<script src="lagu.js"></script>
+<script src="data/pratelan.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

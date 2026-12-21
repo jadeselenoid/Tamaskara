@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 240">
+<defs><linearGradient id="dn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3f5235"/><stop offset="1" stop-color="#1f2a1a"/></linearGradient>
+<linearGradient id="kb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fdf6e2"/><stop offset="1" stop-color="#d8c79a"/></linearGradient></defs>
+<path d="M8 214C96 206 170 176 236 122 282 84 340 58 414 40" stroke="#36452c" stroke-width="7" fill="none" stroke-linecap="round"/>
+<g fill="url(#dn)">
+<path d="M96 196c22-24 48-30 70-22-18 20-44 30-70 22z"/>
+<path d="M186 152c16-28 40-40 64-36-12 24-36 40-64 36z"/>
+<path d="M296 94c20-24 46-30 68-20-18 20-44 28-68 20z"/>
+</g>
+<g fill="url(#kb)" stroke="#c6b184" stroke-width="1.2">
+<g transform="translate(150,150)"><ellipse rx="11" ry="27" transform="rotate(-28)"/><ellipse rx="11" ry="27" transform="rotate(14)"/><ellipse rx="9" ry="22" transform="rotate(58)"/></g>
+<g transform="translate(268,106) scale(.86)"><ellipse rx="11" ry="27" transform="rotate(-36)"/><ellipse rx="11" ry="27" transform="rotate(8)"/><ellipse rx="9" ry="22" transform="rotate(52)"/></g>
+<g transform="translate(372,54) scale(.72)"><ellipse rx="11" ry="27" transform="rotate(-20)"/><ellipse rx="11" ry="27" transform="rotate(22)"/></g>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+<defs><filter id="r"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="3" seed="5" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5"/></filter></defs>
+<g filter="url(#r)">
+<circle cx="80" cy="80" r="62" fill="#8c3b2e" opacity=".92"/>
+<text x="80" y="110" font-size="86" text-anchor="middle" fill="#f0e4c8" font-family="Noto Sans Javanese, serif">&#43424;</text>
+</g>
+</svg>

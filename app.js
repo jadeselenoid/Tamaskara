@@ -283,7 +283,7 @@
         if (rb.height > 0 && rb.top > rm.bottom) batas = Math.min(batas, rb.top - 10);
       }
     }
-    var naik = Math.min(72, rs.height * 0.09);
+    var naik = Math.min(72, rs.height * 0.12);
     var geser = (rs.top + rs.height / 2) - (rm.top + rm.bottom) / 2 - naik;
     geser = Math.min(geser, batas - ri.bottom);
     if (!(geser > 1)) { isi.style.transform = 'none'; return; }

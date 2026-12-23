@@ -94,8 +94,15 @@ h1, h2, h3, h4 { font-family: var(--judul); font-weight: 600; line-height: 1.12;
 .irah h1 span:first-child::after { background: linear-gradient(270deg, transparent, var(--emas)); margin-left: -.42em; }
 .penulis { margin-top: clamp(4px, 1.2vh, 12px); font: 600 clamp(19px, 2.9vh, 28px)/1.2 var(--judul); letter-spacing: .08em; color: #eadbbb; text-shadow: 0 2px 10px #000; }
 .mlebu-lontar { width: min(100%, 980px); height: 100%; min-height: 0; display: grid; grid-template: minmax(0, 1fr) auto / minmax(0, 1fr); gap: clamp(8px, 2vh, 20px); outline-offset: -2px; }
-.papan-lontar { position: relative; display: block; min-height: 0; animation: ngambang 6s ease-in-out infinite alternate; transition: scale .4s, filter .4s; }
-.papan-lontar canvas { position: absolute; max-width: none; filter: drop-shadow(0 26px 26px #000b); }
+.papan-lontar { position: relative; display: block; min-height: 90px; animation: ngambang 6s ease-in-out infinite alternate; transition: scale .4s, filter .4s; }
+.papan-lontar canvas, .papan-lontar img { position: absolute; max-width: none; }
+.papan-lontar canvas { visibility: hidden; }
+.papan-lontar img { opacity: 0; transition: opacity .3s; }
+.papan-lontar.siap img { opacity: 1; }
+.papan-lontar.siap .cadhangan, .papan-lontar.mlaku .cadhangan { opacity: 0; }
+.papan-lontar.mlaku canvas { visibility: visible; }
+.papan-lontar.mlaku img { visibility: hidden; }
+.cadhangan { position: absolute; left: 4%; right: 4%; top: 50%; aspect-ratio: 3.1; max-height: 100%; translate: 0 -50%; transition: opacity .3s; border: 3px solid #d2a04e; border-radius: 6px; background: radial-gradient(circle at 50% 42%, #45b8ab 0 7%, #7a4f1c 7.5% 8.5%, #dba955 9% 14%, transparent 14.5%), linear-gradient(90deg, #c08d3e 0 3%, transparent 3% 97%, #c08d3e 97%), linear-gradient(transparent 72%, #d9b56c 72% 86%, #4a2212 86%), linear-gradient(#6b3418, #3b1a0c); box-shadow: 0 20px 34px #000c; }
 .mlebu-lontar:hover .papan-lontar { scale: 1.03; filter: brightness(1.14); }
 @keyframes ngambang { from { translate: 0 -5px; } to { translate: 0 6px; } }
 .sorot { position: absolute; inset: -14% -8%; background: radial-gradient(closest-side, #58d8c23d, #d9a34d24 48%, transparent); animation: ambegan 4s ease-in-out infinite alternate; }
@@ -154,7 +161,7 @@ h1, h2, h3, h4 { font-family: var(--judul); font-weight: 600; line-height: 1.12;
 .pungkas .tbl small { font: 400 13px/1.3 var(--teks); opacity: .85; }
 .tamat { font: 700 34px var(--judul); }
 
-.bingkai { position: absolute; pointer-events: none; z-index: 4; border: var(--gb) solid transparent; border-image: url(assets/images/lontar/bingkai.webp) 140 / var(--gb); filter: drop-shadow(0 3px 5px #0009); }
+.bingkai { position: absolute; pointer-events: none; z-index: 4; border: var(--gb) solid transparent; border-image: url(assets/images/lontar/bingkai.webp?v=3) 140 / var(--gb); filter: drop-shadow(0 3px 5px #0009); }
 [data-mode=lontar] .ruang { padding: 2px 18px 6px; display: grid; place-items: center; overflow: hidden; }
 .lontar { position: relative; width: var(--hw); height: var(--hh); margin: var(--tp); user-select: text; }
 .lontar.loro { width: calc(var(--hw) * 2); }
@@ -165,7 +172,7 @@ h1, h2, h3, h4 { font-family: var(--judul); font-weight: 600; line-height: 1.12;
 .hal { position: relative; flex: none; width: var(--hw); height: var(--hh); }
 .tali { display: none; }
 .loro > .tali { display: block; position: absolute; z-index: 3; left: 50%; top: 0; bottom: 0; width: 7px; margin-left: -3.500px; pointer-events: none; background: repeating-linear-gradient(-38deg, #7d1a12 0 4px, #4a0c08 4px 7px); box-shadow: 0 0 5px #0009; }
-.loro > .tali::after { content: ''; position: absolute; left: 50%; top: 50%; width: 60px; height: 60px; translate: -50% -50%; background: url(assets/images/lontar/gelang.webp) center/contain no-repeat; filter: drop-shadow(0 3px 4px #0009); }
+.loro > .tali::after { content: ''; position: absolute; left: 50%; top: 50%; width: 60px; height: 60px; translate: -50% -50%; background: url(assets/images/lontar/gelang.webp?v=3) center/contain no-repeat; filter: drop-shadow(0 3px 4px #0009); }
 .kaca { position: absolute; left: var(--px); top: var(--pt); width: var(--cw); height: var(--ch); overflow: hidden; }
 .kaca.uji { visibility: hidden; }
 .kaca .isi { width: var(--cw); height: var(--ch); column-width: var(--cw); column-gap: var(--jarak); column-fill: auto; text-align: justify; orphans: 2; widows: 2; }

@@ -45,7 +45,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/wayang.webp",
     "bab": "bab-04",
     "paragraf": 37,
-    "isi": "Tembang pati yang tak pernah diajarkan siapa pun, naik dari tenggorokannya seperti kabut dari sumur tua. Pada baris kedua, tujuh bayangan itu mulai merenggang dari tubuh pemiliknya, memanjang di lantai seperti kain basah yang ditarik. Pada baris keempat, para tumbal itu jatuh satu demi satu tanpa jeritan, kosong seperti kulit ular yang ditanggalkan. Dan pada baris keenam, tujuh bayangan itu merayap ke atas tujuh lembar kulit kerbau, dan menempel di sana, dan berhenti."
+    "isi": "Tembang pati yang tak pernah diajarkan siapa pun naik dari tenggorokannya seperti kabut dari sumur tua. Pada baris kedua, tujuh bayangan itu mulai merenggang dari tubuh pemiliknya, memanjang di lantai seperti kain basah yang ditarik. Pada baris keempat, para tumbal itu jatuh satu demi satu tanpa jeritan, kosong seperti kulit ular yang ditanggalkan. Dan pada baris keenam, tujuh bayangan itu merayap ke atas tujuh lembar kulit kerbau, dan menempel di sana, dan berhenti."
   },
   {
     "id": "mahkota_hitam",
@@ -53,7 +53,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/mahkota_hitam.webp",
     "bab": "bab-05",
     "paragraf": 30,
-    "isi": "Singgasana itu terbuat dari batu hitam, dengan dua ular perak melingkar di sandarannya. Di sampingnya, di atas bantalan beludru hitam, terletak sebuah mahkota. Bukan emas, bukan permata, melainkan serangkai batu hitam yang disusun seperti kelopak teratai terbalik, dengan lingkaran perak tipis di dasarnya. Ia tak berkilau sedikit pun, tetapi siapa pun yang menatapnya terlalu lama merasa matanya ditarik masuk ke dalam."
+    "isi": "Singgasana itu terbuat dari batu hitam, dengan dua ular perak melingkar di sandarannya. Di sampingnya, di atas bantalan beledu hitam, terletak sebuah mahkota. Bukan emas, bukan permata, melainkan serangkai batu hitam yang disusun seperti kelopak teratai terbalik, dengan lingkaran perak tipis di dasarnya. Ia tak berkilau sedikit pun, tetapi siapa pun yang menatapnya terlalu lama merasa matanya ditarik masuk ke dalam."
   },
   {
     "id": "undangan",
@@ -61,7 +61,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/undangan.webp",
     "bab": "bab-06",
     "paragraf": 79,
-    "isi": "Sehelai lontar panjang, bertinta emas, dengan tulisan para juru tulis kraton yang paling halus, dibungkus kain sutra dan diikat dengan pita merah. Isinya sopan dan tegas: Prabu Dharmakusuma Wirantaka, penguasa tanah Giriwangi dan seluruh wilayahnya, mengundang Ratu yang bertahta di Selatan untuk menghadap dan berbincang di Bale Kencana mengenai tanah kraton, pada purnama berikutnya, dengan jaminan keselamatan atas nama leluhur."
+    "isi": "Sehelai lontar panjang, bertinta emas, dengan tulisan para juru tulis keraton yang paling halus, dibungkus kain sutra dan diikat dengan pita merah. Isinya sopan dan tegas: Prabu Dharmakusuma Wirantaka, penguasa tanah Giriwangi dan seluruh wilayahnya, mengundang Ratu yang bertakhta di Selatan untuk menghadap dan berbincang di Bale Kencana mengenai tanah keraton, pada purnama berikutnya, dengan jaminan keselamatan atas nama leluhur."
   },
   {
     "id": "gelung_kunci",
@@ -77,7 +77,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/makutha.webp",
     "bab": "bab-10",
     "paragraf": 88,
-    "isi": "Resi Candrasa naik tujuh tingkat dengan pelan, membawa sebuah bantalan beludru biru tua. Di atasnya, memantulkan cahaya dari atap terbuka dengan kilau lembut yang berbeda dari emas mana pun, terletak Makutha Kancana Wukir, mahkota pusaka Giriwangi, yang hanya keluar dari Bale Pusaka satu kali dalam beberapa dasawarsa. Ia berbentuk gunung bertingkat tujuh, tiap tingkat dihiasi sulur emas dan satu butir permata kecil, dengan sebuah garuda di puncaknya."
+    "isi": "Resi Candrasa naik tujuh tingkat dengan pelan, membawa sebuah bantalan beledu biru tua. Di atasnya, memantulkan cahaya dari atap terbuka dengan kilau lembut yang berbeda dari emas mana pun, terletak Makutha Kancana Wukir, mahkota pusaka Giriwangi, yang hanya keluar dari Bale Pusaka satu kali dalam beberapa dasawarsa. Ia berbentuk gunung bertingkat tujuh, tiap tingkat dihiasi sulur emas dan satu butir permata kecil, dengan sebuah garuda di puncaknya."
   },
   {
     "id": "peti",
@@ -85,7 +85,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/peti.webp",
     "bab": "bab-11",
     "paragraf": 1,
-    "isi": "Berita itu sampai ke kraton lebih dulu daripada iring-iringannya sendiri, dibawa seorang penjaga gerbang yang berlari tanpa topi dan berteriak sebelum sempat memberi hormat. Tujuh orang berjubah hitam, bertopeng kain, memikul tujuh peti kayu jati di atas bahu mereka. Di depan mereka, menunggang seekor kuda hitam tinggi, seorang perempuan bertopeng perak dengan sanggul yang berkilau biru keperakan."
+    "isi": "Berita itu sampai ke keraton lebih dahulu daripada iring-iringannya sendiri, dibawa seorang penjaga gerbang yang berlari tanpa topi dan berteriak sebelum sempat memberi hormat. Tujuh orang berjubah hitam, bertopeng kain, memikul tujuh peti kayu jati di atas bahu mereka. Di depan mereka, seorang perempuan bertopeng perak dengan sanggul yang berkilau biru keperakan menunggang seekor kuda hitam tinggi."
   },
   {
     "id": "kendi_selatan",
@@ -93,12 +93,12 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/kendi_selatan.webp",
     "bab": "bab-13",
     "paragraf": 49,
-    "isi": "Sebuah kendi tanah liat kecil bertutup kain hitam, ditambatkan seutas benang perak. Di dalamnya, segenggam tanah kapur putih dan selembar lontar tipis, terlipat tiga, dengan stempel lilin hitam berbentuk bunga teratai terbalik.",
+    "isi": "Sebuah kendi tanah liat kecil bertutup kain hitam, ditambatkan seutas benang perak. Di dalamnya ada segenggam tanah kapur putih dan selembar lontar tipis, terlipat tiga, dengan stempel lilin hitam berbentuk bunga teratai terbalik.",
     "serat": [
       "Kepada Maisyadipa, yang duduk di Dhampar Kencana,",
       "Dua puluh pedati tiba di Karang Kidul pada pagi kesembilan. Sumur-sumur kami menampung air untuk pertama kali dalam dua tahun. Anak-anak kami makan nasi. Atas itu, selatan mengucapkan terima kasih, dan aku, yang menulis ini, mengucapkannya dengan sungguh-sungguh.",
-      "Tetapi sebuah lumbung yang dikirim sekali adalah sedekah. Sebuah lumbung yang dikirim terus-menerus adalah hak. Selatan tidak mengemis, dan tidak akan melupakan tahun-tahun ketika kraton menoleh ke arah lain.",
-      "Bila pedati berhenti sebelum musim hujan. Bila seorang tumenggung lain berani menukar cap kraton dengan perak. Bila darah selatan kembali menjadi harga di atas timbangan Giriwangi, maka tamu berikutnya yang datang ke gerbangmu tidak akan membawa peti. Ia akan membawa seluruh empat puluh sembilan wayang, dan mereka sudah tak sabar menunjukkan lakonnya.",
+      "Tetapi sebuah lumbung yang dikirim sekali adalah sedekah. Sebuah lumbung yang dikirim terus-menerus adalah hak. Selatan tidak mengemis, dan tidak akan melupakan tahun-tahun ketika keraton menoleh ke arah lain.",
+      "Bila pedati berhenti sebelum musim hujan, bila seorang tumenggung lain berani menukar cap keraton dengan perak, bila darah selatan kembali menjadi harga di atas timbangan Giriwangi, maka tamu berikutnya yang datang ke gerbangmu tidak akan membawa peti. Ia akan membawa seluruh empat puluh sembilan wayang, dan mereka sudah tak sabar menunjukkan lakonnya.",
       "Terima kasih sekali. Peringatan sekali. Aku tak akan mengulangi keduanya.",
       "Ratu di Selatan."
     ]
@@ -125,7 +125,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/kantil.webp",
     "bab": "bab-16",
     "paragraf": 4,
-    "isi": "Seorang juru kunci di Astana Gunung Seta, ketika ditanyai tentang pemeliharaan makam raja, menyebut sambil lalu bahwa setiap Kamis pagi ia menemukan setangkai bunga kantil di atas nisan Gusti Prabu, layu tetapi tertata rapi, seolah seseorang datang diam-diam pada malam hari."
+    "isi": "Seorang juru kunci di Astana Gunung Seta, ketika ditanyai tentang pemeliharaan makam raja, menyebut sambil lalu bahwa setiap Kamis pagi ia menemukan setangkai bunga kantil di atas nisan Gusti Prabu, layu, tetapi tertata rapi seolah seseorang datang diam-diam pada malam hari."
   },
   {
     "id": "serat_lahir",
@@ -133,11 +133,11 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/serat_lahir.webp",
     "bab": "bab-17",
     "paragraf": 40,
-    "isi": "Lontar itu tidak seperti lontar kraton. Daunnya lebih tua, tulisannya lebih kecil dan miring, ditulis dengan tinta yang telah menguning, dalam aksara Jawa yang indah tetapi gemetar, seperti tangan yang menulis dengan segala hati-hati yang dimilikinya dan tak sepenuhnya yakin ia berhak.",
+    "isi": "Lontar itu tidak seperti lontar keraton. Daunnya lebih tua, tulisannya lebih kecil dan miring, ditulis dengan tinta yang telah menguning, dalam aksara Jawa yang indah, tetapi gemetar, seperti tangan yang menulis dengan segala kehati-hatian yang dimilikinya dan tak sepenuhnya yakin ia berhak.",
     "serat": [
       "Serat Lahirnya Putriku, yang kutulis dengan tanganku sendiri, supaya jika kelak ia lupa, selembar daun ini akan mengingatkannya siapa ia.",
-      "Pada malam purnama bulan Kapat, di keputren Giriwangi, lahirlah seorang bayi perempuan dari rahimku, Rara Mayangsari, selir Sang Prabu Dharmakusuma Wirantaka. Sang Prabu menamainya dengan suka cita di hadapan para pendeta dan seluruh pembesar negeri: Gusti Bendoro Raden Ajeng Ardhya Prameswari. Putri mahkota Giriwangi.",
-      "Ia lahir dengan sepasang mata sehitam malam yang tak mau pergi, Para bidan saling memandang, tetapi tak seorang pun berkata. Aku tahu mengapa. Aku tahu darimana ia datang. Pada malam bulan mati, di atas sebuah batu di taman kraton, aku berlutut dan menari tanpa musik, dan meneteskan darahku sendiri, dan memanggil nama yang tak boleh dipanggil. Aku meminta anak. Dan aku dijawab.",
+      "Pada malam purnama bulan Kapat, di keputren Giriwangi, lahirlah seorang bayi perempuan dari rahimku, Rara Mayangsari, selir Sang Prabu Dharmakusuma Wirantaka. Sang Prabu menamainya dengan sukacita di hadapan para pendeta dan seluruh pembesar negeri: Gusti Bendoro Raden Ajeng Ardhya Prameswari. Putri mahkota Giriwangi.",
+      "Ia lahir dengan sepasang mata sehitam malam yang tak mau pergi. Para bidan saling memandang, tetapi tak seorang pun berkata. Aku tahu mengapa. Aku tahu dari mana ia datang. Pada malam bulan mati, di atas sebuah batu di taman keraton, aku berlutut dan menari tanpa musik, dan meneteskan darahku sendiri, dan memanggil nama yang tak boleh dipanggil. Aku meminta anak. Dan aku dijawab.",
       "Aku akan membayarnya. Aku sudah bersumpah akan membayarnya. Apa pun yang diminta.",
       "Dan jika kelak seseorang selain dia membaca ini, ketahuilah: anak ini tak bersalah atas apa yang kulakukan. Apa pun yang menimpanya, itu bukan salahnya. Itu salahku, dan hanya salahku."
     ]
@@ -148,7 +148,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/keris.webp",
     "bab": "bab-25",
     "paragraf": 94,
-    "isi": "Di Astana Gunung Seta, di lereng utara bukit yang selalu terselimut kabut, Resi Candrasa dan dua abdi tua menggelar hamparan kain putih di pelataran puncak, di depan cungkup tempat Prabu Dharmakusuma dan Ratu Sri Kusumawardani dimakamkan berdampingan. Di tengah hamparan itu, tepat menghadap timur, di tempat berkas matahari pertama akan jatuh, ditempatkan sebuah dhampar rendah berlapis kain putih. Di sampingnya, di atas bantalan beludru hitam, terbaring Kyai Wiranagara, keris pusaka Giriwangi, dengan warangka emas gelap dan hulu gading berukir naga."
+    "isi": "Di Astana Gunung Seta, di lereng utara bukit yang selalu terselimut kabut, Resi Candrasa dan dua abdi tua menggelar hamparan kain putih di pelataran puncak, di depan cungkup tempat Prabu Dharmakusuma dan Ratu Sri Kusumawardani dimakamkan berdampingan. Di tengah hamparan itu, tepat menghadap timur, di tempat berkas matahari pertama akan jatuh, ditempatkan sebuah dhampar rendah berlapis kain putih. Di sampingnya, di atas bantalan beledu hitam, terbaring Kyai Wiranagara, keris pusaka Giriwangi, dengan warangka emas gelap dan hulu gading berukir naga."
   },
   {
     "id": "pelita_perunggu",
@@ -164,7 +164,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/kunci_perunggu.webp",
     "bab": "bab-28",
     "paragraf": 21,
-    "isi": "Ki Juru Kunci muncul dari bayangan gerbang itu, mengenakan kain sederhana dan membawa sebuah gelung kunci perunggu yang lebih besar dari tubuh seorang anak."
+    "isi": "Ki Juru Kunci muncul dari bayangan gerbang itu, mengenakan kain sederhana dan membawa sebuah gelung kunci perunggu yang lebih besar daripada tubuh seorang anak."
   },
   {
     "id": "serat_pati",
@@ -172,7 +172,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/serat_pati.webp",
     "bab": "bab-28",
     "paragraf": 99,
-    "isi": "Di ruang arsip kedhaton, sebuah ruangan bundar tanpa langit-langit yang dindingnya penuh lontar-lontar yang berpendar, ia diperkenalkan dengan <em>Serat Pati</em>, catatan setiap jiwa yang pernah melewati gerbang itu. Jutaan nama. Ribuan generasi. Ia membaca satu halaman secara acak, dan menemukan nama seorang petani dari Dukuh Wanasari yang meninggal pada usia delapan puluh tahun, dengan sebuah catatan kecil di pinggir: <em>Menyisihkan sebutir nasi untuk burung gereja setiap pagi.</em>",
+    "isi": "Di ruang arsip <em>kedhaton</em>, sebuah ruangan bundar tanpa langit-langit yang dindingnya penuh lontar-lontar yang berpendar, ia diperkenalkan dengan <em>Serat Pati</em>, catatan setiap jiwa yang pernah melewati gerbang itu. Jutaan nama. Ribuan generasi. Ia membaca satu halaman secara acak, dan menemukan nama seorang petani dari Dukuh Wanasari yang meninggal pada usia delapan puluh tahun, dengan sebuah catatan kecil di pinggir: <em>Menyisihkan sebutir nasi untuk burung gereja setiap pagi.</em>",
     "serat": [
       "Menyisihkan sebutir nasi untuk burung gereja setiap pagi."
     ]
@@ -228,11 +228,11 @@ window.SINENGKER = [
     "jawaban": "77",
     "isi": [
       "<em>Sebelum matahari memiliki nama, sebelum Sang Hyang Surya terbit dari laut pertama, ada malam. Dan dari malam itu, Aku lahir. Aku adalah yang pertama menyaksikan terang menyala, dan yang pertama mengetahui bahwa terang akan padam.</em>",
-      "<em>Para dewa terang mengambil langit. Mereka mengambil sawah dan sungai dan doa. Dan kepadaku, yang tersisa, mereka serahkan satu-satunya wilayah yang tak mereka inginkan: yang mati.</em> Dingin merambat di pergelangan kakinya. <em>Aku menerimanya. Aku membangun sebuah kerajaan di bawah tanah, di bawah akar, di bawah dasar sungai terdalam. Kedhaton Pati. Kerajaan Kematian. Dan aku memerintah di sana sendirian selama ribuan tahun.</em>",
-      "<em>Aku memiliki seorang anak.</em> Suara itu berubah, hampir tak terlihat, menjadi sesuatu yang lebih lembut dari kegelapan sebelumnya. <em>Satu-satunya. Lahir bukan dari rahim, tetapi dari malam pertama sesudah terang terakhir. Ia tak punya tubuh. Tak punya nama. Ia hanya punya sebuah suara, rendah dan panjang, yang membuat bahkan dewa-dewa terang berhenti di tengah doa mereka.</em>",
-      "<em>Tetapi seorang ratu tak bisa memerintah yang mati bila ia tak pernah hidup. Yang mati hanya menyembah mereka yang pernah mengenal fana. Maka anakku harus menjadi manusia terlebih dahulu. Ia harus lahir. Ia harus tumbuh, merasakan lapar, kehilangan, kehangatan. Ia harus belajar apa yang mereka rindukan, dan apa yang mereka takutkan.</em> Jeda. <em>Dan untuk itu, Aku membutuhkan sebuah rahim.</em>",
-      "<em>Bukan rahim yang subur. Rahim semacam itu terlalu penuh oleh kehendak manusia lain. Aku menunggu seribu tahun, menunggu sebuah rahim yang kosong dan putus asa, yang bersedia membayar harga apa pun.</em> Dinding gua bergetar halus. <em>Dan pada malam bulan mati, di atas sebuah batu di taman kraton yang tak pernah lagi dikunjungi, seorang penari berlutut dan menari tanpa musik. Ia berkata: beri aku anak.</em>",
-      "<em>Ia tak meminta anak siapa pun. Ia meminta seorang anak. Dan Aku, yang telah menunggu begitu lama, tidak memberinya anak dari mana pun. Aku memberinya putriku sendiri.</em>"
+      "<em>Para dewa terang mengambil langit. Mereka mengambil sawah dan sungai dan doa. Dan kepada-Ku, yang tersisa, mereka serahkan satu-satunya wilayah yang tak mereka inginkan: yang mati.</em> Dingin merambat di pergelangan kakinya. <em>Aku menerimanya. Aku membangun sebuah kerajaan di bawah tanah, di bawah akar, di bawah dasar sungai terdalam. Kedhaton Pati. Kerajaan Kematian. Dan aku memerintah di sana sendirian selama ribuan tahun.</em>",
+      "<em>Aku memiliki seorang anak.</em> Suara itu berubah, hampir tak terlihat, menjadi sesuatu yang lebih lembut daripada kegelapan sebelumnya. <em>Satu-satunya. Lahir bukan dari rahim, melainkan dari malam pertama sesudah terang terakhir. Ia tak punya tubuh. Tak punya nama. Ia hanya punya sebuah suara, rendah dan panjang, yang membuat bahkan dewa-dewa terang berhenti di tengah doa mereka.</em>",
+      "<em>Tetapi seorang ratu tak bisa memerintah yang mati bila ia tak pernah hidup. Yang mati hanya menyembah mereka yang pernah mengenal fana. Maka anak-Ku harus menjadi manusia terlebih dahulu. Ia harus lahir. Ia harus tumbuh, merasakan lapar, kehilangan, kehangatan. Ia harus belajar apa yang mereka rindukan, dan apa yang mereka takutkan.</em> Jeda. <em>Dan untuk itu, Aku membutuhkan sebuah rahim.</em>",
+      "<em>Bukan rahim yang subur. Rahim semacam itu terlalu penuh oleh kehendak manusia lain. Aku menunggu seribu tahun, menunggu sebuah rahim yang kosong dan putus asa, yang bersedia membayar harga apa pun.</em> Dinding gua bergetar halus. <em>Dan pada malam bulan mati, di atas sebuah batu di taman keraton yang tak pernah lagi dikunjungi, seorang penari berlutut dan menari tanpa musik. Ia berkata, ‘Beri aku anak.’</em>",
+      "<em>Ia tak meminta anak siapa pun. Ia meminta seorang anak. Dan Aku, yang telah menunggu begitu lama, tidak memberinya anak dari mana pun. Aku memberinya putri-Ku sendiri.</em>"
     ]
   },
   {
@@ -247,9 +247,9 @@ window.SINENGKER = [
       {
         "judul": "Dhampar Kencana",
         "isi": [
-          "“Sumpah pertama: bahwa aku akan menjaga lumbung sebelum menjaga mahkota.”",
-          "“Sumpah kedua: bahwa aku akan mendengarkan yang paling kecil sebelum yang paling besar.”",
-          "Satu per satu, ia mengucapkannya. Sumpah ketiga, bahwa hukum akan berlaku bagi dirinya sebelum bagi orang lain. Sumpah keempat, bahwa ia tidak akan menumpahkan darah rakyatnya demi harga dirinya sendiri. Sumpah kelima, bahwa ia tidak akan melupakan wilayah yang paling jauh dari kraton. Sumpah keenam, bahwa kebenaran akan lebih kuat daripada kenyamanan. Dan sumpah ketujuh, yang diucapkan paling pelan:",
+          "“Sumpah pertama, bahwa aku akan menjaga lumbung sebelum menjaga mahkota.”",
+          "“Sumpah kedua, bahwa aku akan mendengarkan yang paling kecil sebelum yang paling besar.”",
+          "Satu per satu, ia mengucapkannya. Sumpah ketiga, bahwa hukum akan berlaku bagi dirinya sebelum bagi orang lain. Sumpah keempat, bahwa ia tidak akan menumpahkan darah rakyatnya demi harga dirinya sendiri. Sumpah kelima, bahwa ia tidak akan melupakan wilayah yang paling jauh dari keraton. Sumpah keenam, bahwa kebenaran akan lebih kuat daripada kenyamanan. Dan sumpah ketujuh, yang diucapkan paling pelan,",
           "“Bahwa aku akan memikul kerajaan ini sampai tanganku tak sanggup lagi, dan menyerahkannya dengan tangan yang bersih.”"
         ]
       },
@@ -277,10 +277,10 @@ window.SINENGKER = [
       "Ia tidak tahu mantra. Ia hanya tahu cara menari. Maka ia menari, tanpa gamelan dan tanpa obor, hanya diiringi kepak sayap kelelawar di langit-langit yang runtuh. Ia menari dengan gerakan yang paling tua yang pernah diajarkan neneknya, gerakan memanggil sesuatu dari dalam tanah. Lalu dengan pisau kecil dari tusuk kondenya, ia mengiris telapak tangannya sendiri dan meneteskan darahnya ke batu.",
       "“Sang Hyang Tamaskara,” bisiknya. Nama itu entah dari mana datang ke bibirnya. “Aku tidak punya apa-apa untuk kutawarkan selain diriku. Beri aku anak. Apa pun yang Paduka minta, akan kubayar.”",
       "Angin berhenti, dan seluruh malam menahan napas.",
-      "Dari kegelapan di balik arca yang patah, sesuatu menjawab, tidak dengan suara, melainkan dengan dingin yang merambat dari tumit ke tengkuk. Mayangsari tidak menangis dan tidak lari. Ia hanya menunduk lebih dalam, sebab ia tahu bahwa perjanjian semacam ini selalu ditagih pada waktu yang paling tak terduga.",
+      "Dari kegelapan di balik arca yang patah, sesuatu menjawab, tidak dengan suara, melainkan dengan dingin yang merambat dari tumit ke tengkuk. Mayangsari tidak menangis dan tidak lari. Ia hanya menunduk lebih dalam sebab ia tahu bahwa perjanjian semacam ini selalu ditagih pada waktu yang paling tak terduga.",
       "“Aku menari untuknya. Di atas batu, pada malam bulan mati.” Suaranya menjadi lebih kecil, dan matanya mulai mencari sesuatu yang tidak ada di langit-langit rumbia itu. “Aku meminta seorang anak. Aku tidak bertanya berapa harganya. Perempuan yang putus asa tidak pernah bertanya harga.”",
       "“Ibu, siapa? Kepada siapa Ibu minta?”",
-      "“Jangan balas dendam. Jangan percaya siapa pun yang menyebut dirimu putri.” Matanya mulai kehilangan fokus, terarah ke langit-langit rumbia. “Dan kalau suatu hari kau ingin tahu apa yang sebenarnya terjadi, tanyakan pada tanah di belakang sendang kraton.”"
+      "“Jangan balas dendam. Jangan percaya siapa pun yang menyebut dirimu putri.” Matanya mulai kehilangan fokus, terarah ke langit-langit rumbia. “Dan kalau suatu hari kau ingin tahu apa yang sebenarnya terjadi, tanyakan pada tanah di belakang sendang keraton.”"
     ]
   }
 ];

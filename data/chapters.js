@@ -36,7 +36,7 @@ window.BAB = [
     menit: 12,
     paragraf: 87,
     gambar: "balekencana",
-    pembuka: "Dua bulan setelah Ardhya masuk kraton sebagai sinden utama, ia sudah hafal lorong-lorongnya.",
+    pembuka: "Dua bulan setelah Ardhya masuk keraton sebagai sinden utama, ia sudah hafal lorong-lorongnya.",
     adegan: [[0, "pendapa"], [22, "balekencana"], [38, "keputren"], [56, "sendang"], [66, "karangwulung"], [68, "gua"], [80, "istanamati"], [83, "gua"]]
   },
   {
@@ -66,7 +66,7 @@ window.BAB = [
     menit: 10,
     paragraf: 104,
     gambar: "pendapa",
-    pembuka: "Nitya menghadap ayahandanya keesokan malam, setelah mandi dan berganti kain, dengan wajah yang kembali tersanggul sempurna seolah tujuh hari debu kapur itu tak pernah ada.",
+    pembuka: "Nitya menghadap ayahandanya keesokan malam, setelah mandi dan berganti kain, dengan rambut yang kembali tersanggul sempurna seolah tujuh hari debu kapur itu tak pernah ada.",
     adegan: [[0, "pendapa"]]
   },
   {
@@ -156,7 +156,7 @@ window.BAB = [
     menit: 9,
     paragraf: 83,
     gambar: "gua",
-    pembuka: "Ada satu hal yang tak diperhitungkan Ardhya ketika ia melangkah masuk ke kraton Giriwangi sebagai seorang sinden: bahwa ia akan merasa betah.",
+    pembuka: "Ada satu hal yang tak diperhitungkan Ardhya ketika ia melangkah masuk ke Keraton Giriwangi sebagai seorang sinden: bahwa ia akan merasa betah.",
     adegan: [[0, "keputren"], [16, "sendang"], [17, "gua"], [74, "sendang"]]
   },
   {
@@ -186,7 +186,7 @@ window.BAB = [
     menit: 11,
     paragraf: 110,
     gambar: "keputren",
-    pembuka: "Nitya tiba di gerbang belakang kraton pada hari ketujuh, menjelang senja, dengan kuda yang hampir roboh dan seikat kantil layu yang masih terselip di sabuknya.",
+    pembuka: "Nitya tiba di gerbang belakang keraton pada hari ketujuh, menjelang senja, dengan kuda yang hampir roboh dan seikat kantil layu yang masih terselip di sabuknya.",
     adegan: [[0, "keputren"], [86, "karangwulung"]]
   },
   {
@@ -216,7 +216,7 @@ window.BAB = [
     menit: 13,
     paragraf: 148,
     gambar: "bilikbatu",
-    pembuka: "Wayang pertama yang turun dari tiang adalah seorang lelaki bertubuh kurus, bayangan seorang pencuri lumbung yang dulu menjadi tumbal pada malam penobatan.",
+    pembuka: "Wayang pertama yang turun dari tiang adalah seorang lelaki bertubuh kurus, bayangan seorang pencuri lumbung yang dahulu menjadi tumbal pada malam penobatan.",
     adegan: [[0, "istanamati"], [90, "alunalun"], [111, "bilikbatu"]]
   },
   {
@@ -246,7 +246,7 @@ window.BAB = [
     menit: 14,
     paragraf: 174,
     gambar: "candi",
-    pembuka: "Menjelang purnama, bilik batu itu menjadi lebih terang dari biasanya.",
+    pembuka: "Menjelang purnama, bilik batu itu menjadi lebih terang daripada biasanya.",
     adegan: [[0, "bilikbatu"], [13, "candi"], [162, "bilikbatu"]]
   },
   {
@@ -256,7 +256,7 @@ window.BAB = [
     menit: 9,
     paragraf: 118,
     gambar: "gunungseta",
-    pembuka: "Tiga hari setelah <em>Ngruwat</em>, ketika ayam jantan pertama belum berkokok dan seluruh kraton masih bernapas dalam tidur, Nitya turun ke bilik batu dengan sebuah lentera kecil yang hampir tak memberi cahaya.",
+    pembuka: "Tiga hari setelah <em>Ngruwat</em>, ketika ayam jantan pertama belum berkokok dan seluruh keraton masih bernapas dalam tidur, Nitya turun ke bilik batu dengan sebuah lentera kecil yang hampir tak memberi cahaya.",
     adegan: [[0, "bilikbatu"], [94, "gunungseta"]]
   },
   {
@@ -336,7 +336,7 @@ window.BAB = [
     menit: 18,
     paragraf: 171,
     gambar: "reruntuhan",
-    pembuka: "Ia menyiapkan tempat itu sendiri, selama tiga hari.",
+    pembuka: "Ia menyiapkan tempat itu sendiri selama tiga hari.",
     adegan: [[0, "reruntuhan"], [5, "balepusaka"], [36, "reruntuhan"]]
   },
   {
@@ -366,7 +366,7 @@ window.BAB = [
     menit: 15,
     paragraf: 152,
     gambar: "lautpungkur",
-    pembuka: "Rangga Prayoga datang sebelum ayam kedua, membawa sebuah tandu kain yang biasa dipakai mengangkut jerami, karena itulah satu-satunya hal yang bisa ia bawa melintasi halaman pada jam itu tanpa membuat seorang pun bertanya.",
+    pembuka: "Rangga Prayoga datang sebelum ayam kedua, membawa sebuah tandu kain yang biasa dipakai mengangkut jerami karena itulah satu-satunya hal yang bisa ia bawa melintasi halaman pada jam itu tanpa membuat seorang pun bertanya.",
     adegan: [[0, "keputren"], [25, "bangsalwungu"], [29, "pendapa"], [49, "bangsalwungu"], [61, "gerbang"], [76, "kalipati"], [95, "lautpungkur"], [111, "ruangarsip"], [139, "bangsalwungu"]]
   },
   {
@@ -426,7 +426,7 @@ window.BAB = [
     menit: 11,
     paragraf: 108,
     gambar: "ruangarsip",
-    pembuka: "Pada bulan kelima, Nitya berhenti bisa menyembunyikannya, dan kraton Giriwangi menjadi tidak masuk akal.",
+    pembuka: "Pada bulan kelima, Nitya tidak lagi bisa menyembunyikannya, dan Keraton Giriwangi menjadi tidak masuk akal.",
     adegan: [[0, "pendapa"], [12, "ruangarsip"], [28, "keputren"], [33, "ruangarsip"], [43, "keputren"], [56, "bangsalwungu"], [80, "pendapa"], [94, "keputren"]]
   },
   {

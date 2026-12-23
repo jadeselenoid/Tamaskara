@@ -37,7 +37,7 @@
   window.NASKAH = (slug, isi) => { naskah[slug] = isi; };
   const muat = slug => naskah[slug] ? Promise.resolve(naskah[slug]) : new Promise((ok, no) => {
     const s = document.createElement('script');
-    s.src = C.folderNaskah + slug + '.js';
+    s.src = C.folderNaskah + slug + '.js?v=' + C.versi;
     s.onload = () => { s.remove(); ok(naskah[slug]); };
     s.onerror = () => { s.remove(); no(new Error(slug)); };
     document.head.append(s);
@@ -494,34 +494,51 @@
   const Sampul = (() => {
     const el = $('#v-sampul');
     const gambar = {};
-    let kanvas, wujud = '', lagi = false;
+    let kanvas, foto, wujud = '', lagi = false, jaga;
+    const alamat = (w, i, n = 0) => `${C.sampul.lontar[w].folder}${String(i).padStart(2, '0')}.webp?v=${C.versi}${n ? '-' + n : ''}`;
     const pigura = (w, i) => {
       const g = gambar[w] = gambar[w] || [];
-      if (!g[i]) { g[i] = new Image(); g[i].src = `${C.sampul.lontar[w].folder}${String(i).padStart(2, '0')}.webp`; }
+      if (!g[i]) { g[i] = new Image(); g[i].src = alamat(w, i); }
       return g[i];
     };
     const lukis = i => {
-      const w = wujud, g = pigura(w, i), [a, b] = C.sampul.lontar[w].ukuran;
-      const lakon = () => { if (w !== wujud) return; const c = kanvas.getContext('2d'); c.clearRect(0, 0, a, b); c.drawImage(g, 0, 0, a, b); };
-      if (g.complete && g.naturalWidth) lakon(); else if (!i) g.onload = lakon;
+      const g = pigura(wujud, i), [a, b] = C.sampul.lontar[wujud].ukuran;
+      if (!g.complete || !g.naturalWidth) return false;
+      const c = kanvas.getContext('2d');
+      c.clearRect(0, 0, a, b);
+      c.drawImage(g, 0, 0, a, b);
+      return true;
+    };
+    const muatFoto = (w, n = 0) => {
+      const f = foto;
+      f.onload = () => { if (f === foto && w === wujud) { f.parentNode.classList.add('siap'); for (let i = 1; i < C.sampul.lontar[w].jumlah; i++) pigura(w, i); } };
+      f.onerror = () => { if (n < 6) setTimeout(() => { if (f === foto && w === wujud) muatFoto(w, n + 1); }, 600 * (n + 1)); };
+      f.src = alamat(w, 0, n);
     };
     const ukur = () => {
       const k = $('.papan-lontar', el);
       if (!k || el.hidden || lagi) return;
-      const W = k.clientWidth, H = k.clientHeight, w = W < 600 && H > W * 0.82 ? 'ngadeg' : 'turu';
-      const { ukuran: [a, b], isi: [x, y, iw, ih], jumlah } = C.sampul.lontar[w], z = Math.min(W / iw, H / ih, 1.05);
-      Object.assign(kanvas.style, { width: a * z + 'px', height: b * z + 'px', left: (W - iw * z) / 2 - x * z + 'px', top: (H - ih * z) / 2 - y * z + 'px' });
-      if (w !== wujud) { wujud = w; kanvas.width = a; kanvas.height = b; lukis(0); for (let i = 1; i < jumlah; i++) pigura(w, i); }
+      const W = k.clientWidth, H = k.clientHeight;
+      if (!W || !H) return;
+      const w = W < 600 && H > W * 0.82 ? 'ngadeg' : 'turu';
+      const { ukuran: [a, b], isi: [x, y, iw, ih] } = C.sampul.lontar[w], z = Math.min(W / iw, H / ih, 1.05);
+      const papan = { width: a * z + 'px', height: b * z + 'px', left: (W - iw * z) / 2 - x * z + 'px', top: (H - ih * z) / 2 - y * z + 'px' };
+      Object.assign(kanvas.style, papan);
+      Object.assign(foto.style, papan);
+      if (w !== wujud) { wujud = w; kanvas.width = a; kanvas.height = b; k.classList.remove('siap'); muatFoto(w); }
     };
     const gawe = () => {
       const a = K.akhir, b = a && babOf[a.slug];
       wujud = ''; lagi = false;
       el.classList.remove('mbukak');
       el.innerHTML = `<header class="irah"><h1>${C.judul.split(' ').map(x => `<span>${x}</span>`).join(' ')}</h1><p class="penulis">${C.anggitan}</p></header>
-      <button class="mlebu-lontar" aria-label="${T.pencet}"><span class="papan-lontar"><i class="sorot"></i><canvas></canvas></span><span class="pencet"><b>${T.pencet}</b><small>${b ? `${T.terusna} ${b.label}` : BAB[0].label}</small></span></button>
+      <button class="mlebu-lontar" aria-label="${T.pencet}"><span class="papan-lontar"><i class="sorot"></i><i class="cadhangan"></i><img alt=""><canvas></canvas></span><span class="pencet"><b>${T.pencet}</b><small>${b ? `${T.terusna} ${b.label}` : BAB[0].label}</small></span></button>
       <nav class="menu">${['bab', 'peta', 'peti', 'setelan'].map(k => `<button data-menyang="${k}">${ikon(k)}<span>${T[k]}</span></button>`).join('')}${tombolSwara()}</nav>
       <i class="cahya"></i>`;
       kanvas = $('canvas', el);
+      foto = $('.papan-lontar img', el);
+      if (jaga) jaga.disconnect();
+      if (window.ResizeObserver) { jaga = new ResizeObserver(ukur); jaga.observe($('.papan-lontar', el)); }
       segarSwara();
       $('.mlebu-lontar', el).onclick = () => {
         if (lagi) return;
@@ -533,7 +550,7 @@
         const n = C.sampul.lontar[wujud].jumlah, t0 = performance.now(), suwe = 1250;
         const mlaku = t => {
           const x = clamp((t - t0) / suwe, 0, 1);
-          lukis(Math.round(x * (n - 1)));
+          if (lukis(Math.round(x * (n - 1)))) kanvas.parentNode.classList.add('mlaku');
           if (x < 1) requestAnimationFrame(mlaku); else setTimeout(() => { if (!el.hidden) menyang(h); }, 260);
         };
         requestAnimationFrame(mlaku);

@@ -34,7 +34,7 @@ window.BUKTI = [
   {
     "id": "topeng",
     "nama": "Topeng Perak",
-    "gambar": "assets/images/bukti/topeng.webp",
+    "gambar": "assets/images/bukti/topeng.webp?v=8",
     "bab": "bab-03",
     "paragraf": 76,
     "isi": "Topeng itu belum ada pada malam pertama ia berbicara di mulut gua. Ia berdiri di sana dengan wajahnya sendiri, dalam gelap, dengan punggung menghadap mulut gua sehingga tak seorang pun bisa melihatnya dengan jelas. Topeng kayu berlapis serbuk perak itu baru ia buat pada bulan keempat, ketika pengikutnya telah lebih dari seratus, dan ketika seorang perempuan dari Karang Kidul berkata sambil lalu bahwa suara itu mengingatkannya pada seorang sinden yang pernah menembang di pasar pesisir bertahun-tahun yang lalu."
@@ -188,7 +188,7 @@ window.BUKTI = [
       "Pangruwating Wadhag. Penyucian bagi tubuh yang ditinggalkan.",
       "Bukan untuk manusia. Jangan dibacakan atas tubuh manusia mana pun. Tubuh manusia yang diangkat dari tanah hanya akan menjadi bangkai, dan yang dipanggil ke dalamnya bukan pemiliknya.",
       "Hanya untuk tubuh yang pernah ditinggali oleh yang berdarah dari bawah, dan yang telah duduk di Dhampar Pati.",
-      "Satu. Angkat tubuh itu sebelum empat puluh hari berganti menjadi empat puluh satu. Lewat jalan yang tidak dicatat peta mana pun.",
+      "Satu. Angkat tubuh itu paling lambat pada malam pertama sesudah hari keempat puluh. Lewat jalan yang tidak dicatat peta mana pun.",
       "Dua. Jangan dibawa oleh banyak tangan. Dua pasang tangan cukup. Lebih dari itu akan menjadikannya tontonan, dan tontonan membuat tubuh itu malu.",
       "Tiga. Rawat ia di tempat yang pernah menjadi pintu. Tempat yang dilarang, yang tak dikunjungi, yang tanahnya pernah menerima sesuatu.",
       "Empat. Kembalikan kepadanya tujuh hal yang pernah ia tinggalkan di dunia atas.",

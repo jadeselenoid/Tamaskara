@@ -57,7 +57,7 @@ NASKAH("bab-08", [
   "Nitya terisak di bahunya sampai tak ada lagi air mata yang tersisa.",
   "Malam itu, Ardhya menuntunnya pulang ke keputren, menyelimutinya, dan menembangkan tembang tidur yang paling rendah dan paling lembut yang ia kenal, sampai napas putri itu berubah dalam, teratur, dan lelap.",
   "Ia menunggu sampai satu dua helaan napas lagi. Lalu ia berdiri, dan wajahnya yang tadi hangat mendadak tak lagi menampakkan apa pun.",
-  "Paviliun para sinden berada di sayap belakang, jauh dari tempat para abdi biasa berjalan. Di dalam bilik Ardhya, di bawah papan lantai yang bisa diangkat dengan ujung kuku, tersimpan sebuah peti kayu kecil.",
+  "Paviliun para sinden berada di sayap belakang, jauh dari tempat para abdi biasa berjalan. Di dalam bilik lama Ardhya, di bawah papan lantai yang bisa diangkat dengan ujung kuku, tersimpan sebuah peti kayu kecil.",
   "Dodot hitam bersulam perak dan merah tua. Selendang berujung manik tulang. Tusuk konde perak dan untaian kantil yang hampir layu. Dan sebuah topeng kayu berlapis serbuk perak, halus tanpa mulut, dengan sepasang lubang mata yang tak berdasar.",
   "Ia mengenakannya satu per satu, tanpa cermin, dengan tangan yang sudah hafal. Sanggulnya tinggi. Selendangnya jatuh. Dan ketika topeng itu terpasang, perempuan yang tadi memeluk seorang putri yang menangis hilang, tertutup, seolah tak pernah ada.",
   "Ia menembang satu bait rendah di ambang pintu bilik. Seluruh sayap belakang keraton, dari penjaga di gerbang hingga abdi yang menyapu lorong, menguap dan menyandarkan kepala di dinding. Dan perempuan bertopeng perak itu berjalan melewati mereka seperti kabut, menembus lorong-lorong yang ia kenal lebih baik daripada siapa pun, menuju bilik tempat seorang raja sedang sekarat.",

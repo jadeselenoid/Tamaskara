@@ -115,7 +115,7 @@ NASKAH("bab-26", [
   "“Suaraku jelek.”",
   "“Aku tahu.” Ardhya tertawa pelan, dan tawa itu terputus oleh batuk kecil. “Itu sebabnya aku ingin mendengarnya.”",
   "Nitya menarik napas. Dan ia menembang.",
-  "Bukan dengan suara seorang sinden. Bukan dengan nada rendah dan panjang yang pernah membuat pendapa keraton menahan napas. Hanya suara seorang gadis dua puluh dua tahun yang lelah, serak oleh tangis dan oleh kidung semalam, kadang goyah, kadang terlalu tinggi, kadang pecah di tengah.",
+  "Bukan dengan suara seorang sinden. Bukan dengan nada rendah dan panjang yang pernah membuat pendapa keraton menahan napas. Hanya suara seorang gadis dua puluh dua tahun yang lelah, serak oleh tangis dan oleh kidung tiga malam lalu, kadang goyah, kadang terlalu tinggi, kadang pecah di tengah.",
   "<em>Tidurlah, tidurlah, nyawa yang lelah,</em>",
   "<em>bulan turun di atas kali,</em>",
   "<em>angin menidurkan daun jati,</em>",

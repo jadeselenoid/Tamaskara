@@ -133,7 +133,7 @@ NASKAH("bab-28", [
   "Nitya tak bergerak.",
   "“Nitya,” kata Ardhya.",
   "Suara itu, rendah dan hangat, adalah suara yang pernah mengucapkan <em>Aku di sini</em> dalam gelap. Nitya melangkah satu langkah, dua langkah, dan rumput basah itu menyentuh telapak kakinya yang telanjang, dan ia mulai berlari.",
-  "Tetapi jarak di antara mereka tak mendekat. Setiap langkah, taman itu memanjang, seperti lorong dalam mimpi buruknya selama sepuluh malam. Ia berhenti, terengah, dengan dada naik turun.",
+  "Tetapi jarak di antara mereka tak mendekat. Setiap langkah, taman itu memanjang, seperti lorong dalam mimpi buruknya dahulu. Ia berhenti, terengah, dengan dada naik turun.",
   "“Jangan,” kata Ardhya, lembut. “Jangan mengejarku. Aku tak punya banyak waktu.”",
   "“Kau ... kau di mana? Kau baik-baik saja? Kau ....”",
   "“Aku baik-baik saja.” Ia tersenyum. Dan senyum itu, yang telah membuat Nitya merasa dikasihi dan dikhianati dalam satu tarikan napas, kini hanya senyum seorang kakak yang menenangkan adik yang menangis. “Tak ada yang sakit di sini. Tak ada yang menyakitkan.”",

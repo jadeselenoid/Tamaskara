@@ -33,7 +33,7 @@ window.LOKASI = {
     "swara": "kapur",
     "rona": "wengi",
     "isi": [
-      "Istana tua di punggung bukit ditemukan pada musim kemarau tahun itu, oleh dua anak yang mengejar kambing. Pendapa yang tiangnya masih berdiri, atap yang tinggal rangka, lantai batu yang ditumbuhi rumput sampai sebetis. Tak ada yang tahu siapa yang membangunnya atau kapan ditinggalkan, dan Ki Surakalang, yang seumur hidupnya bercerita tentang kerajaan-kerajaan yang tak pernah ada, menyebutnya Istana Mati pada hari pertama ia melihatnya. Nama itu melekat sebelum ada yang sempat mengusulkan nama lain."
+      "Istana tua di punggung bukit ditemukan pada musim kemarau tahun itu, oleh dua anak yang mengejar kambing. Pendapa yang tiangnya masih berdiri, atap yang tinggal rangka, lantai batu yang ditumbuhi rumput sampai sebetis. Orang dukuh hanya tahu bahwa bangunan itu bekas pesanggrahan raja-raja terdahulu yang sudah lama ditinggalkan, dan Ki Surakalang, yang seumur hidupnya bercerita tentang kerajaan-kerajaan yang tak pernah ada, menyebutnya Istana Mati pada hari pertama ia melihatnya. Nama itu melekat sebelum ada yang sempat mengusulkan nama lain."
     ]
   },
   "candi": {
@@ -43,7 +43,7 @@ window.LOKASI = {
     "rona": "wengi",
     "isi": [
       "Candi Sela Wangi berdiri di lereng utara, hitam dan tua, dengan bayangan yang menjulur panjang di bawah bulan purnama seperti tangan yang menunjuk.",
-      "Di dalam candi, sebuah ruangan bundar tanpa atap, dengan lubang lebar di langit-langit yang membiarkan cahaya bulan jatuh lurus ke tengah lantai, menunggu mereka."
+      "Di jantung candi, di balik bilik gelap tempat Nitya dahulu bertapa, sebuah ruangan bundar, dengan lubang lebar di langit-langit yang membiarkan cahaya bulan jatuh lurus ke tengah lantai, menunggu mereka."
     ]
   },
   "gunungseta": {

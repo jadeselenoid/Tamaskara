@@ -62,7 +62,7 @@ NASKAH("bab-18", [
   "Nitya mencelupkan pena ke dalam tinta merah. Di atas lontar panjang itu, di tengah deretan nama yang hampir tak terhitung, ia menemukan satu baris yang ditulis dengan tinta hitam tiga tahun silam: <em>Ardhya Prameswari, sinden utama, kemudian dayang Gusti Putri, kemudian Nyai Lurah Keputren.</em>",
   "Ia mencoretnya satu garis lurus dari kiri ke kanan.",
   "Tinta merah itu mengalir pelan di atas daun, seperti luka yang belum selesai mengering.",
-  "Setelah itu, untuk beberapa tarikan napas yang terlalu panjang, tak seorang pun di pendapa bergerak. Nitya duduk dengan pena di tangan, memandangi coretan itu seakan menunggu seseorang membantahnya. Dan di dalam kepalanya, jauh di bawah semua yang disusunnya begitu rapi, sebuah suara kecil yang telah ia kubur seminggu penuh berbisik, <em>Kak. Kak, kenapa kau tidak membantah?</em>",
+  "Setelah itu, untuk beberapa tarikan napas yang terlalu panjang, tak seorang pun di pendapa bergerak. Nitya duduk dengan pena di tangan, memandangi coretan itu seakan menunggu seseorang membantahnya. Dan di dalam kepalanya, jauh di bawah semua yang disusunnya begitu rapi, sebuah suara kecil yang telah ia kubur sepuluh hari penuh berbisik, <em>Kak. Kak, kenapa kau tidak membantah?</em>",
   "Ia meletakkan pena. Menegakkan punggung.",
   "“Sekarang,” katanya, “seorang penjaga baru.”",
   "Pilihan itu telah ia putuskan dengan lebih banyak kepahitan daripada yang tampak.",

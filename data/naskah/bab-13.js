@@ -29,7 +29,7 @@ NASKAH("bab-13", [
   "“Tapi, Kanjeng Ratu, urat-urat itu ....”",
   "“Tabib yang memeriksanya berkata itu bukan racun, bukan penyakit. Tak ada yang bisa kusebut sebagai bukti.” Mata Nitya beralih ke Nyai Rukmini, tenang dan dingin. “Dan kebetulan, Nyai, bukan dosa. Jika kebetulan adalah dosa, kita semua bersalah, sebab tak seorang pun dari kita selalu berada di tempat yang sama dengan orang yang ingin kita temui.”",
   "Nyai Rukmini mengatupkan bibir.",
-  "“Satu hal lagi.” Nitya mengangkat dagu sedikit. “Rombongan lumbung kedua, yang dipilih langsung oleh Nyai Lurah dari antara orang-orang yang tak punya utang kepada siapa pun, tiba di selatan tanpa kehilangan satu karung pun, sementara rombongan pertama, yang dipilih Ki Patih dan para pembesar, mengirimkan seorang tumenggung yang menjual beras anak-anak kelaparan.” Ia berhenti. “Jika ada yang ingin menimbang kesetiaan di keraton ini, timbanglah dengan itu.”",
+  "“Satu hal lagi.” Nitya mengangkat dagu sedikit. “Rombongan lumbung kedua, yang dipilih langsung oleh Nyai Lurah dari antara orang-orang yang tak punya utang kepada siapa pun, sudah mencapai perbatasan selatan tanpa kehilangan satu karung pun, sementara rombongan pertama, yang dipilih Ki Patih dan para pembesar, mengirimkan seorang tumenggung yang menjual beras anak-anak kelaparan.” Ia berhenti. “Jika ada yang ingin menimbang kesetiaan di keraton ini, timbanglah dengan itu.”",
   "Tak ada yang menjawab.",
   "“Terima kasih telah menyampaikan, Adipati. Aku akan mengingat kekhawatiran kalian.”",
   "Itu bukan penolakan dan bukan penerimaan. Sang adipati mengerti bahwa kalimat itu adalah penutup percakapan. Ia memberi hormat dan keluar, diikuti dua yang lain.",
@@ -84,7 +84,7 @@ NASKAH("bab-13", [
   "Di luar jendela, di balik taman belakang, sebuah sendang hitam menunggu dengan sabar.",
   "Dan Ardhya, yang kini membawa dua nama, dua wajah, dan dua keluarga, bertanya dalam hati untuk pertama kalinya, bukan apakah ia sanggup mengkhianati salah satunya, melainkan berapa lama ia bisa memikul keduanya sebelum salah satu hancur.",
   "Malam itu ia tidak menembus sendang.",
-  "Ia duduk di tepinya, di atas batu yang dingin, dengan kedua kaki telanjang menyentuh tanah lembap dan kebaya hijau lumut terlipat di pangkuannya, dan untuk pertama kalinya sejak ia menginjakkan kaki kembali di Giriwangi, ia mencoba menghitung dengan jujur.",
+  "Ia duduk di tepinya, di atas batu yang dingin, dengan kedua kaki telanjang menyentuh tanah lembap dan selendang kelabu terlipat di pangkuannya, dan untuk pertama kalinya sejak ia menginjakkan kaki kembali di Giriwangi, ia mencoba menghitung dengan jujur.",
   "Di selatan, ada empat ribu orang yang baru pertama kali makan nasi dalam dua tahun, dan mereka memakannya karena seorang perempuan bertopeng perak memaksa sebuah keraton untuk melihat mereka.",
   "Di utara, ada seorang gadis dua puluh dua tahun yang tidur di sayap terdalam keputren dengan sehelai kebaya ibunya, yang memanggilnya Kak, dan yang ayahnya ia bunuh dengan tangannya sendiri.",
   "Kedua angka itu tidak bisa dijumlahkan. Itulah yang membuatnya duduk di sana sampai lewat tengah malam.",
@@ -96,6 +96,6 @@ NASKAH("bab-13", [
   "“Kalau begitu, nanti saja,” katanya kepada air hitam di depannya.",
   "Nanti. Kata yang sama yang dipakai suara di dalam dadanya selama tiga tahun, dan ia baru menyadari, pada malam itu, bahwa ia telah mulai memakainya sendiri.",
   "Air sendang itu tidak beriak. Di seberangnya, reruntuhan candi berdiri gelap di antara rumpun bambu, dan batu bertanda telapak tangan ibunya menunggu dengan sabar, seperti selalu.",
-  "Ardhya berdiri, mengambil kebaya hijau lumut dari pangkuannya, melipatnya kembali dengan rapi, dan berjalan pulang ke keputren tanpa menembus apa pun malam itu.",
+  "Ardhya berdiri, mengambil selendang kelabu dari pangkuannya, melipatnya kembali dengan rapi, dan berjalan pulang ke keputren tanpa menembus apa pun malam itu.",
   "Ia tidur selama tiga jam. Keesokan harinya ia memilih tiga puluh orang untuk rombongan lumbung ketiga, dan tak seorang pun melihat sesuatu yang berubah pada wajahnya."
 ]);

@@ -116,7 +116,7 @@ window.BAB = [
     menit: 11,
     paragraf: 107,
     gambar: "balepenghadapan",
-    pembuka: "Dua belas hari setelah penobatan, sebuah iring-iringan hitam muncul di jalan selatan.",
+    pembuka: "Enam belas hari setelah penobatan, sebuah iring-iringan hitam muncul di jalan selatan.",
     adegan: [[0, "alunalun"], [8, "balepenghadapan"]]
   },
   {
@@ -146,7 +146,7 @@ window.BAB = [
     menit: 10,
     paragraf: 99,
     gambar: "reruntuhan",
-    pembuka: "Malam itu, jalan ke selatan hampir membunuhnya.",
+    pembuka: "Beberapa malam kemudian, jalan ke selatan hampir membunuhnya.",
     adegan: [[0, "reruntuhan"], [2, "gua"], [3, "istanamati"], [52, "sendang"], [58, "keputren"]]
   },
   {
@@ -216,7 +216,7 @@ window.BAB = [
     menit: 13,
     paragraf: 148,
     gambar: "bilikbatu",
-    pembuka: "Wayang pertama yang turun dari tiang adalah seorang lelaki bertubuh kurus, bayangan seorang pencuri lumbung yang dahulu menjadi tumbal pada malam penobatan.",
+    pembuka: "Wayang pertama yang turun dari tiang adalah seorang lelaki bertubuh kurus, bayangan seorang pencuri lumbung yang dahulu menjadi tumbal pada malam penumbalan pertama.",
     adegan: [[0, "istanamati"], [90, "alunalun"], [111, "bilikbatu"]]
   },
   {
@@ -337,6 +337,7 @@ window.BAB = [
     paragraf: 171,
     gambar: "reruntuhan",
     pembuka: "Ia menyiapkan tempat itu sendiri selama tiga hari.",
+    kertas: [40, 46],
     adegan: [[0, "reruntuhan"], [5, "balepusaka"], [36, "reruntuhan"]]
   },
   {
@@ -387,6 +388,7 @@ window.BAB = [
     paragraf: 148,
     gambar: "bangsalwungu",
     pembuka: "Ki Patih Wirakrama membutuhkan dua hari untuk menemukannya, dan ketika ia menemukannya, ia datang menghadap dengan wajah seseorang yang berharap pencariannya gagal.",
+    kertas: [33],
     adegan: [[0, "pendapa"], [35, "bangsalwungu"], [49, "keputren"], [68, "pendapa"], [70, "keputren"]]
   },
   {
@@ -417,6 +419,7 @@ window.BAB = [
     paragraf: 103,
     gambar: "pendapa",
     pembuka: "Siraman dimulai sebelum matahari terbit, di Pemandian Tirta Suci di belakang keputren, dengan air dari tujuh sumber yang dibawa selama empat hari oleh empat belas orang.",
+    kertas: [95],
     adegan: [[0, "keputren"], [8, "pendapa"], [53, "alunalun"], [56, "keputren"], [71, "bangsalwungu"]]
   },
   {

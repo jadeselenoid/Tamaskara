@@ -83,7 +83,7 @@ NASKAH("bab-30", [
   "Lalu Ki Juru Kunci berbalik.",
   "Abdi yang membawa kendi tanah liat kosong itu maju, dan Ki Juru Kunci menerimanya dengan kedua tangan.",
   "“Kendi kedelapan,” katanya, dan halaman yang luas itu mendadak menjadi sangat sunyi. “Menurut serat, kendi ini selalu dibawa, dan selalu kosong. Ia milik dunia di atas sana, yang tak bisa mengirimkan apa pun ke tempat ini kecuali jiwa-jiwanya yang telah selesai berjalan. Ia dibawa agar kerajaan ini ingat bahwa di atas kepala kami ada sebuah dunia yang belum pulang, dan tak boleh dipaksa pulang sebelum waktunya.”",
-  "Nitya merasakan seluruh tubuhnya menegang. Ia mengenali kalimat itu. Ia pernah mendengarnya dari mulut Ki Patih Wirakrama, di atas tujuh puluh tujuh anak tangga batu, ketika seorang abdi menuangkan kendi kosong wilayah selatan ke dalam bokor perunggu dan tak ada yang jatuh.",
+  "Nitya merasakan seluruh tubuhnya menegang. Ia mengenali kalimat itu. Ia pernah mendengarnya dari mulut Ki Patih Wirakrama, di atas tujuh puluh tujuh anak tangga batu, ketika lelaki tua itu menuangkan kendi kosong wilayah selatan ke dalam bokor perunggu dan tak ada yang jatuh.",
   "“Tetapi hari ini,” lanjut Ki Juru Kunci, dan ia menoleh, perlahan, menatap gadis berkain putih di ujung barisan para abdi, “dunia di atas mengirim seorang tamu.”",
   "Ribuan pasang mata berpaling ke arah Nitya.",
   "Ia tak bergerak. Kebaya hijau lumut di pelukannya terasa sangat berat tiba-tiba.",

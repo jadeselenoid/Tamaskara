@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const C = window.CONFIG, T = C.tulisan, BAB = window.BAB, BUKTI = window.BUKTI, LOKASI = window.LOKASI, PETA = window.PETA, SINENGKER = window.SINENGKER;
+  const C = window.CONFIG, T = C.tulisan, BAB = window.BAB, BUKTI = window.BUKTI, LOKASI = window.LOKASI, PETA = window.PETA, WAYANG = window.WAYANG, SINENGKER = window.SINENGKER;
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const babOf = Object.fromEntries(BAB.map((b, i) => [b.slug, Object.assign(b, { i })]));
@@ -30,6 +30,8 @@
   const maju = slug => K.maju[slug] ?? -1;
   const persen = slug => clamp((maju(slug) + 1) / babOf[slug].paragraf, 0, 1);
   const buktiKetemu = b => maju(b.bab) >= b.paragraf;
+  const tekan = ([bab, paragraf]) => maju(bab) >= paragraf;
+  const wayangKetemu = w => tekan(w.muncul) || w.terungkap.some(tekan);
   const lokasiKetemu = id => BAB.some(b => b.adegan.some(([p, l]) => l === id && maju(b.slug) >= p));
   const kabehPersen = () => { let a = 0, t = 0; for (const b of BAB) { a += persen(b.slug) * b.menit; t += b.menit; } return a / t; };
   const angka = x => x > 0 && x < 0.01 ? '1%' : Math.floor(x * 100) + '%';
@@ -217,11 +219,12 @@
 
   const Maca = (() => {
     const el = $('#v-maca');
-    let slug = '', P = [], pos = 0, mode = '', ruang, buka = 0, antri = [], kabarTimer = 0, M = null, awalMelu = false;
-    const html = (i, kelas = '') => `<p data-p="${i}"${kelas || !i ? ` class="${kelas}${!i ? ' wiwitan' : ''}"` : ''}>${P[i]}</p>`;
+    let slug = '', P = [], pos = 0, mode = '', ruang, buka = 0, antri = [], kabarTimer = 0, M = null, awalMelu = false, nganti = 0, kertuTimer = 0;
+    const tempel = t => { const x = t.lastIndexOf('<em>'); return x < 0 ? `<span class="kertas-tempel">${t}</span>` : `${t.slice(0, x)}<em class="kertas-tempel">${t.slice(x + 4)}`; };
+    const html = (i, kelas = '') => `<p data-p="${i}"${kelas || !i ? ` class="${kelas}${!i ? ' wiwitan' : ''}"` : ''}>${(babOf[slug].kertas || []).includes(i) ? tempel(P[i]) : P[i]}</p>`;
     const gambarAdegan = () => { const wis = new Set([babOf[slug].adegan[0][1]]), r = {}; for (const [p, l] of babOf[slug].adegan) if (!wis.has(l)) { wis.add(l); r[p] = l; } return r; };
-    const figur = l => `<figure class="adegan"><button data-gambar="${l}" aria-label="${LOKASI[l].nama}"><img src="${LOKASI[l].gambar}" alt="${LOKASI[l].nama}" width="1280" height="720"></button><figcaption>${LOKASI[l].nama}</figcaption></figure>`;
-    const pambuka = () => { const b = babOf[slug]; return `<header class="pambuka">${figur(b.adegan[0][1])}<p class="label">${b.label}</p><h2>${b.judul}</h2><i class="hias"></i></header>`; };
+    const figur = (l, k = '') => `<figure class="adegan${k}"><button data-gambar="${l}" aria-label="${LOKASI[l].nama}"><img src="${LOKASI[l].gambar}" alt="${LOKASI[l].nama}" width="1280" height="720"></button></figure>`;
+    const pambuka = () => { const b = babOf[slug]; return `<header class="pambuka">${figur(b.adegan[0][1], ' tajuk')}<p class="label">${b.label}</p><h2>${b.judul}</h2><i class="hias"></i></header>`; };
     const pungkas = () => { const n = BAB[babOf[slug].i + 1]; return `<footer class="pungkas"><i class="hias"></i>${n ? `<button class="tbl" data-menyang="maca/${n.slug}/0"><small>${T.sabanjure}</small>${n.judul}</button>` : `<p class="tamat">${T.pungkasan}</p>`}</footer>`; };
     const isiBab = () => { const f = gambarAdegan(); return pambuka() + P.map((_, i) => (f[i] ? figur(f[i]) : '') + html(i)).join('') + pungkas(); };
 
@@ -255,6 +258,7 @@
         a.className = 'sirah'; a.textContent = n ? (n % 2 ? babOf[slug].judul : C.judul) : '';
         c.className = 'sikil'; c.textContent = n + 1;
         d.append(a, c);
+        if (!n) d.append($('.tajuk', induk).cloneNode(true));
         return d;
       };
       const rontal = n => {
@@ -288,6 +292,9 @@
         step = cw + jarak;
         for (const [k, v] of [['--hw', hw], ['--hh', hh], ['--gb', gb], ['--tp', tp], ['--px', px], ['--pt', Math.floor((hh - ch) / 2)], ['--cw', cw], ['--ch', ch], ['--lh', lh], ['--jarak', jarak]]) lontar.style.setProperty(k, v + 'px');
         lontar.classList.toggle('loro', loro);
+        lontar.style.setProperty('--tj', Math.round(Math.min(hw * 0.62, hh * (hh < 340 ? 0.36 : hh < 480 ? 0.38 : 0.46))) + 'px');
+        lontar.classList.toggle('cendhek', hh < 480);
+        lontar.classList.toggle('cepak', hh < 340);
         induk = document.createElement('div');
         induk.className = 'isi';
         induk.innerHTML = isiBab();
@@ -387,6 +394,7 @@
         let a = 0, b = 0, tik = 0, sadurunge = performance.now(), sisa = 0;
         const cps = [18, 32, 52, 85, 150][K.setel.cepet - 1] || 52;
         const langkah = now => {
+          if (now < nganti) { sadurunge = now; raf = requestAnimationFrame(langkah); return; }
           sisa += Math.min(100, now - sadurunge) / 1000 * cps; sadurunge = now;
           let k = Math.floor(sisa); sisa -= k;
           while (k-- > 0 && a < t.length) { b++; t[a][0].data = t[a][1].slice(0, b); if (b >= t[a][1].length) { a++; b = 0; } if (++tik % 3 === 0) Swara.efek('tik'); }
@@ -424,7 +432,7 @@
         <div class="papan" aria-live="polite"><button class="judul" data-menyang="bab"><small></small><b></b></button><button class="kabar" hidden></button></div>
         <button class="ik" data-tenger aria-label="${T.tenger}">${ikon('tenger')}</button>${tombolSwara()}
       </header>
-      <nav class="alat"><button data-mode></button>${['bab', 'peta', 'peti', 'setelan'].map(n => `<button data-menyang="${n}">${ikon(n)}<span>${T[n]}</span></button>`).join('')}</nav>
+      <nav class="alat"><button data-mode></button>${['bab', 'peta', 'peti', 'wayang', 'setelan'].map(n => `<button data-menyang="${n}">${ikon(n)}<span>${T[n]}</span></button>`).join('')}</nav>
       <div class="ruang"></div>
       <footer class="dalan"><button class="ik" data-mundur aria-label="‹">${ikon('kiwa')}</button><div class="lintasan" role="slider" tabindex="0" aria-label="${T.bab}" aria-valuemin="0" aria-valuemax="100"><i></i></div><span class="nomer"></span><button class="ik" data-maju aria-label="›">${ikon('tengen')}</button></footer>`;
       ruang = $('.ruang', el);
@@ -440,7 +448,7 @@
       ruang.addEventListener('click', e => {
         if (geser) { geser = false; e.preventDefault(); e.stopPropagation(); return; }
         const g = e.target.closest('[data-gambar]');
-        if (g) { const x = LOKASI[g.dataset.gambar]; bukakGambar(x.gambar, x.nama); return; }
+        if (g) { const x = LOKASI[g.dataset.gambar]; bukakGambar(x.gambar, ''); return; }
         if (String(getSelection())) return;
         if (M.klik) M.klik(e);
       });
@@ -455,9 +463,28 @@
     let ut = 0, uw = 0, uh = 0;
     addEventListener('resize', () => { clearTimeout(ut); ut = setTimeout(() => { if (!el.hidden && M && (uw !== innerWidth || uh !== innerHeight)) { uw = innerWidth; uh = innerHeight; M.ukur(); } }, 160); });
 
+    const kertu = () => {
+      const b = babOf[slug], d = document.createElement('div'), g = new Image(), id = buka;
+      d.className = 'kertu-bab';
+      d.setAttribute('role', 'status');
+      d.innerHTML = `<div class="kertu"><div class="kertu-isi"><p class="label">${b.label}</p><h2>${b.judul}</h2><i class="hias"></i><p>${b.menit} ${T.menit}</p></div><i class="bingkai"></i></div>`;
+      g.alt = '';
+      g.src = LOKASI[b.gambar].gambar;
+      $('.kertu-isi', d).prepend(g);
+      nganti = performance.now() + 4000;
+      el.append(d);
+      Promise.race([g.decode().catch(() => {}), new Promise(o => setTimeout(o, 900))]).then(() => {
+        if (id !== buka) return;
+        d.classList.add('metu');
+        Swara.efek('kertas');
+        nganti = performance.now() + 2700;
+        kertuTimer = setTimeout(() => d.replaceWith(), 3000);
+      });
+    };
     const kabarMetu = () => {
       const k = $('.kabar', el), j = $('.judul', el);
       if (!k) return;
+      if (performance.now() < nganti) { kabarTimer = setTimeout(kabarMetu, 250); return; }
       const b = antri.shift();
       if (!b) { k.hidden = true; j.hidden = false; kabarTimer = 0; return; }
       k.innerHTML = `<img src="${b.gambar}" alt=""><span><small>${T.ketemu}</small><b>${b.nama}</b></span>`;
@@ -477,17 +504,19 @@
         slug = s; P = naskah[s];
         pos = p === 'pungkas' ? P.length : p == null ? (K.akhir && K.akhir.slug === s ? K.akhir.p : 0) : clamp(+p || 0, 0, P.length - 1);
         clearTimeout(kabarTimer); kabarTimer = 0; antri = [];
+        clearTimeout(kertuTimer); nganti = 0;
         if (p != null) history.replaceState(null, '', '#maca/' + s);
         rangka(); segarSwara();
         $('.judul small', el).textContent = babOf[s].label;
         $('.judul b', el).textContent = babOf[s].judul;
-        document.title = `${babOf[s].judul} · ${C.judul}`;
+        document.title = `${babOf[s].judul} - ${C.judul}`;
         uw = innerWidth; uh = innerHeight;
+        if (!pos) kertu();
         pasangMode();
         const n = BAB[babOf[s].i + 1];
         if (n) muat(n.slug).catch(() => {});
       },
-      tutup: () => { buka++; if (M) { M.bubar(); M = null; } clearTimeout(kabarTimer); kabarTimer = 0; antri = []; }
+      tutup: () => { buka++; if (M) { M.bubar(); M = null; } $$('.kertu-bab', el).forEach(x => x.replaceWith()); clearTimeout(kertuTimer); clearTimeout(kabarTimer); kabarTimer = 0; antri = []; }
     };
   })();
 
@@ -533,7 +562,7 @@
       el.classList.remove('mbukak');
       el.innerHTML = `<header class="irah"><h1>${C.judul.split(' ').map(x => `<span>${x}</span>`).join(' ')}</h1><p class="penulis">${C.anggitan}</p></header>
       <button class="mlebu-lontar" aria-label="${T.pencet}"><span class="papan-lontar"><i class="sorot"></i><i class="cadhangan"></i><img alt=""><canvas></canvas></span><span class="pencet"><b>${T.pencet}</b><small>${b ? `${T.terusna} ${b.label}` : BAB[0].label}</small></span></button>
-      <nav class="menu">${['bab', 'peta', 'peti', 'setelan'].map(k => `<button data-menyang="${k}">${ikon(k)}<span>${T[k]}</span></button>`).join('')}${tombolSwara()}</nav>
+      <nav class="menu">${['bab', 'peta', 'peti', 'wayang', 'setelan'].map(k => `<button data-menyang="${k}">${ikon(k)}<span>${T[k]}</span></button>`).join('')}${tombolSwara()}</nav>
       <i class="cahya"></i>`;
       kanvas = $('canvas', el);
       foto = $('.papan-lontar img', el);
@@ -572,14 +601,14 @@
 
   const Menu = (() => {
     const el = $('#v-menu');
-    let filter = 'kabeh', pilihBab = '', petaKini = 'giriwangi', pilihLok = '', pilihBukti = '', tabPeti = 'barang', kini = '';
+    let filter = 'kabeh', pilihBab = '', petaKini = 'giriwangi', pilihLok = '', pilihBukti = '', pilihWayang = '', tabPeti = 'barang', kini = '';
     const rangka = n => {
       const bali = K.akhir ? `maca/${K.akhir.slug}` : '';
       el.dataset.menu = n;
       el.innerHTML = `<header class="hud"><button class="ik" data-menyang="${bali}" aria-label="${T.terusna}">${ikon('kiwa')}</button><h2>${T[n]}</h2>${tombolSwara()}</header>
-      <nav class="alat">${['omah', 'bab', 'peta', 'peti', 'setelan'].map(k => `<button data-menyang="${k === 'omah' ? '' : k}"${k === n ? ' aria-current="page"' : ''}>${ikon(k)}<span>${T[k]}</span></button>`).join('')}</nav><div class="ruang"></div>`;
+      <nav class="alat">${['omah', 'bab', 'peta', 'peti', 'wayang', 'setelan'].map(k => `<button data-menyang="${k === 'omah' ? '' : k}"${k === n ? ' aria-current="page"' : ''}>${ikon(k)}<span>${T[k]}</span></button>`).join('')}</nav><div class="ruang"></div>`;
       segarSwara();
-      document.title = `${T[n]} · ${C.judul}`;
+      document.title = `${T[n]} - ${C.judul}`;
       return $('.ruang', el);
     };
     const tabs = (daftar, kiwari, fn) => { const d = document.createElement('div'); d.className = 'tabs'; d.innerHTML = daftar.map(([k, t]) => `<button aria-pressed="${k === kiwari}" data-k="${k}">${t}</button>`).join(''); d.onclick = e => { const b = e.target.closest('button'); if (b) { Swara.efek('klik'); fn(b.dataset.k); } }; return d; };
@@ -599,8 +628,8 @@
         kiri.replaceChildren(tabs([['kabeh', T.kabeh], ['lagi', T.lagi], ['rampung', T.rampung], ['tenger', T.tenger]], filter, k => { filter = k; isi(); }));
         const d = document.createElement('div');
         d.className = 'daftar';
-        if (filter === 'tenger') d.innerHTML = K.tenger.map((t, i) => `<div class="tengeran"><button data-menyang="maca/${t.slug}/${t.p}"><small>${babOf[t.slug].label} · ${babOf[t.slug].judul}</small><span>${t.cuplikan}</span></button><button class="ik" data-busak="${i}" aria-label="${T.busak}">${ikon('tutup')}</button></div>`).join('');
-        else d.innerHTML = BAB.filter(b => filter === 'kabeh' || (filter === 'rampung' ? persen(b.slug) >= 1 : persen(b.slug) > 0 && persen(b.slug) < 1)).map(b => { const x = persen(b.slug); return `<button class="baris${x >= 1 ? ' rampung' : ''}" data-slug="${b.slug}"><img loading="lazy" src="${LOKASI[b.gambar].gambar}" alt=""><span><small>${b.label} · ${b.menit} ${T.menit}</small><b>${b.judul}</b><i class="garis"><i style="width:${x * 100}%"></i></i></span><em>${x >= 1 ? ikon('rampung') : x > 0 ? angka(x) : ''}</em></button>`; }).join('');
+        if (filter === 'tenger') d.innerHTML = K.tenger.map((t, i) => `<div class="tengeran"><button data-menyang="maca/${t.slug}/${t.p}"><small>${babOf[t.slug].label} - ${babOf[t.slug].judul}</small><span>${t.cuplikan}</span></button><button class="ik" data-busak="${i}" aria-label="${T.busak}">${ikon('tutup')}</button></div>`).join('');
+        else d.innerHTML = BAB.filter(b => filter === 'kabeh' || (filter === 'rampung' ? persen(b.slug) >= 1 : persen(b.slug) > 0 && persen(b.slug) < 1)).map(b => { const x = persen(b.slug); return `<button class="baris${x >= 1 ? ' rampung' : ''}" data-slug="${b.slug}"><img loading="lazy" src="${LOKASI[b.gambar].gambar}" alt=""><span><small>${b.label} - ${b.menit} ${T.menit}</small><b>${b.judul}</b><i class="garis"><i style="width:${x * 100}%"></i></i></span><em>${x >= 1 ? ikon('rampung') : x > 0 ? angka(x) : ''}</em></button>`; }).join('');
         if (!d.innerHTML) d.innerHTML = `<p class="kothongan">${T.kosong}</p>`;
         d.onclick = e => { const b = e.target.closest('[data-slug]'), x = e.target.closest('[data-busak]'); if (x) { K.tenger.splice(+x.dataset.busak, 1); tulis(); isi(); } if (b) { Swara.efek('klik'); pilih(b.dataset.slug, true); } };
         kiri.append(d);
@@ -610,7 +639,7 @@
       const pilih = (s, buka) => {
         pilihBab = s;
         const b = babOf[s], x = persen(s), l = LOKASI[b.gambar], lagi = K.akhir && K.akhir.slug === s && x < 1;
-        const p = panel(r, `<button class="gbr" data-zoom="${l.gambar}" data-nama="${l.nama}"><img src="${l.gambar}" alt="${l.nama}"></button><p class="label">${b.label}</p><h3>${b.judul}</h3><p class="ket">${l.nama} · ${b.menit} ${T.menit}${x > 0 ? ' · ' + angka(x) : ''}</p><p class="cuplik">${b.pembuka}</p><button class="tbl utama" data-menyang="maca/${s}${lagi ? '' : '/0'}">${lagi ? T.terusna : x >= 1 ? T.maneh : T.waca}</button>`);
+        const p = panel(r, `<button class="gbr" data-zoom="${l.gambar}" data-nama="${l.nama}"><img src="${l.gambar}" alt="${l.nama}"></button><p class="label">${b.label}</p><h3>${b.judul}</h3><p class="ket">${b.menit} ${T.menit}</p><p class="cuplik">${b.pembuka}</p><button class="tbl utama" data-menyang="maca/${s}${lagi ? '' : '/0'}">${lagi ? T.terusna : x >= 1 ? T.maneh : T.waca}</button>`);
         if (buka) p.classList.add('mbukak');
         Latar.set(l.gambar, l.rona);
         tandha();
@@ -681,6 +710,23 @@
       else { Latar.set(C.sampul.latar, C.sampul.rona); panel(r, `<div class="gbr samar"><b>?</b></div><h3>${m.nama}</h3><p class="ket">${T.durung}</p>`); }
     };
 
+    const wayang = ing => {
+      const r = rangka('wayang'), ada = WAYANG.filter(wayangKetemu);
+      Latar.set(C.sampul.latar, C.sampul.rona);
+      if (!ada.length) { r.innerHTML = `<p class="kothongan">${T.kosong}</p>`; return; }
+      r.innerHTML = `<div class="kiwane"><div class="kelir">${ada.map(w => `<button data-id="${w.id}"><img loading="lazy" src="${w.gambar.replace('wayang/', 'wayang/cilik/')}" alt="" width="352" height="440"><b>${w.nama}</b></button>`).join('')}</div></div><aside class="panel"></aside>`;
+      const kelir = $('.kelir', r);
+      const pilih = (id, buka) => {
+        const w = ada.find(x => x.id === id) || ada[0], sejati = w.terungkap.filter(tekan);
+        pilihWayang = w.id;
+        $$('[data-id]', kelir).forEach(x => x.setAttribute('aria-current', x.dataset.id === w.id));
+        const p = panel(r, `<button class="gbr-wong" data-zoom="${w.gambar}" data-nama="${w.nama}"><img src="${w.gambar}" alt="${w.nama}" width="704" height="880"></button><h3>${w.nama}</h3><p class="ket">${w.sebutan}</p><p>${w.isi}</p>${sejati.length ? `<div class="sejati"><h4>${T.sejati}</h4>${sejati.map(x => `<p>${x[2]}</p>`).join('')}</div>` : ''}`);
+        if (buka) p.classList.add('mbukak');
+      };
+      kelir.onclick = e => { const b = e.target.closest('[data-id]'); if (b) { Swara.efek('klik'); pilih(b.dataset.id, true); } };
+      pilih(ing || pilihWayang, ada.some(w => w.id === ing));
+    };
+
     const peti = ing => {
       if (BUKTI.some(b => b.id === ing)) { pilihBukti = ing; tabPeti = 'barang'; }
       const r = rangka('peti');
@@ -713,7 +759,7 @@
         const b = BUKTI.find(x => x.id === id), l = LOKASI[lokasiIng(b.bab, b.paragraf)];
         K.anyar = K.anyar.filter(x => x !== id); simpen();
         $$('.rak [data-id]', kiri).forEach(x => { x.setAttribute('aria-current', x.dataset.id === id); if (x.dataset.id === id) x.classList.remove('anyar'); });
-        const p = panel(r, `<div class="kartu"><div class="kartu-isi"><button class="rai" aria-label="${T.deleng}"><img src="${b.gambar}" alt="${b.nama}"></button><div class="geger"><div><p>${b.isi}</p></div></div></div></div><h3>${b.nama}</h3><p class="ket">${babOf[b.bab].label} · ${l.nama}</p><div class="aksi"><button class="tbl" data-balik>${T.balik}</button><button class="tbl" data-zoom="${b.gambar}" data-nama="${b.nama}">${T.deleng}</button>${b.serat ? `<button class="tbl utama" data-serat>${T.bukak}</button>` : ''}<button class="tbl" data-menyang="maca/${b.bab}/${b.paragraf}">${T.menyang}</button></div>`);
+        const p = panel(r, `<div class="kartu"><div class="kartu-isi"><button class="rai" aria-label="${T.deleng}"><img src="${b.gambar}" alt="${b.nama}"></button><div class="geger"><div><p>${b.isi}</p></div></div></div></div><h3>${b.nama}</h3><p class="ket">${babOf[b.bab].label} - ${l.nama}</p><div class="aksi"><button class="tbl" data-balik>${T.balik}</button><button class="tbl" data-zoom="${b.gambar}" data-nama="${b.nama}">${T.deleng}</button>${b.serat ? `<button class="tbl utama" data-serat>${T.bukak}</button>` : ''}<button class="tbl" data-menyang="maca/${b.bab}/${b.paragraf}">${T.menyang}</button></div>`);
         if (buka) p.classList.add('mbukak');
         const k = $('.kartu', p);
         const kertas = $('.geger', p), rai = $('.rai', p);
@@ -743,7 +789,7 @@
       r.addEventListener('change', e => { if (e.target.matches('[data-sak="meneng"]')) segarSwara(); });
     };
     document.addEventListener('click', e => { if (e.target.closest('[data-swara]') && kini === 'setelan' && !el.hidden) { const i = $('[data-sak="meneng"]', el); if (i) i.checked = K.setel.meneng; } });
-    return { mbukak: (n, x) => { kini = n; ({ bab, peta, peti, setelan })[n](x); } };
+    return { mbukak: (n, x) => { kini = n; ({ bab, peta, peti, wayang, setelan })[n](x); } };
   })();
 
   const dhialog = (d, isi, mati) => {
@@ -819,7 +865,7 @@
   const rute = () => {
     $$('dialog[open]').forEach(d => d.close());
     const [n, a, b] = decodeURIComponent(location.hash.slice(1)).split('/');
-    const v = n === 'maca' && babOf[a] ? 'maca' : ['bab', 'peta', 'peti', 'setelan'].includes(n) ? 'menu' : 'sampul';
+    const v = n === 'maca' && babOf[a] ? 'maca' : ['bab', 'peta', 'peti', 'wayang', 'setelan'].includes(n) ? 'menu' : 'sampul';
     if (v !== 'maca') Maca.tutup();
     for (const x of ['sampul', 'maca', 'menu']) { const s = $('#v-' + x), k = x === v; if (k && s.hidden) { s.classList.remove('mlebu'); void s.offsetWidth; s.classList.add('mlebu'); } s.hidden = !k; }
     document.body.dataset.layar = v;

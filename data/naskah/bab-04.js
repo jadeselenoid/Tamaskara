@@ -40,7 +40,7 @@ NASKAH("bab-04", [
   "Pengikut-pengikutnya bersujud. Di atas kulit-kulit itu, yang semula polos, kini terbentuk sosok-sosok halus: seorang lelaki bertubuh kurus yang mengangkat tangan memohon, seorang yang menutup wajah, seorang yang tersenyum getir. Mereka bergerak sedikit tertiup angin, seperti wayang yang menunggu dalangnya.",
   "Ratu Kidul mengangkat salah satunya ke arah obor. Kulit tipis itu berdenyut seperti punya napas.",
   "“Wayang pertama,” bisiknya. “Dan kelak, akan ada lakon.”",
-  "Pengikut-pengikutnya mulai membubarkan diri dalam kesunyian yang ganjil, bukan kesunyian ketakutan, melainkan kesunyian orang-orang yang baru menyaksikan sebuah doa dikabulkan dan belum tahu bagaimana harus bersikap setelahnya. Ki Surakalang, dalang desa yang tiga bulan lalu bergabung karena lumbungnya dibakar orang suruhan seorang saudagar, maju dengan kedua tangan gemetar dan meminta izin menyimpan ketujuh kulit itu.",
+  "Pengikut-pengikutnya mulai membubarkan diri dalam kesunyian yang ganjil, bukan kesunyian ketakutan, melainkan kesunyian orang-orang yang baru menyaksikan sebuah doa dikabulkan dan belum tahu bagaimana harus bersikap setelahnya. Ki Surakalang, dalang desa yang bergabung pada tahun ketiga setelah kehilangan istri dan seluruh perangkat wayangnya, maju dengan kedua tangan gemetar dan meminta izin menyimpan ketujuh kulit itu.",
   "“Hamba tahu cara merawat wayang, Gusti,” katanya. “Hamba hanya tak pernah merawat wayang yang bernapas.”",
   "Ardhya mengizinkannya.",
   "Ketika pendapa itu akhirnya kosong, ia tetap berdiri di tengah lingkaran selama waktu yang tak bisa ia hitung, memandang tujuh tubuh yang tergeletak di lantai berdebu, tujuh raga yang telah berhenti bergerak tanpa satu pun luka di permukaannya.",

@@ -71,7 +71,7 @@ NASKAH("bab-29", [
   "“Aku tahu. Dan aku tak sanggup berkata <em>tidak</em>.”",
   "Nitya menarik napas dalam-dalam, panjang, bergetar, dan memejamkan mata.",
   "Ketika ia membukanya lagi, sesuatu telah berubah.",
-  "“Di bilik batu,” katanya pelan, “aku berkata kau bukan kakakku karena kakakku tak akan menaruh rambutku di atas makam.”",
+  "“Di Istana Mati,” katanya pelan, “aku berkata kau bukan kakakku karena kakakku tak akan menaruh rambutku di atas makam.”",
   "“Ya.”",
   "“Dan sekarang aku tahu kau bukan kakakku karena darah.” Ia mengangkat dagu. “Tetapi aku tak peduli.”",
   "Ardhya terdiam.",

@@ -48,7 +48,7 @@ NASKAH("bab-23", [
   "“<em>Gusti Putri,</em>” seorang perempuan tua berbisik di antara kerumunan, dan beberapa orang di sekelilingnya menoleh. “<em>Itu Gusti Putri kita.</em>”",
   "Bisikan itu menjalar seperti api di rumput kering.",
   "Ardhya mendengarnya dan tak menoleh. Ia hanya menatap lurus ke depan, ke tangga pendapa agung yang diterangi tujuh puluh obor, dan di setiap langkahnya, di balik kain putih yang diinjaknya, ia merasa kakinya mengingat sesuatu yang tak bisa diingat kepalanya.",
-  "Pendapa agung malam itu tak mirip pendapa di hari penobatan.",
+  "Pendapa agung pagi itu tak mirip pendapa di hari penobatan.",
   "Tak ada kain kuning. Tak ada merpati. Tiang-tiang dibalut kain putih, dan lantai batunya ditutup tikar mori dari ambang pintu hingga ke kaki <em>dhampar</em>. Di dinding belakang, tergantung dari langit-langit sampai lantai, sebuah kain raksasa bersulam benang emas yang hanya dikeluarkan pada upacara-upacara terbesar: <em>Kain Silsilah Giriwangi</em>, memuat nama setiap penguasa dan setiap keturunannya sejak masa ratu pertama, dalam pohon yang bercabang-cabang seperti sungai.",
   "Di hadapan kain itu berdiri tujuh pelita tinggi dari perunggu, satu untuk setiap leluhur utama. Di kedua sisi, di atas penyangga dari kayu jati, terpajang pusaka-pusaka keraton: tombak Kyai Sima Rangga, keris Kyai Wiranagara, dan Payung Agung Kyai Tunggul Seta, terlipat tertutup.",
   "Dhampar Kencana dibiarkan kosong.",

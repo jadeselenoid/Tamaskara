@@ -28,7 +28,7 @@ NASKAH("bab-10", [
   "Pikirannya mulai menyusun pengadilan atas dirinya sendiri.",
   "Ia mendengar suara ayahnya memanggil namanya dari sudut yang tak ada, dan ia menggigit lidahnya sampai berdarah dan tidak menjawab. Suara itu kembali, lebih jelas, dengan nada yang persis seperti nada lelaki itu pada malam-malam terakhir, ketika ia memanggil putrinya dari balik kelambu sutra dengan suara yang sudah kehilangan setengah tenaganya. Nitya menekan kedua telapak tangannya ke lantai batu dan tidak menjawab.",
   "Lalu suara itu berhenti, dan yang datang menggantikannya jauh lebih sulit dilawan karena yang datang adalah suaranya sendiri.",
-  "<em>Kau menandatangani titah pengangkatan Wirayuda,</em> kata suara itu. <em>Kau yang menaruh namanya di atas lontar itu dengan tanganmu sendiri, dan karena itu dua gadis dari dukuh di selatan ditukar dengan seratus karung beras.</em>",
+  "<em>Kau memasangkan mahkota di kepala perempuan bertopeng itu,</em> kata suara itu. <em>Kau yang menaruhnya di sana dengan tanganmu sendiri, dan karena itu ayahmu mati.</em>",
   "<em>Kau meminta Ki Patih menangguhkan surat-surat dari selatan selama berkabung, dan tujuh hari itu adalah tujuh hari yang tak dimiliki oleh orang-orang yang menunggu.</em>",
   "<em>Kau berumur dua puluh dua tahun dan kau akan duduk di atas dua puluh tiga wilayah, dan kau belum pernah sekali pun kelaparan.</em>",
   "Nitya tidak melawan satu pun dari tuduhan itu. Ia duduk di dalam gelap dan membiarkan semuanya diucapkan sampai habis karena ia telah memutuskan, pada suatu malam di bilik keputren sebelum semua ini dimulai, bahwa ia tidak akan menjadi penguasa yang menutup mata, dan menutup telinga adalah bentuk lain dari menutup mata.",

@@ -53,7 +53,7 @@ NASKAH("bab-22", [
   "Tak ada yang bernapas.",
   "“Dan artinya,” lanjut Nitya, memandang satu per satu wajah di ruangan itu, “setelah tiga tikaman itu, tak akan ada lagi seorang pun dalam darah ayahku yang bisa menuntut takhta ini. Tak seorang pun.”",
   "Ki Patih menutup mata. Resi Candrasa tak bergerak.",
-  "“Itu keuntungan bagimu,” kata Adipati Tirtayasa, hati-hati.",
+  "“Itu keuntungan bagi Kanjeng Ratu,” kata Adipati Tirtayasa, hati-hati.",
   "“Itu kutukan bagiku.” Nitya berdiri. “Dan aku tahu persis betapa berharganya kutukan itu bagi kalian semua.”",
   "Ia tidak berteriak. Ia tak perlu. Seluruh Bale Penghadapan bergetar oleh kesadaran yang menyebar pelan dari wajah ke wajah: bahwa perempuan muda di atas <em>dhampar</em> rendah itu telah melihat seluruh perhitungan mereka dari awal, dan memilih tetap memikulnya.",
   "“Resi,” katanya, tanpa menoleh. “Apakah ada jalan lain?”",

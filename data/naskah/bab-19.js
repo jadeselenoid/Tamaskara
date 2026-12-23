@@ -71,7 +71,7 @@ NASKAH("bab-19", [
   "Ratu Kidul menengadah. Empat puluh sembilan kulit wayang, empat puluh sembilan bayangan yang menunggu, memandang balik dengan wajah-wajah yang pernah hidup.",
   "“Mereka akan menunggu aba-abaku,” katanya. “Tetapi belum. Belum sampai aku berhadapan dengannya.”",
   "Tak ada yang bertanya siapa yang ia maksudkan. Mereka hanya memandang perempuan bertopeng itu, dalam cahaya obor hitam dan bayangan kulit kerbau, dan merasa untuk pertama kalinya bahwa ratu mereka, yang selama ini terdengar seperti seseorang yang telah memutuskan segalanya, berbicara dengan suara seseorang yang menunggu ditemukan.",
-  "Sepuluh hari kemudian, iring-iringan itu memasuki batas tanah kapur.",
+  "Sepuluh hari setelah meninggalkan keraton, iring-iringan itu memasuki batas tanah kapur.",
   "Nitya menunggangi kudanya di barisan depan, dengan jubah pengelana abu-abu dan ikat kepala putih seperti yang dikenakan prajuritnya. Setiap hari yang berlalu, tarikan itu bertambah kuat. Pada hari kelima ia tak lagi sanggup tidur sama sekali. Pada hari kedelapan ia tak lagi bisa menahan tali itu sendiri, hanya memperlambatnya, hanya memaksa dirinya memilih arah ke mana kakinya melangkah. Pada hari kesepuluh, ketika bukit-bukit kapur putih menjulang di cakrawala seperti deretan gigi tua, ia mulai merasakan sesuatu yang lebih buruk daripada rasa sakit.",
   "Rasa lapar.",
   "Bukan lapar yang berasal dari perutnya. Lapar yang bukan miliknya, yang mengalir ke dalam tubuhnya lewat tali itu seperti air kotor ke dalam sumur bersih: lapar dua puluh tahun, lapar sebuah tanah, lapar ribuan anak yang tidur tanpa nasi. Ia merasakannya di tulang pipi, di lambung, di ujung jari yang mulai gemetar tanpa sebab.",
@@ -97,5 +97,5 @@ NASKAH("bab-19", [
   "“Kanjeng Ratu,” bisik seorang tumenggung di sisinya, “kita berhenti di sini untuk malam ini? Hari sudah gelap ....”",
   "“Tidak.”",
   "Nitya turun dari kudanya, menyerahkan tali kekangnya kepada seorang prajurit, dan menyalakan sebatang obor dengan tangan yang gemetar, tetapi mantap.",
-  "“Ia sudah memanggilku sepuluh hari,” katanya, memandang pintu istana yang gelap itu. “Kini aku datang.”"
+  "“Ia sudah memanggilku berhari-hari,” katanya, memandang pintu istana yang gelap itu. “Kini aku datang.”"
 ]);

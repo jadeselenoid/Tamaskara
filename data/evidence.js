@@ -5,7 +5,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/lontar_garuda.webp",
     "bab": "bab-01",
     "paragraf": 30,
-    "isi": "Malamnya, di bawah lampu minyak yang nyalanya bergoyang ditiup angin dari dinding bambu, Ardhya mengeluarkan sesuatu dari lipatan kainnya. Selembar lontar, diikat pita merah, dengan stempel lilin yang menampakkan seekor garuda bersayap terbuka."
+    "isi": "Orang lama menyebut lontar dengan kata rontal: ron berarti daun, tal adalah nama pohonnya. Garuda di lilinnya lambang raja, sehingga undangan seperti ini sulit dibedakan dari perintah. Di kraton, juru tembang memilih sinden dari suaranya saja, tanpa menanyakan asal-usul. Karena itulah surat ini bisa sampai ke tangan seseorang yang dulu justru dikeluarkan dari sana."
   },
   {
     "id": "selendang",
@@ -13,7 +13,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/selendang.webp",
     "bab": "bab-01",
     "paragraf": 65,
-    "isi": "Larut malam, ketika Ardhya sudah tertidur dengan lontar di bawah bantalnya, Mayangsari membuka peti kayu kecil di sudut ruangan. Dari dasarnya, di bawah kain-kain bertambal, ia mengangkat sehelai selendang sutra yang warnanya sudah memudar menjadi abu-abu. Ia menciumnya sekali, lama, lalu melipatnya kembali dengan tangan yang gemetar."
+    "isi": "Penari Jawa menyebutnya sampur. Di panggung ia menjadi perpanjangan tangan: dikibaskan, ditarik, lalu dijatuhkan tepat bersama pukulan gong. Di salah satu ujungnya masih ada sulaman bunga yang hampir habis dimakan usia. Di Karang Wulung, Mayangsari melepas hampir semua kainnya supaya bisa makan. Sutra ini mestinya paling mudah laku, tetapi tidak pernah ia tawarkan kepada siapa pun."
   },
   {
     "id": "peta_kulit",
@@ -21,7 +21,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/peta_kulit.webp",
     "bab": "bab-01",
     "paragraf": 70,
-    "isi": "Peta itu dibuat dari kulit yang dijahit dan sudah tiga kali diperbarui selama masa pemerintahannya. Setiap kali diperbarui, juru gambar bertanya apakah wilayah selatan perlu ditambahkan dukuh-dukuhnya, dan setiap kali raja menjawab tidak perlu. Maka di ujung bawah peta itu, di bawah barisan nama-nama yang rapi, terbentang sebidang kulit kosong yang hanya ditandai satu kata, ditulis kecil, nyaris seperti permintaan maaf."
+    "isi": "Kulit dipilih karena tahan digulung dan tidak cepat rusak oleh lembap. Sambungan di tengahnya menandakan peta ini tidak dibuat dari satu lembar. Bagi kraton, peta juga daftar tanggung jawab: dari sinilah orang tahu dukuh mana yang harus dikirimi beras dan dijaga. Dukuh yang tidak digambar tidak punya nama untuk disebut di sidang, jadi laparnya pun tidak pernah dibicarakan."
   },
   {
     "id": "cangkir",
@@ -29,7 +29,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/cangkir.webp",
     "bab": "bab-03",
     "paragraf": 26,
-    "isi": "Tabib itu duduk. Raja menuang tuak ke dua cangkir, lalu mengambil sebuah bungkusan kecil dari lipatan jubahnya dan menaburkan sejumput serbuk putih ke salah satunya. Ia melakukannya tanpa sembunyi-sembunyi, seperti seorang sahabat lama menambahkan gula."
+    "isi": "Tuak ketan dibuat dari beras ketan yang diperam sampai manis dan sedikit menyengat, minuman untuk menjamu orang dekat. Dulu orang percaya perak akan menghitam bila tersentuh racun, sehingga cangkir perak dianggap tanda tamu dijamin aman. Malam itu jaminannya tidak berarti. Anggara seorang tabib, dan ia tidak perlu menunggu perak berubah warna untuk tahu apa yang disuguhkan kepadanya."
   },
   {
     "id": "topeng",
@@ -37,7 +37,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/topeng.webp?v=8",
     "bab": "bab-03",
     "paragraf": 76,
-    "isi": "Topeng itu belum ada pada malam pertama ia berbicara di mulut gua. Ia berdiri di sana dengan wajahnya sendiri, dalam gelap, dengan punggung menghadap mulut gua sehingga tak seorang pun bisa melihatnya dengan jelas. Topeng kayu berlapis serbuk perak itu baru ia buat pada bulan keempat, ketika pengikutnya telah lebih dari seratus, dan ketika seorang perempuan dari Karang Kidul berkata sambil lalu bahwa suara itu mengingatkannya pada seorang sinden yang pernah menembang di pasar pesisir bertahun-tahun yang lalu."
+    "isi": "Pada beberapa tari topeng Jawa, penari menahan topengnya dengan menggigit sepotong kulit di bagian dalam, sehingga ia tidak bisa bicara. Topeng ini dibuat untuk keperluan sebaliknya: pemakainya harus didengar ratusan orang. Mulutnya tidak dipahat, jadi suaranya seperti datang tanpa sumber. Serbuk peraknya menangkap cahaya bulan dan obor. Orang mengingat kilaunya, lalu lupa menebak siapa yang ada di belakangnya."
   },
   {
     "id": "wayang",
@@ -45,7 +45,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/wayang.webp",
     "bab": "bab-04",
     "paragraf": 37,
-    "isi": "Tembang pati yang tak pernah diajarkan siapa pun naik dari tenggorokannya seperti kabut dari sumur tua. Pada baris kedua, tujuh bayangan itu mulai merenggang dari tubuh pemiliknya, memanjang di lantai seperti kain basah yang ditarik. Pada baris keempat, para tumbal itu jatuh satu demi satu tanpa jeritan, kosong. Dan pada baris keenam, tujuh bayangan itu merayap ke atas tujuh lembar kulit kerbau, dan menempel di sana, dan berhenti."
+    "isi": "Wayang biasa melewati tangan banyak perajin. Kulit kerbau direntang, dijemur, dikerok, ditatah, disungging, lalu dijepit gapit dari tanduk. Pekerjaannya bisa berminggu-minggu. Yang satu ini tidak pernah disentuh pahat. Garis tubuhnya muncul sendiri, mengikuti orang yang bayangannya diambil. Wayang lain menunggu dalang memberinya suara. Yang ini pernah punya suara sendiri, dan pernah punya nama."
   },
   {
     "id": "mahkota_hitam",
@@ -53,7 +53,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/mahkota_hitam.webp",
     "bab": "bab-05",
     "paragraf": 30,
-    "isi": "Singgasana itu terbuat dari batu hitam, dengan dua ular perak melingkar di sandarannya. Di sampingnya, di atas bantalan beludru hitam, terletak sebuah mahkota. Tanpa emas, tanpa permata, hanya serangkai batu hitam yang disusun seperti kelopak teratai terbalik, dengan lingkaran perak tipis di dasarnya. Ia tak berkilau sedikit pun, tetapi siapa pun yang menatapnya terlalu lama merasa matanya ditarik masuk ke dalam."
+    "isi": "Teratai biasanya melambangkan kesucian, karena ia tumbuh dari lumpur dan mekar di atas air. Pada mahkota ini bunganya dibalik, seakan mekar ke arah tanah. Mahkota raja lazimnya dibuat berkilau agar terlihat dari ujung pendapa. Batu-batu ini malah menelan cahaya. Siapa pembuatnya tidak tercatat. Bentuknya lebih dekat ke tanda duka daripada perhiasan seorang penguasa."
   },
   {
     "id": "undangan",
@@ -61,7 +61,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/undangan.webp",
     "bab": "bab-06",
     "paragraf": 79,
-    "isi": "Sehelai lontar panjang, bertinta emas, dengan tulisan para juru tulis kraton yang paling halus, dibungkus kain sutra dan diikat dengan pita merah. Isinya sopan dan tegas: Prabu Dharmakusuma Wirantaka, penguasa tanah Giriwangi dan seluruh wilayahnya, mengundang Ratu yang bertakhta di Selatan untuk menghadap dan berbincang di Bale Kencana mengenai tanah kraton, pada purnama berikutnya, dengan jaminan keselamatan atas nama leluhur."
+    "isi": "Ada satu kata yang mahal di surat ini: Ratu. Dengan menuliskannya, kraton mengakui bahwa selatan punya penguasa lain. Tinta emas dan pembungkus sutranya pun hanya pantas untuk tamu setara. Pita dan lambangnya sama dengan surat yang dulu memanggil seorang sinden dari padepokan. Dua undangan, dua nama, satu orang penerima. Pengirimnya belum menyadari itu."
   },
   {
     "id": "buku_tirtayasa",
@@ -69,7 +69,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/buku_tirtayasa.webp",
     "bab": "bab-06",
     "paragraf": 92,
-    "isi": "Adipati Tirtayasa menguasai wilayah paling kecil dari dua puluh tiga wilayah Giriwangi, dan ia satu-satunya pembesar yang selalu datang ke sidang membawa buku catatannya sendiri, dijilid dengan benang, dengan sampul kulit yang sudutnya telah mengelupas karena terlalu sering dibuka. Orang-orang menertawakannya di belakang punggungnya. Ia tidak pernah membalas, karena ia terlalu sibuk menghitung."
+    "isi": "Pembesar lain membawa pengiring ke sidang, Tirtayasa membawa catatan. Yang ia tulis sederhana: berapa yang dikirim, berapa yang diterima, dan berapa yang hilang di antara keduanya. Kolom terakhir itulah yang membuat bukunya berbahaya. Laporan bisa disusun supaya enak didengar, tetapi dua angka yang tidak cocok akan tetap tidak cocok, siapa pun yang membacakannya."
   },
   {
     "id": "gelung_kunci",
@@ -77,7 +77,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/gelung_kunci.webp",
     "bab": "bab-10",
     "paragraf": 1,
-    "isi": "Ia melakukannya sendiri, pagi-pagi sekali, sebelum para dayang bangun, dengan sebuah gelung besi yang bergemerincing berat di tangannya yang keriput. Empat puluh tahun ia memegang kunci-kunci itu, sejak masa ratu pertama yang ia layani sebagai gadis berusia lima belas, hingga ratu terakhir yang wafat dalam pelukannya."
+    "isi": "Keputren adalah kediaman para perempuan kraton, tempat tiga ratus dayang bekerja. Pemegang gelung ini tahu pintu mana yang terkunci, sejak kapan, dan atas permintaan siapa. Besinya masih berbau minyak kemiri. Kuasanya lebih besar daripada kelihatannya: orang yang membawanya bisa berjalan ke kamar mana pun pada tengah malam, dan tidak ada yang akan bertanya."
   },
   {
     "id": "makutha",
@@ -85,7 +85,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/makutha.webp",
     "bab": "bab-10",
     "paragraf": 88,
-    "isi": "Resi Candrasa naik tujuh tingkat dengan pelan, membawa sebuah bantalan beludru biru tua. Di atasnya, memantulkan cahaya dari atap terbuka dengan kilau lembut yang berbeda dari emas mana pun, terletak Makutha Kancana Wukir, mahkota pusaka Giriwangi, yang hanya keluar dari Bale Pusaka satu kali dalam beberapa dasawarsa. Ia berbentuk gunung bertingkat tujuh, tiap tingkat dihiasi sulur emas dan satu butir permata kecil, dengan sebuah garuda di puncaknya."
+    "isi": "Namanya bisa diurai: makutha berarti mahkota, kancana emas, wukir gunung. Dalam kepercayaan Jawa, gunung menghubungkan manusia dengan yang di atasnya. Angka tujuhnya pun berulang di upacara yang sama, pada tingkat panggung takhta dan pada sumpah yang diucapkan. Sebelum hari itu, belum pernah ada perempuan yang mengenakannya sebagai penguasa. Mahkota ini dibuat tanpa pernah membayangkan Nitya."
   },
   {
     "id": "peti",
@@ -93,7 +93,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/peti.webp",
     "bab": "bab-11",
     "paragraf": 1,
-    "isi": "Berita itu sampai ke kraton lebih dulu daripada iring-iringannya sendiri, dibawa seorang penjaga gerbang yang berlari tanpa topi dan berteriak sebelum sempat memberi hormat. Tujuh orang berjubah hitam, bertopeng kain, memikul tujuh peti kayu jati di atas bahu mereka. Di depan mereka, menunggang seekor kuda hitam tinggi, seorang perempuan bertopeng perak dengan sanggul yang berkilau biru keperakan."
+    "isi": "Kayu jati menyimpan minyak alami yang membuatnya tahan rayap dan air, maka dipakai untuk menyimpan barang yang harus selamat sampai tujuan. Upeti biasanya tanda tunduk. Masalahnya, tidak ada yang meminta upeti ini. Menolaknya berarti menghina, menerimanya berarti ikut menanggung isinya. Ketujuh peti itu dipikul dan tidak ditumpuk di pedati, sehingga sepanjang jalan siapa pun bisa menghitungnya."
   },
   {
     "id": "kendi_selatan",
@@ -101,7 +101,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/kendi_selatan.webp",
     "bab": "bab-13",
     "paragraf": 49,
-    "isi": "Sebuah kendi tanah liat kecil bertutup kain hitam, ditambatkan seutas benang perak. Di dalamnya, segenggam tanah kapur putih dan selembar lontar tipis, terlipat tiga, dengan stempel lilin hitam berbentuk bunga teratai terbalik.",
+    "isi": "Saat penobatan, setiap wilayah menyerahkan kendi berisi tanah dan air sebagai tanda setia. Kendi selatan waktu itu kosong. Sekarang selatan mengirim kendinya sendiri: ada tanahnya, tetapi tidak ada airnya. Bentuk teratai di lilinnya sama dengan mahkota hitam di Istana Mati. Surat ini jadi punya dua isi, yang tertulis di lontar dan yang bisa dibaca dari cara mengirimnya.",
     "serat": [
       "Kepada Maisyadipa, yang duduk di Dhampar Kencana,",
       "Dua puluh pedati tiba di Karang Kidul pada pagi kesembilan. Sumur-sumur kami menampung air untuk pertama kali dalam dua tahun. Anak-anak kami makan nasi. Atas itu, selatan mengucapkan terima kasih, dan aku, yang menulis ini, mengucapkannya dengan sungguh-sungguh.",
@@ -117,7 +117,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/rambut.webp",
     "bab": "bab-14",
     "paragraf": 75,
-    "isi": "Ardhya mundur selangkah. Dua langkah. Dengan jari yang gemetar, ia membungkus rambut itu dengan secarik kain hitam, mengikatnya dengan benang, dan meletakkannya di dalam kotak sirih perak yang dingin. Lalu ia merapikan helai-helai rambut yang tersisa di bantal agar tak terlihat ada yang hilang, menarik selimut sampai ke bahu Nitya, dan keluar dari kamar itu seperti kabut yang tak pernah masuk."
+    "isi": "Kotak seperti ini lazimnya berisi daun sirih, kapur, pinang, dan gambir, suguhan pertama untuk tamu yang dihormati. Yang ini tidak pernah dipakai menjamu siapa pun. Menurut kepercayaan lama, rambut dan kuku tetap terikat pada pemiliknya meski sudah lepas dari badan. Karena itu orang mengubur potongannya, supaya tidak jatuh ke tangan yang berniat buruk. Sehelai saja sudah cukup."
   },
   {
     "id": "kebaya",
@@ -125,7 +125,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/kebaya.webp",
     "bab": "bab-15",
     "paragraf": 7,
-    "isi": "“Milik Ibunda,” kata Nitya, tak menatapnya. “Ia memakainya hanya pada hari-hari biasa, bukan hari raya. Katanya, kebaya paling tulus adalah yang dipakai ketika tak ada yang melihat.” Ia menggaruk tengkuk, tiba-tiba canggung. “Aku tak punya adik perempuan atau kakak perempuan untuk diberi. Dan kau, Kak, kau yang paling sering aku lihat tidak memakai apa pun selain kelabu.”"
+    "isi": "Pemilik pertamanya Ratu Sri Kusumawardani, permaisuri raja. Kebaya lama biasanya turun dari ibu ke anak perempuannya, jadi memberikannya kepada seorang dayang bukan hal biasa. Nitya melakukannya karena sayang. Ia tidak tahu bahwa perempuan yang menerimanya pernah dipanggil putri di rumah yang sama, lalu kain kebesarannya dilucuti dalam satu pagi."
   },
   {
     "id": "kantil",
@@ -133,7 +133,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/kantil.webp",
     "bab": "bab-16",
     "paragraf": 4,
-    "isi": "Seorang juru kunci di Astana Gunung Seta, ketika ditanyai tentang pemeliharaan makam raja, menyebut sambil lalu bahwa setiap Kamis pagi ia menemukan setangkai bunga kantil di atas nisan Gusti Prabu, layu tetapi tertata rapi, seolah seseorang datang diam-diam pada malam hari."
+    "isi": "Kantil adalah nama Jawa untuk cempaka putih. Namanya dekat dengan kata kumantil, yang berarti melekat atau terus terbawa. Bunga ini dipakai di pelaminan dan juga di makam, dua tempat orang berjanji untuk tidak melupakan. Wanginya paling kuat setelah gelap. Peziarah biasa datang kalau sempat. Yang meletakkan bunga ini tidak pernah melewatkan satu pekan pun, dan memilih supaya tidak terlihat."
   },
   {
     "id": "serat_lahir",
@@ -141,7 +141,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/serat_lahir.webp",
     "bab": "bab-17",
     "paragraf": 40,
-    "isi": "Lontar itu tidak seperti lontar kraton. Daunnya lebih tua, tulisannya lebih kecil dan miring, ditulis dengan tinta yang telah menguning, dalam aksara lama yang indah tetapi gemetar, seperti tangan yang menulis dengan segala hati-hati yang dimilikinya dan tak sepenuhnya yakin ia berhak.",
+    "isi": "Kelahiran anak raja biasanya dicatat juru tulis kraton. Yang ini ditulis ibunya sendiri. Setelah Mayangsari dihukum, keputren tidak lagi mencatat bahwa ia pernah ada, sehingga lembaran ini menjadi kesaksiannya yang masih tersisa. Purnama Kapat yang ia sebut jatuh sekitar peralihan kemarau ke musim hujan. Pada purnama Kapat pula, di tahun yang lain, raja pertama kali melihatnya menari.",
     "serat": [
       "Serat Lahirnya Putriku, yang kutulis dengan tanganku sendiri, supaya jika kelak ia lupa, selembar daun ini akan mengingatkannya siapa ia.",
       "Pada malam purnama bulan Kapat, di keputren Giriwangi, lahirlah seorang bayi perempuan dari rahimku, Rara Mayangsari, selir Sang Prabu Dharmakusuma Wirantaka. Sang Prabu menamainya dengan sukacita di hadapan para pendeta dan seluruh pembesar negeri: Gusti Bendoro Raden Ajeng Ardhya Prameswari. Putri mahkota Giriwangi.",
@@ -156,7 +156,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/serat_abdi_dalem.webp",
     "bab": "bab-18",
     "paragraf": 61,
-    "isi": "Serat Abdi Dalem, sebuah lontar panjang yang mencatat nama setiap orang yang pernah mengabdi di kraton Giriwangi sejak masa leluhur, dibentangkan di atas meja rendah di hadapannya. Di sampingnya, sebuah cawan tinta merah dan sebatang pena bambu.",
+    "isi": "Abdi dalem adalah orang yang mengabdikan hidupnya kepada kraton, dari juru masak sampai penjaga pusaka. Tercatat di sini berarti diakui sebagai bagian dari rumah itu. Hukumannya berupa coretan tinta merah, tetapi daun lontarnya tidak dibuang. Akibatnya, nama yang dicoret masih bisa dibaca. Kraton ingin orang tahu siapa yang diusir, dan tanpa sengaja ikut menjaga ingatan tentangnya.",
     "serat": [
       "Ardhya Prameswari, sinden utama, kemudian dayang Gusti Putri, kemudian Nyai Lurah Keputren."
     ]
@@ -167,7 +167,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/keris.webp",
     "bab": "bab-25",
     "paragraf": 94,
-    "isi": "Di Astana Gunung Seta, di lereng utara bukit yang selalu terselimut kabut, Resi Candrasa dan dua abdi tua menggelar hamparan kain putih di pelataran puncak, di depan cungkup tempat Prabu Dharmakusuma dan Ratu Sri Kusumawardani dimakamkan berdampingan. Di tengah hamparan itu, tepat menghadap timur, di tempat berkas matahari pertama akan jatuh, ditempatkan sebuah dhampar rendah berlapis kain putih. Di sampingnya, di atas bantalan beludru hitam, terbaring Kyai Wiranagara, keris pusaka Giriwangi, dengan warangka emas gelap dan hulu gading berukir naga."
+    "isi": "Sebutan Kyai diberikan kepada pusaka yang dihormati seperti orang yang dituakan. Lekuk bilah keris disebut luk dan jumlahnya selalu ganjil. Kyai Wiranagara punya tujuh, dengan garuda kecil di pangkalnya, dan umurnya sudah lima ratus tahun. Setiap pusaka dimandikan pada waktu tertentu. Saat Nitya dinobatkan, keris ini diarak di atas beludru merah. Kali ini alasnya hitam."
   },
   {
     "id": "pelita_perunggu",
@@ -175,7 +175,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/pelita_perunggu.webp",
     "bab": "bab-27",
     "paragraf": 49,
-    "isi": "Di tengah alun-alun, di atas sebuah penyangga batu setinggi dada, berdiri sebuah pelita perunggu besar, seluas baskom, dengan sumbu tunggal. Seorang pendeta memercikkan api dari Candi Sela Wangi ke atas sumbu itu."
+    "isi": "Perunggu adalah campuran tembaga dan timah, bahan yang juga dipakai untuk membuat gong. Dalam upacara Wening Jagad, kraton menyalakan seribu pelita, masing-masing untuk satu penghuni yang sudah wafat. Di alun-alun jumlahnya dibalik: satu pelita untuk semua orang yang tidak punya nama di catatan mana pun. Minyaknya datang dari rakyat, jadi tidak ada yang bisa mengaku memilikinya."
   },
   {
     "id": "kunci_perunggu",
@@ -183,7 +183,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/kunci_perunggu.webp",
     "bab": "bab-28",
     "paragraf": 21,
-    "isi": "Ki Juru Kunci muncul dari bayangan gerbang itu, mengenakan kain sederhana dan membawa sebuah gelung kunci perunggu yang lebih besar dari tubuh seorang anak."
+    "isi": "Kunci keputren di dunia atas terbuat dari besi, dan sudah beberapa kali berpindah tangan. Yang ini dari perunggu, yang tidak berkarat seperti besi, dan pemegangnya belum pernah berganti sejak Giriwangi belum punya ratu. Kunci besi menjaga siapa yang boleh masuk ke sebuah rumah. Kunci ini tidak perlu memilih, sebab pada akhirnya semua orang akan sampai ke gerbangnya."
   },
   {
     "id": "serat_pati",
@@ -191,7 +191,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/serat_pati.webp",
     "bab": "bab-28",
     "paragraf": 99,
-    "isi": "Di ruang arsip kedhaton, sebuah ruangan bundar tanpa langit-langit yang dindingnya penuh lontar-lontar yang berpendar, ia diperkenalkan dengan <em>Serat Pati</em>, catatan setiap jiwa yang pernah melewati gerbang itu. Jutaan nama. Ribuan generasi. Ia membaca satu halaman secara acak, dan menemukan nama seorang petani dari Dukuh Wanasari yang meninggal pada usia delapan puluh tahun, dengan sebuah catatan kecil di pinggir: <em>Menyisihkan sebutir nasi untuk burung gereja setiap pagi.</em>",
+    "isi": "Di Giriwangi, orang dicatat menurut jabatan, dan namanya bisa dicoret kalau ia dianggap bersalah. Catatan di Kedhaton Pati tidak mengenal keduanya. Raja dan petani ditulis dalam kitab yang sama. Yang dianggap perlu diingat pun berbeda: kebiasaan kecil yang mungkin tidak pernah dilihat tetangganya. Untuk banyak orang, inilah pertama kalinya hidup mereka ditulis oleh seseorang.",
     "serat": [
       "Menyisihkan sebutir nasi untuk burung gereja setiap pagi."
     ]
@@ -202,7 +202,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/pangruwating.webp",
     "bab": "bab-32",
     "paragraf": 3,
-    "isi": "Ia tak membawanya ke taman ini. Ia tahu persis apa yang ia bawa: tikar, kebaya itu, dan dirinya sendiri. Tetapi lontar itu ada di sana, terikat tali rami yang sudah menghitam, dengan sampul kayu yang permukaannya begitu tua sehingga seratnya hampir menjadi debu, dan dingin yang keluar darinya bukan dingin malam.",
+    "isi": "Ruwat berarti melepaskan seseorang dari nasib buruk atau kutukan, sedangkan wadhag adalah raga yang bisa disentuh. Lontar ini berasal dari rak terdalam ruang arsip Kedhaton Pati. Ada dua tulisan di dalamnya: aksara tua yang ditoreh kasar, dan terjemahan kecil yang rapi di pinggirnya. Nitya mengenali tulisan kedua itu dari daftar lumbung dan catatan dayang di keputren.",
     "serat": [
       "Pangruwating Wadhag. Penyucian bagi tubuh yang ditinggalkan.",
       "Bukan untuk manusia. Jangan dibacakan atas tubuh manusia mana pun. Tubuh manusia yang diangkat dari tanah hanya akan menjadi bangkai, dan yang dipanggil ke dalamnya bukan pemiliknya.",
@@ -223,7 +223,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/pelita_tujuh.webp",
     "bab": "bab-33",
     "paragraf": 4,
-    "isi": "Di sekeliling balai, ia menancapkan tujuh pelita tanah liat kecil pada tujuh titik, mengikuti lingkaran batu, masing-masing diisi minyak kelapa yang ia tuang sendiri dari kendi. Tak ada dupa. Lontar itu melarang kemenyan, melarang sesaji nasi, melarang segala yang pernah diletakkan orang di atas makam di Karang Wulung."
+    "isi": "Di pendapa kraton pernah ada tujuh pelita lain, dinyalakan agar para leluhur menyaksikan sebuah nama dilepaskan. Tujuh yang ini dipasang untuk memanggil nama itu pulang. Bahannya tanah liat, jenis yang ada di dapur siapa saja. Kemenyan dan sesaji sengaja tidak dipakai, karena keduanya untuk orang yang sudah diikhlaskan pergi. Letaknya melingkar, tanpa depan dan tanpa belakang."
   },
   {
     "id": "lontar_jaga",
@@ -231,7 +231,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/lontar_jaga.webp",
     "bab": "bab-44",
     "paragraf": 15,
-    "isi": "Nyai Rukmini mangkat pada musim kemarau tahun ketujuh belas pemerintahan, di atas bangku rendahnya di lorong terdalam keputren, dengan lontar jaga terbuka di pangkuan dan kalam masih di tangan. Baris terakhir yang ia tulis selesai sampai ke titiknya.",
+    "isi": "Aturan keputren meminta seorang perempuan yang tinggal di dalam untuk mencatat siapa yang lewat pada malam hari. Waktunya mengikuti kentongan. Selama tujuh belas tahun, isi lontar ini hampir tidak berubah. Semua yang tertulis memang terjadi, hanya saja tidak semua yang terjadi ditulis. Orang yang membacanya kelak akan mengira malam-malam itu sepi, dan memang itulah gunanya.",
     "serat": [
       "Kentongan kedua. Kanjeng Ratu Giriwangi lewat. Memeriksa bangsal-bangsal tertutup di sayap terdalam. Kembali sebelum fajar.",
       "Kanjeng Ratu kembali. Tak ada yang perlu dilaporkan."
@@ -243,7 +243,7 @@ window.BUKTI = [
     "gambar": "assets/images/bukti/sisir.webp",
     "bab": "bab-45",
     "paragraf": 47,
-    "isi": "Pada tahun kesembilan, pada suatu malam di musim kemarau, Nitya menjatuhkan sisir gading itu untuk kedua kalinya dalam satu malam, dan ketika ia membungkuk untuk mengambilnya, ia tidak langsung bisa berdiri lagi."
+    "isi": "Gading menguning perlahan bila sering dipegang, jadi warnanya mencatat berapa lama ia dipakai. Sisir ini pernah diberikan, disita, lalu dikembalikan. Dulu Ardhya memakainya untuk merapikan rambut seorang putri sampai putri itu tertidur. Sekarang tugasnya bertukar. Rambut yang disisir tetap hitam, sementara tangan yang memegangnya terus menua. Gigi sisirnya masih rapat, tetapi jari pemegangnya mulai kaku."
   }
 ];
 

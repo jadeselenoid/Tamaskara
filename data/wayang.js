@@ -3,11 +3,11 @@ window.WAYANG = [
     id: "ardhya",
     nama: "Ardhya Prameswari",
     sebutan: "Putri sulung yang dibuang",
-    gambar: "assets/images/wayang/01-Ardhya-Prameswari.webp?v=8",
+    gambar: "assets/images/wayang/01-Ardhya-Prameswari.webp?v=13",
     rupa: {
       nama: "Ratu Kidul",
       sebutan: "Pemimpin Sekar Pati",
-      gambar: "assets/images/wayang/03-Ratu-Kidul.webp?v=8",
+      gambar: "assets/images/wayang/03-Ratu-Kidul.webp?v=13",
       isi: "Wujud Ardhya di hadapan orang-orang lapar di selatan. Di balik topeng perak ia menjadi penguasa yang diikuti ratusan orang dan hanya muncul pada malam purnama.",
       muncul: [["bab-03", 86], ["bab-11", 34], ["bab-20", 54]]
     },
@@ -29,7 +29,7 @@ window.WAYANG = [
     id: "nitya",
     nama: "Suma Nitya Maisyadipa",
     sebutan: "Putri Giriwangi",
-    gambar: "assets/images/wayang/02-Suma-Nitya-Maisyadipa.webp?v=8",
+    gambar: "assets/images/wayang/02-Suma-Nitya-Maisyadipa.webp?v=13",
     muncul: ["prolog", 27],
     isi: "Putri bungsu Prabu Dharmakusuma, lahir dari permaisuri ketika semua orang sudah berhenti berharap.",
     terungkap: [
@@ -45,7 +45,7 @@ window.WAYANG = [
     id: "mayangsari",
     nama: "Rara Mayangsari",
     sebutan: "Penari yang menjadi selir",
-    gambar: "assets/images/wayang/04-Rara-Mayangsari.webp?v=8",
+    gambar: "assets/images/wayang/04-Rara-Mayangsari.webp?v=13",
     muncul: ["prolog", 7],
     isi: "Penari dari dukuh tak bernama yang memikat raja, lalu diangkat menjadi selir karena diharapkan memberi keturunan.",
     terungkap: [
@@ -58,7 +58,7 @@ window.WAYANG = [
     id: "tamaskara",
     nama: "Sang Hyang Tamaskara",
     sebutan: "Dewa yang dilarang disebut",
-    gambar: "assets/images/wayang/05-Sang-Hyang-Tamaskara.webp?v=8",
+    gambar: "assets/images/wayang/05-Sang-Hyang-Tamaskara.webp?v=13",
     muncul: ["prolog", 16],
     isi: "Dewa gelap yang namanya dilarang sejak zaman leluhur. Ia tidak berbicara dengan suara, dan selalu menagih apa yang pernah dijanjikan kepadanya.",
     terungkap: [
@@ -71,7 +71,7 @@ window.WAYANG = [
     id: "dharmakusuma",
     nama: "Prabu Dharmakusuma Wirantaka",
     sebutan: "Raja Giriwangi",
-    gambar: "assets/images/wayang/06-Prabu-Dharmakusuma-Wirantaka.webp?v=8",
+    gambar: "assets/images/wayang/06-Prabu-Dharmakusuma-Wirantaka.webp?v=13",
     muncul: ["prolog", 2],
     isi: "Raja yang sepuluh tahun menanti keturunan. Di balik wibawanya ia seorang penakut, dan setiap kali takut, ia memilih menyingkirkan masalahnya.",
     terungkap: [
@@ -85,7 +85,7 @@ window.WAYANG = [
     id: "anggara",
     nama: "Anggara",
     sebutan: "Tabib termuda keraton",
-    gambar: "assets/images/wayang/07-Anggara.webp?v=8",
+    gambar: "assets/images/wayang/07-Anggara.webp?v=13",
     muncul: ["bab-03", 11],
     isi: "Tabib muda yang rupawan dan lembut. Ia menjaga Ardhya tanpa banyak bertanya dan selalu mengingatkannya supaya makan.",
     terungkap: [
@@ -96,7 +96,7 @@ window.WAYANG = [
     id: "candrasa",
     nama: "Resi Candrasa",
     sebutan: "Pendeta agung",
-    gambar: "assets/images/wayang/08-Resi-Candrasa.webp?v=8",
+    gambar: "assets/images/wayang/08-Resi-Candrasa.webp?v=13",
     muncul: ["bab-08", 20],
     isi: "Pemimpin para pendeta Giriwangi yang matanya hampir selalu setengah terpejam. Ia sedikit bicara, tetapi hampir tidak ada yang luput darinya.",
     terungkap: [
@@ -108,7 +108,7 @@ window.WAYANG = [
     id: "nyaiageng",
     nama: "Nyai Ageng Sekarwati",
     sebutan: "Abdi tertua keputren",
-    gambar: "assets/images/wayang/09-Nyai-Ageng-Sekarwati.webp?v=8",
+    gambar: "assets/images/wayang/09-Nyai-Ageng-Sekarwati.webp?v=13",
     muncul: ["bab-09", 72],
     isi: "Abdi tertua yang dahulu melayani permaisuri dan memegang kunci keputren. Ia menyayangi Nitya seperti cucu sendiri.",
     terungkap: [
@@ -121,7 +121,7 @@ window.WAYANG = [
     id: "rukmini",
     nama: "Nyai Rukmini",
     sebutan: "Dayang senior keputren",
-    gambar: "assets/images/wayang/10-Nyai-Rukmini.webp?v=8",
+    gambar: "assets/images/wayang/10-Nyai-Rukmini.webp?v=13",
     muncul: ["bab-13", 16],
     isi: "Dayang yang kaku, teliti, dan patuh pada pakem. Ia menginginkan kunci keputren selama puluhan tahun, dan ia yang paling awal mencurigai Ardhya.",
     terungkap: [
@@ -134,7 +134,7 @@ window.WAYANG = [
     id: "wirakrama",
     nama: "Ki Patih Wirakrama",
     sebutan: "Patih Giriwangi",
-    gambar: "assets/images/wayang/11-Ki-Patih-Wirakrama.webp?v=8",
+    gambar: "assets/images/wayang/11-Ki-Patih-Wirakrama.webp?v=13",
     muncul: ["bab-01", 72],
     isi: "Patih tua yang membawa titah raja, yang baik maupun yang kotor. Hampir seluruh urusan keraton lewat di tangannya.",
     terungkap: [
@@ -146,7 +146,7 @@ window.WAYANG = [
     id: "prayoga",
     nama: "Rangga Prayoga",
     sebutan: "Rangga muda",
-    gambar: "assets/images/wayang/12-Rangga-Prayoga.webp?v=8",
+    gambar: "assets/images/wayang/12-Rangga-Prayoga.webp?v=13",
     muncul: ["bab-13", 44],
     isi: "Perwira muda yang memimpin rombongan lumbung kedua ke selatan dan membuktikan bahwa bantuan bisa sampai dengan utuh.",
     terungkap: [
@@ -159,7 +159,7 @@ window.WAYANG = [
     id: "tirtayasa",
     nama: "Adipati Tirtayasa",
     sebutan: "Adipati penghitung",
-    gambar: "assets/images/wayang/13-Adipati-Tirtayasa.webp?v=8",
+    gambar: "assets/images/wayang/13-Adipati-Tirtayasa.webp?v=13",
     muncul: ["bab-06", 92],
     isi: "Penguasa wilayah terkecil di Giriwangi. Ia selalu membawa buku catatan sendiri dan lebih percaya pada angka daripada pada kata-kata.",
     terungkap: [
@@ -171,7 +171,7 @@ window.WAYANG = [
     id: "surakalang",
     nama: "Ki Surakalang",
     sebutan: "Dalang desa",
-    gambar: "assets/images/wayang/14-Ki-Surakalang.webp?v=8",
+    gambar: "assets/images/wayang/14-Ki-Surakalang.webp?v=13",
     muncul: ["bab-03", 78],
     isi: "Dalang yang menggadaikan seluruh wayangnya demi obat istrinya, dan tetap kehilangan istrinya. Ia menjadi pengikut Sekar Pati.",
     terungkap: [
@@ -183,7 +183,7 @@ window.WAYANG = [
     id: "lastri",
     nama: "Nyi Lastri",
     sebutan: "Bidan tanah kapur",
-    gambar: "assets/images/wayang/15-Nyi-Lastri.webp?v=8",
+    gambar: "assets/images/wayang/15-Nyi-Lastri.webp?v=13",
     muncul: ["bab-03", 75],
     isi: "Bidan yang menolong kelahiran di dukuh-dukuh selatan. Bicaranya lugas, terutama soal lapar yang ia lihat setiap hari.",
     terungkap: [
@@ -195,7 +195,7 @@ window.WAYANG = [
     id: "wirayuda",
     nama: "Tumenggung Wirayuda",
     sebutan: "Pengelola gudang keraton",
-    gambar: "assets/images/wayang/16-Tumenggung-Wirayuda.webp?v=8",
+    gambar: "assets/images/wayang/16-Tumenggung-Wirayuda.webp?v=13",
     muncul: ["bab-11", 27],
     isi: "Pejabat bertubuh gemuk yang bertahun-tahun mengelola gudang keraton di kota pesisir. Nitya memercayainya memimpin rombongan lumbung pertama.",
     terungkap: [
@@ -207,7 +207,7 @@ window.WAYANG = [
     id: "sarpajati",
     nama: "Sarpa Jati",
     sebutan: "Utusan raja",
-    gambar: "assets/images/wayang/17-Sarpa-Jati.webp?v=8",
+    gambar: "assets/images/wayang/17-Sarpa-Jati.webp?v=13",
     muncul: ["bab-01", 99],
     isi: "Lelaki berwajah mudah dilupakan yang mengabdi dua puluh tahun dalam diam. Ia tidak pernah bertanya dan tidak pernah tersenyum.",
     terungkap: [
@@ -218,7 +218,7 @@ window.WAYANG = [
     id: "jurukunci",
     nama: "Ki Juru Kunci",
     sebutan: "Penjaga gerbang Kedhaton Pati",
-    gambar: "assets/images/wayang/18-Ki-Juru-Kunci.webp?v=8",
+    gambar: "assets/images/wayang/18-Ki-Juru-Kunci.webp?v=13",
     muncul: ["bab-28", 21],
     isi: "Lelaki tua bungkuk yang membawa gelung kunci perunggu. Ia menyambut setiap jiwa di gerbang orang mati dan sudah lama menunggu Ardhya.",
     terungkap: [
@@ -229,7 +229,7 @@ window.WAYANG = [
     id: "sumbaga",
     nama: "Sumbaga",
     sebutan: "Jiwa di gerbang Kedhaton Pati",
-    gambar: "assets/images/wayang/19-Sumbaga.webp?v=8",
+    gambar: "assets/images/wayang/19-Sumbaga.webp?v=13",
     muncul: ["bab-28", 11],
     isi: "Lelaki kurus berpipi cekung yang mencuri beras lumbung demi anaknya yang sakit. Anak itu tetap meninggal, dan ia sendiri mati di tangan Ardhya.",
     terungkap: [
@@ -240,7 +240,7 @@ window.WAYANG = [
     id: "jatmika",
     nama: "Raden Mas Jatmika",
     sebutan: "Putra Adipati Tirtayasa",
-    gambar: "assets/images/wayang/20-Raden-Mas-Jatmika.webp?v=8",
+    gambar: "assets/images/wayang/20-Raden-Mas-Jatmika.webp?v=13",
     muncul: ["bab-40", 68],
     isi: "Pengurus pembukuan pelabuhan yang tenang dan hemat bicara. Ia tidak pandai berkuda, tetapi setiap jawabannya pendek dan benar.",
     terungkap: [
@@ -252,7 +252,7 @@ window.WAYANG = [
     id: "mayang",
     nama: "Mayang",
     sebutan: "Putri Nitya",
-    gambar: "assets/images/wayang/21-Mayang.webp?v=8",
+    gambar: "assets/images/wayang/21-Mayang.webp?v=13",
     muncul: ["bab-42", 73],
     isi: "Putri tunggal Nitya dan Jatmika. Nama kecilnya dipilih Ardhya, diambil dari nama yang tidak boleh lagi diucapkan di keraton.",
     terungkap: [

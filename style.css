@@ -189,7 +189,7 @@ h1, h2, h3, h4 { font-family: var(--judul); font-weight: 600; line-height: 1.12;
 .pungkas .tbl small { font: 400 13px/1.3 var(--teks); opacity: .85; }
 .tamat { font: 700 34px var(--judul); }
 
-.bingkai { position: absolute; pointer-events: none; z-index: 4; border: var(--gb) solid transparent; border-image: url(assets/images/lontar/bingkai.webp?v=12) 140 / var(--gb); filter: drop-shadow(0 3px 5px #0009); }
+.bingkai { position: absolute; pointer-events: none; z-index: 4; border: var(--gb) solid transparent; border-image: url(assets/images/lontar/bingkai.webp?v=13) 140 / var(--gb); filter: drop-shadow(0 3px 5px #0009); }
 [data-mode=lontar] .ruang { padding: 2px 18px 6px; display: grid; place-items: center; overflow: hidden; }
 .lontar { position: relative; width: var(--hw); height: var(--hh); margin: var(--tp); user-select: text; }
 .lontar.loro { width: calc(var(--hw) * 2); }
@@ -200,7 +200,7 @@ h1, h2, h3, h4 { font-family: var(--judul); font-weight: 600; line-height: 1.12;
 .hal { position: relative; flex: none; width: var(--hw); height: var(--hh); }
 .tali { display: none; }
 .loro > .tali { display: block; position: absolute; z-index: 3; left: 50%; top: 0; bottom: 0; width: 7px; margin-left: -3.500px; pointer-events: none; background: repeating-linear-gradient(-38deg, #7d1a12 0 4px, #4a0c08 4px 7px); box-shadow: 0 0 5px #0009; }
-.loro > .tali::after { content: ''; position: absolute; left: 50%; top: 50%; width: 60px; height: 60px; translate: -50% -50%; background: url(assets/images/lontar/gelang.webp?v=12) center/contain no-repeat; filter: drop-shadow(0 3px 4px #0009); }
+.loro > .tali::after { content: ''; position: absolute; left: 50%; top: 50%; width: 60px; height: 60px; translate: -50% -50%; background: url(assets/images/lontar/gelang.webp?v=13) center/contain no-repeat; filter: drop-shadow(0 3px 4px #0009); }
 .kaca { position: absolute; left: var(--px); top: var(--pt); width: var(--cw); height: var(--ch); overflow: hidden; }
 .kaca.uji { visibility: hidden; }
 .kaca .isi { width: var(--cw); height: var(--ch); column-width: var(--cw); column-gap: var(--jarak); column-fill: auto; text-align: justify; orphans: 2; widows: 2; }
@@ -257,7 +257,7 @@ h1, h2, h3, h4 { font-family: var(--judul); font-weight: 600; line-height: 1.12;
 
 .kelir { overflow-y: auto; min-height: 0; display: grid; grid-auto-rows: max-content; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; align-content: start; padding: 4px 8px 12px 4px; }
 .kelir button { position: relative; isolation: isolate; display: block; overflow: hidden; border: 1px solid #8f704044; background: radial-gradient(ellipse at 50% 36%, #4a352380, transparent 72%), #14100cb8; transition: border-color .25s, background .25s; }
-.kelir button::before, .gbr-wong::before { content: ''; position: absolute; inset: 0; z-index: -1; background: url(assets/images/batik.svg?v=12) 50% 0 / 46px; opacity: .27; -webkit-mask-image: linear-gradient(#000 45%, transparent 92%); mask-image: linear-gradient(#000 45%, transparent 92%); }
+.kelir button::before, .gbr-wong::before { content: ''; position: absolute; inset: 0; z-index: -1; background: url(assets/images/batik.svg?v=13) 50% 0 / 46px; opacity: .27; -webkit-mask-image: linear-gradient(#000 45%, transparent 92%); mask-image: linear-gradient(#000 45%, transparent 92%); }
 .gbr-wong::before { background-size: 62px; opacity: .3; -webkit-mask-image: radial-gradient(ellipse 50% 50%, #000 45%, transparent); mask-image: radial-gradient(ellipse 50% 50%, #000 45%, transparent); }
 .kelir button:hover::before, .kelir [aria-current=true]::before { opacity: .32; }
 .kelir img, .gbr-wong img { filter: sepia(.34) saturate(.9) brightness(.92); -webkit-mask-image: linear-gradient(#000 68%, transparent 100%); mask-image: linear-gradient(#000 68%, transparent 100%); }

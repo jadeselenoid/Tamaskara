@@ -4,13 +4,22 @@ window.WAYANG = [
     nama: "Ardhya Prameswari",
     sebutan: "Putri sulung yang dibuang",
     gambar: "assets/images/wayang/01-Ardhya-Prameswari.webp?v=8",
+    rupa: {
+      nama: "Ratu Kidul",
+      sebutan: "Pemimpin Sekar Pati",
+      gambar: "assets/images/wayang/03-Ratu-Kidul.webp?v=8",
+      isi: "Wujud Ardhya di hadapan orang-orang lapar di selatan. Di balik topeng perak ia menjadi penguasa yang diikuti ratusan orang dan hanya muncul pada malam purnama.",
+      muncul: [["bab-03", 86], ["bab-11", 34], ["bab-20", 54]]
+    },
     muncul: ["prolog", 46],
     isi: "Putri sulung Prabu Dharmakusuma dari seorang selir. Gelarnya dicabut pada usia tujuh tahun karena kelahirannya dicurigai, lalu ia dikirim ke Karang Wulung bersama ibunya.",
     terungkap: [
       ["bab-02", 84, "Ia tumbuh miskin di tanah kapur, tenang dan pandai menyimpan perasaan. Kematian ibunya membuatnya berangkat ke Giriwangi untuk mencari jawaban."],
-      ["bab-03", 86, "Dialah perempuan bertopeng perak yang memimpin Sekar Pati. Siang ia melayani keraton sebagai sinden dan dayang, malam ia menjadi musuhnya."],
+      ["bab-03", 86, "Dialah Ratu Kidul, perempuan bertopeng perak yang memimpin Sekar Pati. Tidak seorang pun pengikutnya mengenal wajahnya."],
       ["bab-08", 91, "Ia mendekati keraton untuk membalas dendam, dan raja yang membuangnya mati oleh racunnya."],
+      ["bab-11", 34, "Siang ia melayani Nitya. Sebagai Ratu Kidul, ia datang menuntut keraton membayar tahun-tahun ketika tanah kapur dibiarkan kelaparan."],
       ["bab-15", 46, "Darahnya bukan darah raja. Ia putri Sang Hyang Tamaskara yang dititipkan di dunia manusia."],
+      ["bab-20", 54, "Topengnya dilepas di hadapan Nitya, dan rahasia itu berakhir di Istana Mati."],
       ["bab-26", 84, "Ia benar-benar menyayangi Nitya sebagai adik, dan menerima kematiannya dari tangan Nitya sendiri."],
       ["bab-31", 10, "Di dunia orang mati ia bertakhta sebagai Prameswari Kalaratri, ratu Kedhaton Pati."],
       ["bab-33", 165, "Panggilan Nitya membuatnya bangun kembali, sehingga ia hidup di antara dua dunia."]
@@ -30,19 +39,6 @@ window.WAYANG = [
       ["bab-33", 165, "Ia menempuh upacara terlarang untuk memanggil kakaknya pulang."],
       ["bab-44", 100, "Sesudah lama memerintah, ia menyerahkan takhta kepada putrinya dan hidup sederhana di Karang Wulung."],
       ["epilog-bagian-dua", 70, "Di Kedhaton Pati ia menjadi Kanjeng Ratu Rahina, yang mendengarkan cerita terakhir setiap jiwa."]
-    ]
-  },
-  {
-    id: "ratukidul",
-    nama: "Ratu Kidul",
-    sebutan: "Pemimpin Sekar Pati",
-    gambar: "assets/images/wayang/03-Ratu-Kidul.webp?v=8",
-    muncul: ["bab-03", 84],
-    isi: "Penguasa bertopeng perak yang diikuti orang-orang lapar di selatan. Ia hanya muncul pada malam purnama, dan tidak seorang pun pengikutnya mengenal wajahnya.",
-    terungkap: [
-      ["bab-03", 86, "Di balik topeng itu adalah Ardhya, yang menunggu waktunya untuk menagih keraton."],
-      ["bab-11", 34, "Ia datang sendiri ke hadapan Nitya dan menuntut keraton membayar tahun-tahun ketika tanah kapur dibiarkan kelaparan."],
-      ["bab-20", 54, "Topengnya dilepas di hadapan Nitya, dan rahasia itu berakhir di Istana Mati."]
     ]
   },
   {

@@ -137,6 +137,7 @@ window.BAB = [
     paragraf: 99,
     gambar: "istanamati",
     pembuka: "Ardhya terbangun pada hari keempat, dalam gelap, dengan lidah yang terasa seperti dilapisi abu.",
+    lontar: [52, 53, 54, 55, 56, 57],
     adegan: [[0, "keputren"], [41, "sendang"], [46, "istanamati"], [49, "keputren"], [84, "sendang"]]
   },
   {
@@ -177,6 +178,7 @@ window.BAB = [
     paragraf: 100,
     gambar: "karangwulung",
     pembuka: "Bulan purnama naik di atas bukit kapur tepat ketika Nitya meninggalkan rombongannya di Karang Kidul.",
+    lontar: [42, 43, 46, 47, 48, 51],
     adegan: [[0, "karangwulung"], [74, "keputren"]]
   },
   {
@@ -187,6 +189,7 @@ window.BAB = [
     paragraf: 110,
     gambar: "keputren",
     pembuka: "Nitya tiba di gerbang belakang keraton pada hari ketujuh, menjelang senja, dengan kuda yang hampir roboh dan seikat kantil layu yang masih terselip di sabuknya.",
+    lontar: [60],
     adegan: [[0, "keputren"], [86, "karangwulung"]]
   },
   {
@@ -277,6 +280,7 @@ window.BAB = [
     paragraf: 139,
     gambar: "gerbang",
     pembuka: "Nitya tidak membiarkan siapa pun menyentuhnya.",
+    nisan: [99, 101],
     adegan: [[0, "gunungseta"], [14, "balepemujaan"], [32, "pendapa"], [34, "alunalun"], [56, "balepemujaan"], [84, "karangwulung"], [104, "keputren"], [114, "gerbang"]]
   },
   {
@@ -327,6 +331,8 @@ window.BAB = [
     paragraf: 147,
     gambar: "balepemujaan",
     pembuka: "Nitya terbangun di tepi sendang dengan langit yang sudah menjadi ungu.",
+    lontar: [15, 16, 17, 19, 20, 21, 22, 23, 24, 25, 27, 28],
+    nisan: [107],
     adegan: [[0, "sendang"], [10, "keputren"], [49, "balepemujaan"], [74, "sendang"], [81, "reruntuhan"], [103, "karangwulung"], [144, "reruntuhan"]]
   },
   {
@@ -338,6 +344,7 @@ window.BAB = [
     gambar: "reruntuhan",
     pembuka: "Ia menyiapkan tempat itu sendiri selama tiga hari.",
     kertas: [40, 46],
+    lontar: [88, 97, 108, 121, 132],
     adegan: [[0, "reruntuhan"], [5, "balepusaka"], [36, "reruntuhan"]]
   },
   {
@@ -450,6 +457,7 @@ window.BAB = [
     paragraf: 104,
     gambar: "gerbang",
     pembuka: "Nyai Rukmini mangkat pada musim kemarau tahun ketujuh belas pemerintahan, di atas bangku rendahnya di lorong terdalam keputren, dengan lontar jaga terbuka di pangkuan dan kalam masih di tangan.",
+    lontar: [2, 15],
     adegan: [[0, "keputren"], [4, "gerbang"], [11, "keputren"], [18, "reruntuhan"], [50, "pendapa"], [78, "bangsalwungu"], [97, "reruntuhan"], [99, "karangwulung"]]
   },
   {

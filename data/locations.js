@@ -9,13 +9,13 @@ window.LOKASI = {
     ]
   },
   "padepokan": {
-    "nama": "Pedepokan",
+    "nama": "Padepokan",
     "gambar": "assets/images/lokasi/padepokan.webp",
     "swara": "kapur",
     "rona": "senja",
     "isi": [
-      "Perjalanan ke Pedepokan Wukir Sinom memakan tiga hari berjalan kaki, dan Mayangsari mengantarnya sampai ke gerbang bambu pedepokan itu dengan kaki yang bengkak dan tak sekali pun mengeluh. Ki Sarwasadhya memandang anak itu lama, lalu memandang ibunya lebih lama lagi, lalu berkata bahwa ia tak menerima bayaran berupa uang. Mayangsari menjawab bahwa ia memang tak punya uang. Lelaki tua itu mengangguk seolah jawaban itulah yang ia tunggu.",
-      "Pedepokan itu menerima siapa pun yang mau membayar dengan tenaga: menimba air, membelah kayu, menyapu halaman sebelum fajar. Di sana Ardhya belajar menulis aksara, menembang macapat, dan mengatur napas untuk kanuragan. Dan di sana pula, di ruang belakang yang hanya dibuka pada malam tertentu, ia belajar ilmu yang tak punya nama di tembok mana pun."
+      "Perjalanan ke Padepokan Wukir Sinom memakan tiga hari berjalan kaki, dan Mayangsari mengantarnya sampai ke gerbang bambu padepokan itu dengan kaki yang bengkak dan tak sekali pun mengeluh. Ki Sarwasadhya memandang anak itu lama, lalu memandang ibunya lebih lama lagi, lalu berkata bahwa ia tak menerima bayaran berupa uang. Mayangsari menjawab bahwa ia memang tak punya uang. Lelaki tua itu mengangguk seolah jawaban itulah yang ia tunggu.",
+      "Padepokan itu menerima siapa pun yang mau membayar dengan tenaga: menimba air, membelah kayu, menyapu halaman sebelum fajar. Di sana Ardhya belajar menulis aksara, menembang macapat, dan mengatur napas untuk kanuragan. Dan di sana pula, di ruang belakang yang hanya dibuka pada malam tertentu, ia belajar ilmu yang tak punya nama di tembok mana pun."
     ]
   },
   "gua": {
@@ -33,7 +33,7 @@ window.LOKASI = {
     "swara": "kapur",
     "rona": "wengi",
     "isi": [
-      "Istana tua di punggung bukit ditemukan pada musim kemarau tahun itu, oleh dua anak yang mengejar kambing. Pendapa yang tiangnya masih berdiri, atap yang tinggal rangka, lantai batu yang ditumbuhi rumput sampai sebetis. Orang dukuh hanya tahu bahwa bangunan itu bekas pesanggrahan raja-raja terdahulu yang sudah lama ditinggalkan, dan Ki Surakalang, yang seumur hidupnya bercerita tentang kerajaan-kerajaan yang tak pernah ada, menyebutnya Istana Mati pada hari pertama ia melihatnya. Nama itu melekat sebelum ada yang sempat mengusulkan nama lain."
+      "Istana tua di punggung bukit ditemukan pada musim kemarau tahun itu, oleh dua anak yang mengejar kambing. Pendapa yang tiangnya masih berdiri, atap yang tinggal rangka, lantai batu yang ditumbuhi rumput sampai sebetis. Tak ada orang dukuh yang tahu pasti siapa yang membangunnya atau kapan ditinggalkan, dan Ki Surakalang, yang seumur hidupnya bercerita tentang kerajaan-kerajaan yang tak pernah ada, menyebutnya Istana Mati pada hari pertama ia melihatnya. Nama itu melekat sebelum ada yang sempat mengusulkan nama lain."
     ]
   },
   "candi": {
@@ -43,7 +43,7 @@ window.LOKASI = {
     "rona": "wengi",
     "isi": [
       "Candi Sela Wangi berdiri di lereng utara, hitam dan tua, dengan bayangan yang menjulur panjang di bawah bulan purnama seperti tangan yang menunjuk.",
-      "Di jantung candi, di balik bilik gelap tempat Nitya dahulu bertapa, sebuah ruangan bundar, dengan lubang lebar di langit-langit yang membiarkan cahaya bulan jatuh lurus ke tengah lantai, menunggu mereka."
+      "Di dalam candi, sebuah ruangan bundar tanpa atap, dengan lubang lebar di langit-langit yang membiarkan cahaya bulan jatuh lurus ke tengah lantai, menunggu mereka."
     ]
   },
   "gunungseta": {
@@ -52,7 +52,7 @@ window.LOKASI = {
     "swara": "alas",
     "rona": "kabut",
     "isi": [
-      "Di Astana Gunung Seta, di lereng utara bukit yang selalu terselimut kabut, Resi Candrasa dan dua abdi tua menggelar hamparan kain putih di pelataran puncak, di depan cungkup tempat Prabu Dharmakusuma dan Ratu Sri Kusumawardani dimakamkan berdampingan. Di tengah hamparan itu, tepat menghadap timur, di tempat berkas matahari pertama akan jatuh, ditempatkan sebuah dhampar rendah berlapis kain putih. Di sampingnya, di atas bantalan beledu hitam, terbaring Kyai Wiranagara, keris pusaka Giriwangi, dengan warangka emas gelap dan hulu gading berukir naga."
+      "Di Astana Gunung Seta, di lereng utara bukit yang selalu terselimut kabut, Resi Candrasa dan dua abdi tua menggelar hamparan kain putih di pelataran puncak, di depan cungkup tempat Prabu Dharmakusuma dan Ratu Sri Kusumawardani dimakamkan berdampingan. Di tengah hamparan itu, tepat menghadap timur, di tempat berkas matahari pertama akan jatuh, ditempatkan sebuah dhampar rendah berlapis kain putih. Di sampingnya, di atas bantalan beludru hitam, terbaring Kyai Wiranagara, keris pusaka Giriwangi, dengan warangka emas gelap dan hulu gading berukir naga."
     ]
   },
   "pendapa": {
@@ -88,7 +88,7 @@ window.LOKASI = {
     "swara": "geni",
     "rona": "kencana",
     "isi": [
-      "Bale Penghadapan adalah ruangan segi enam yang lebih kecil dan lebih sunyi daripada pendapa agung, tempat para raja Giriwangi menerima tamu yang tak boleh dilihat rakyat. Dindingnya ditutupi lukisan tua tentang gunung dan sungai. Di tengahnya ada sebuah dhampar rendah, dan di kakinya terhampar tikar anyaman yang telah disiapkan bagi seorang tamu."
+      "Bale Penghadapan adalah ruangan segi enam yang lebih kecil dan lebih sunyi daripada pendapa agung, tempat para raja Giriwangi menerima tamu yang tak boleh dilihat rakyat. Dindingnya ditutupi lukisan tua tentang gunung dan sungai. Di tengahnya, sebuah dhampar rendah, dan di kakinya, hamparan tikar anyaman yang telah disiapkan bagi seorang tamu."
     ]
   },
   "balepemujaan": {
@@ -115,7 +115,7 @@ window.LOKASI = {
     "swara": "geni",
     "rona": "peteng",
     "isi": [
-      "Bale Pusaka dengan dua prajurit yang berganti pada bunyi kentungan ketiga."
+      "Bale Pusaka dengan dua prajurit yang berganti pada bunyi kentongan ketiga."
     ]
   },
   "keputren": {
@@ -152,7 +152,7 @@ window.LOKASI = {
     "swara": "geni",
     "rona": "wungu",
     "isi": [
-      "Di ujung lorong paling dalam keputren, lebih jauh daripada kamar tidurnya sendiri, ada sebuah pintu kayu yang catnya sudah mengelupas sampai ke serat. Nitya telah melewatinya ribuan kali seumur hidupnya dan tak pernah sekali pun membukanya karena sejak ia kecil pintu itu selalu tertutup, dan karena tak seorang pun pernah menyebutnya dalam kalimat yang butuh dijawab.",
+      "Di ujung lorong paling dalam keputren, lebih jauh daripada kamar tidurnya sendiri, ada sebuah pintu kayu yang catnya sudah mengelupas sampai ke serat. Nitya telah melewatinya ribuan kali seumur hidupnya dan tak pernah sekali pun membukanya, karena sejak ia kecil pintu itu selalu tertutup, dan karena tak seorang pun pernah menyebutnya dalam kalimat yang butuh dijawab.",
       "Bangsal Wungu. Begitu namanya di lontar bangunan, menurut Ki Patih, yang menyebutkannya dari ingatan tanpa bertanya mengapa ratunya ingin tahu."
     ]
   },
@@ -162,7 +162,7 @@ window.LOKASI = {
     "swara": "pati",
     "rona": "pati",
     "isi": [
-      "Ki Juru Kunci muncul dari bayangan gerbang itu, mengenakan kain sederhana dan membawa sebuah gelung kunci perunggu yang lebih besar daripada tubuh seorang anak."
+      "Ki Juru Kunci muncul dari bayangan gerbang itu, mengenakan kain sederhana dan membawa sebuah gelung kunci perunggu yang lebih besar dari tubuh seorang anak."
     ]
   },
   "kalipati": {
@@ -171,7 +171,7 @@ window.LOKASI = {
     "swara": "kali",
     "rona": "pati",
     "isi": [
-      "Siraman dilakukan di tepi Kali Pati, sungai kelabu yang mengalir tanpa riak di bawah tiang-tiang batu, oleh tujuh perempuan yang namanya tak pernah disebutkan dan wajahnya tak pernah benar-benar jelas, seolah mereka adalah ingatan dari tujuh orang yang telah lama dilupakan. Air sungai itu tak basah. Ia menyentuh kulit seperti kabut yang dingin, mengalir di rambut, di bahu, di punggung, dan di setiap tempat yang dilewatinya, Ardhya merasakan sesuatu terlepas, bukan luka atau dosa, melainkan sisa-sisa kecil dari dunia manusia, seperti debu yang tertinggal di pakaian setelah perjalanan jauh."
+      "Siraman dilakukan di tepi Kali Pati, sungai kelabu yang mengalir tanpa riak di bawah tiang-tiang batu, oleh tujuh perempuan yang namanya tak pernah disebutkan dan wajahnya tak pernah benar-benar jelas, seolah mereka adalah ingatan dari tujuh orang yang telah lama dilupakan. Air sungai itu tak basah. Ia menyentuh kulit sedingin kabut, mengalir di rambut, di bahu, di punggung, dan di mana ia lewat, Ardhya merasakan sesuatu terlepas, sisa-sisa kecil dari dunia manusia, seperti debu yang tertinggal di pakaian setelah perjalanan jauh."
     ]
   },
   "pintupertimbangan": {
@@ -199,7 +199,7 @@ window.LOKASI = {
     "swara": "pati",
     "rona": "pati",
     "isi": [
-      "Di ruang arsip <em>kedhaton</em>, sebuah ruangan bundar tanpa langit-langit yang dindingnya penuh lontar-lontar yang berpendar, ia diperkenalkan dengan <em>Serat Pati</em>, catatan setiap jiwa yang pernah melewati gerbang itu. Jutaan nama. Ribuan generasi. Ia membaca satu halaman secara acak, dan menemukan nama seorang petani dari Dukuh Wanasari yang meninggal pada usia delapan puluh tahun, dengan sebuah catatan kecil di pinggir: <em>Menyisihkan sebutir nasi untuk burung gereja setiap pagi.</em>"
+      "Di ruang arsip kedhaton, sebuah ruangan bundar tanpa langit-langit yang dindingnya penuh lontar-lontar yang berpendar, ia diperkenalkan dengan <em>Serat Pati</em>, catatan setiap jiwa yang pernah melewati gerbang itu. Jutaan nama. Ribuan generasi. Ia membaca satu halaman secara acak, dan menemukan nama seorang petani dari Dukuh Wanasari yang meninggal pada usia delapan puluh tahun, dengan sebuah catatan kecil di pinggir: <em>Menyisihkan sebutir nasi untuk burung gereja setiap pagi.</em>"
     ]
   },
   "serambi": {
@@ -208,7 +208,7 @@ window.LOKASI = {
     "swara": "pati",
     "rona": "pati",
     "isi": [
-      "Bukan dari sutra atau benang emas. Para penenun, ratusan jiwa yang duduk bersila di sepanjang serambi tak berujung, menarik benang-benang tipis dari udara, benang yang dipintal dari ingatan. Seorang tukang kayu menyumbangkan aroma serbuk gergaji dari rumahnya yang telah lama roboh. Seorang ibu menyumbangkan nyanyian pengantar tidur yang tak pernah selesai dinyanyikan. Seorang prajurit muda menyumbangkan suara ombak yang ia dengar sekali di pesisir ketika berumur dua belas tahun. Dan dari ribuan benang yang tak terlihat itu, di atas sebuah alat tenun besar sebesar rumah, terjalin sehelai dodot berwarna hitam yang berkilau seperti air malam, dengan sulaman perak yang tampak seperti bintang-bintang yang hampir padam."
+      "Bukan dari sutra atau benang emas. Para penenun, ratusan jiwa yang duduk bersila di sepanjang serambi tak berujung, menarik benang-benang tipis dari udara, benang yang dipintal dari ingatan. Seorang tukang kayu menyumbangkan aroma serbuk gergaji dari rumahnya yang telah lama roboh. Seorang ibu menyumbangkan nyanyian pengantar tidur yang tak pernah selesai dinyanyikan. Seorang prajurit muda menyumbangkan suara ombak yang ia dengar sekali di pesisir ketika berumur dua belas tahun. Dan dari ribuan benang yang tak terlihat itu, di atas sebuah alat tenun besar sebesar rumah, terjalin sehelai dodot berwarna hitam yang berkilau, dengan sulaman perak yang tampak seperti bintang-bintang yang hampir padam."
     ]
   },
   "lautpungkur": {
@@ -240,7 +240,7 @@ window.PETA = [
       },
       {
         "peta": "kraton",
-        "nama": "Keraton Giriwangi",
+        "nama": "Kraton Giriwangi",
         "x": 40.3,
         "y": 40.53
       },
@@ -268,7 +268,7 @@ window.PETA = [
   },
   {
     "id": "kraton",
-    "nama": "Keraton",
+    "nama": "Kraton",
     "gambar": "assets/images/peta/kraton.webp",
     "titik": [
       {

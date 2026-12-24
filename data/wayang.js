@@ -16,8 +16,8 @@ window.WAYANG = [
     terungkap: [
       ["bab-02", 84, "Ia tumbuh miskin di tanah kapur, tenang dan pandai menyimpan perasaan. Kematian ibunya membuatnya berangkat ke Giriwangi untuk mencari jawaban."],
       ["bab-03", 86, "Dialah Ratu Kidul, perempuan bertopeng perak yang memimpin Sekar Pati. Tidak seorang pun pengikutnya mengenal wajahnya."],
-      ["bab-08", 91, "Ia mendekati keraton untuk membalas dendam, dan raja yang membuangnya mati oleh racunnya."],
-      ["bab-11", 34, "Siang ia melayani Nitya. Sebagai Ratu Kidul, ia datang menuntut keraton membayar tahun-tahun ketika tanah kapur dibiarkan kelaparan."],
+      ["bab-08", 91, "Ia mendekati kraton untuk membalas dendam, dan raja yang membuangnya mati oleh racunnya."],
+      ["bab-11", 34, "Siang ia melayani Nitya. Sebagai Ratu Kidul, ia datang menuntut kraton membayar tahun-tahun ketika tanah kapur dibiarkan kelaparan."],
       ["bab-15", 46, "Darahnya bukan darah raja. Ia putri Sang Hyang Tamaskara yang dititipkan di dunia manusia."],
       ["bab-20", 54, "Topengnya dilepas di hadapan Nitya, dan rahasia itu berakhir di Istana Mati."],
       ["bab-26", 84, "Ia benar-benar menyayangi Nitya sebagai adik, dan menerima kematiannya dari tangan Nitya sendiri."],
@@ -34,7 +34,7 @@ window.WAYANG = [
     isi: "Putri bungsu Prabu Dharmakusuma, lahir dari permaisuri ketika semua orang sudah berhenti berharap.",
     terungkap: [
       ["bab-10", 96, "Ia naik takhta pada usia dua puluh dua tahun. Tegas di depan para pembesar, rapuh ketika sendirian, dan tidak mau menutup mata terhadap kelaparan di selatan."],
-      ["bab-17", 51, "Ia akhirnya tahu bahwa dayang yang paling ia percaya adalah kakak yang dihapus dari ingatan keraton."],
+      ["bab-17", 51, "Ia akhirnya tahu bahwa dayang yang paling ia percaya adalah kakak yang dihapus dari ingatan kraton."],
       ["bab-26", 84, "Dialah yang harus mengakhiri hidup Ardhya, orang yang paling ia sayangi."],
       ["bab-33", 165, "Ia menempuh upacara terlarang untuk memanggil kakaknya pulang."],
       ["bab-44", 100, "Sesudah lama memerintah, ia menyerahkan takhta kepada putrinya dan hidup sederhana di Karang Wulung."],
@@ -84,7 +84,7 @@ window.WAYANG = [
   {
     id: "anggara",
     nama: "Anggara",
-    sebutan: "Tabib termuda keraton",
+    sebutan: "Tabib termuda kraton",
     gambar: "assets/images/wayang/07-Anggara.webp?v=13",
     muncul: ["bab-03", 11],
     isi: "Tabib muda yang rupawan dan lembut. Ia menjaga Ardhya tanpa banyak bertanya dan selalu mengingatkannya supaya makan.",
@@ -136,7 +136,7 @@ window.WAYANG = [
     sebutan: "Patih Giriwangi",
     gambar: "assets/images/wayang/11-Ki-Patih-Wirakrama.webp?v=13",
     muncul: ["bab-01", 72],
-    isi: "Patih tua yang membawa titah raja, yang baik maupun yang kotor. Hampir seluruh urusan keraton lewat di tangannya.",
+    isi: "Patih tua yang membawa titah raja, yang baik maupun yang kotor. Hampir seluruh urusan kraton lewat di tangannya.",
     terungkap: [
       ["bab-09", 71, "Sesudah raja wafat, ia mengajari Nitya tata negara, termasuk wilayah yang dulu tidak boleh ia sentuh."],
       ["bab-36", 47, "Ia sadar ada yang disembunyikan ratunya dan memilih tidak bertanya. Di situlah kesetiaannya."]
@@ -187,19 +187,19 @@ window.WAYANG = [
     muncul: ["bab-03", 75],
     isi: "Bidan yang menolong kelahiran di dukuh-dukuh selatan. Bicaranya lugas, terutama soal lapar yang ia lihat setiap hari.",
     terungkap: [
-      ["bab-21", 46, "Ia gugur di Istana Mati ketika pasukan keraton menyerbu."],
+      ["bab-21", 46, "Ia gugur di Istana Mati ketika pasukan kraton menyerbu."],
       ["bab-29", 103, "Jiwanya ditemui Nitya di Kedhaton Pati, dan ia tidak menyalahkan ratunya."]
     ]
   },
   {
     id: "wirayuda",
     nama: "Tumenggung Wirayuda",
-    sebutan: "Pengelola gudang keraton",
+    sebutan: "Pengelola gudang kraton",
     gambar: "assets/images/wayang/16-Tumenggung-Wirayuda.webp?v=13",
     muncul: ["bab-11", 27],
-    isi: "Pejabat bertubuh gemuk yang bertahun-tahun mengelola gudang keraton di kota pesisir. Nitya memercayainya memimpin rombongan lumbung pertama.",
+    isi: "Pejabat bertubuh gemuk yang bertahun-tahun mengelola gudang kraton di kota pesisir. Nitya memercayainya memimpin rombongan lumbung pertama.",
     terungkap: [
-      ["bab-11", 31, "Ia menjual beras bantuan dan menawarkan dua gadis dukuh sebagai tambahan harga. Ratu Kidul membunuhnya dan membawa kepalanya ke keraton."],
+      ["bab-11", 31, "Ia menjual beras bantuan dan menawarkan dua gadis dukuh sebagai tambahan harga. Ratu Kidul membunuhnya dan membawa kepalanya ke kraton."],
       ["bab-29", 107, "Di Kedhaton Pati ia tertahan di depan cermin yang hanya memperlihatkan dirinya sendiri."]
     ]
   },
@@ -254,7 +254,7 @@ window.WAYANG = [
     sebutan: "Putri Nitya",
     gambar: "assets/images/wayang/21-Mayang.webp?v=13",
     muncul: ["bab-42", 73],
-    isi: "Putri tunggal Nitya dan Jatmika. Nama kecilnya dipilih Ardhya, diambil dari nama yang tidak boleh lagi diucapkan di keraton.",
+    isi: "Putri tunggal Nitya dan Jatmika. Nama kecilnya dipilih Ardhya, diambil dari nama yang tidak boleh lagi diucapkan di kraton.",
     terungkap: [
       ["bab-44", 20, "Ibunya menceritakan seluruh rahasia keluarga kepadanya, dan ia menyimpannya."],
       ["bab-44", 59, "Ia naik takhta sebagai Sri Maharani Maisyadipa Hayuningrat."],

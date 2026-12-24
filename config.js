@@ -3,7 +3,7 @@ window.CONFIG = {
   penulis: 'Vaneshia',
   anggitan: 'Novel anggitané Vaneshia',
   kutipan: ['“Aku sudah membayarnya.”', '“Hanya belum semuanya.”'],
-  versi: '13',
+  versi: '14',
   simpanan: 'kidung-tamaskara',
   folderNaskah: 'data/naskah/',
   sampul: {

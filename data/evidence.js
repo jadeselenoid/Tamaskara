@@ -64,6 +64,14 @@ window.BUKTI = [
     "isi": "Sehelai lontar panjang, bertinta emas, dengan tulisan para juru tulis keraton yang paling halus, dibungkus kain sutra dan diikat dengan pita merah. Isinya sopan dan tegas: Prabu Dharmakusuma Wirantaka, penguasa tanah Giriwangi dan seluruh wilayahnya, mengundang Ratu yang bertakhta di Selatan untuk menghadap dan berbincang di Bale Kencana mengenai tanah keraton, pada purnama berikutnya, dengan jaminan keselamatan atas nama leluhur."
   },
   {
+    "id": "buku_tirtayasa",
+    "nama": "Buku Catatan Adipati Tirtayasa",
+    "gambar": "assets/images/bukti/buku_tirtayasa.webp",
+    "bab": "bab-06",
+    "paragraf": 92,
+    "isi": "Adipati Tirtayasa menguasai wilayah paling kecil dari dua puluh tiga wilayah Giriwangi, dan ia satu-satunya pembesar yang selalu datang ke sidang membawa buku catatannya sendiri, dijilid dengan benang, dengan sampul kulit yang sudutnya telah mengelupas karena terlalu sering dibuka. Orang-orang menertawakannya di belakang punggungnya. Ia tidak pernah membalas karena ia terlalu sibuk menghitung."
+  },
+  {
     "id": "gelung_kunci",
     "nama": "Gelung Kunci Keputren",
     "gambar": "assets/images/bukti/gelung_kunci.webp",
@@ -143,6 +151,17 @@ window.BUKTI = [
     ]
   },
   {
+    "id": "serat_abdi_dalem",
+    "nama": "Serat Abdi Dalem",
+    "gambar": "assets/images/bukti/serat_abdi_dalem.webp",
+    "bab": "bab-18",
+    "paragraf": 61,
+    "isi": "Serat Abdi Dalem, sebuah lontar panjang yang mencatat nama setiap orang yang pernah mengabdi di Keraton Giriwangi sejak masa leluhur, dibentangkan di atas meja rendah di hadapannya. Di sampingnya, sebuah cawan tinta merah dan sebatang pena bambu.",
+    "serat": [
+      "Ardhya Prameswari, sinden utama, kemudian dayang Gusti Putri, kemudian Nyai Lurah Keputren."
+    ]
+  },
+  {
     "id": "keris",
     "nama": "Kyai Wiranagara",
     "gambar": "assets/images/bukti/keris.webp",
@@ -205,6 +224,18 @@ window.BUKTI = [
     "bab": "bab-33",
     "paragraf": 4,
     "isi": "Di sekeliling balai, ia menancapkan tujuh pelita tanah liat kecil pada tujuh titik, mengikuti lingkaran batu, masing-masing diisi minyak kelapa yang ia tuang sendiri dari kendi. Tak ada dupa. Lontar itu melarang kemenyan, melarang sesaji nasi, melarang segala yang pernah diletakkan orang di atas makam di Karang Wulung."
+  },
+  {
+    "id": "lontar_jaga",
+    "nama": "Lontar Jaga Keputren",
+    "gambar": "assets/images/bukti/lontar_jaga.webp",
+    "bab": "bab-44",
+    "paragraf": 15,
+    "isi": "Nyai Rukmini mangkat pada musim kemarau tahun ketujuh belas pemerintahan, di atas bangku rendahnya di lorong terdalam keputren, dengan lontar jaga terbuka di pangkuan dan kalam masih di tangan. Baris terakhir yang ia tulis selesai sampai ke titiknya.",
+    "serat": [
+      "Kentungan kedua. Kanjeng Ratu Giriwangi lewat. Memeriksa bangsal-bangsal tertutup di sayap terdalam. Kembali sebelum fajar.",
+      "Kanjeng Ratu kembali. Tak ada yang perlu dilaporkan."
+    ]
   },
   {
     "id": "sisir",

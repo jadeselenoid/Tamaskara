@@ -5,7 +5,7 @@ window.LOKASI = {
     "swara": "kapur",
     "rona": "senja",
     "isi": [
-      "Tak ada yang berubah. Jalan setapak masih berdebu putih. Pohon jati kerdil di pinggir dukuh masih melengkung ke arah yang sama. Rumah rumbia di ujung jalan masih berdiri, hanya lebih miring, seperti seseorang yang terlalu lama menahan beban di satu bahu."
+      "Dalam bahasa Jawa, karang bisa berarti batu dan wulung berarti hitam kebiruan. Tanah kapur sulit menyimpan air: hujan meresap lewat celah batu dan mengalir jauh di bawah kaki. Karena itu dukuh ini tetap haus walaupun hujan turun. Singkong bertahan karena tidak banyak meminta. Mungkin itu sebabnya raja memilihnya: tidak ada orang kraton yang punya alasan untuk lewat."
     ]
   },
   "padepokan": {
@@ -14,8 +14,7 @@ window.LOKASI = {
     "swara": "kapur",
     "rona": "senja",
     "isi": [
-      "Perjalanan ke Padepokan Wukir Sinom memakan tiga hari berjalan kaki, dan Mayangsari mengantarnya sampai ke gerbang bambu padepokan itu dengan kaki yang bengkak dan tak sekali pun mengeluh. Ki Sarwasadhya memandang anak itu lama, lalu memandang ibunya lebih lama lagi, lalu berkata bahwa ia tak menerima bayaran berupa uang. Mayangsari menjawab bahwa ia memang tak punya uang. Lelaki tua itu mengangguk seolah jawaban itulah yang ia tunggu.",
-      "Padepokan itu menerima siapa pun yang mau membayar dengan tenaga: menimba air, membelah kayu, menyapu halaman sebelum fajar. Di sana Ardhya belajar menulis aksara, menembang macapat, dan mengatur napas untuk kanuragan. Dan di sana pula, di ruang belakang yang hanya dibuka pada malam tertentu, ia belajar ilmu yang tak punya nama di tembok mana pun."
+      "Wukir berarti gunung. Sinom adalah daun muda pohon asam, juga nama tembang macapat yang bercerita tentang masa remaja. Nama itu cocok untuk tempat anak-anak dititipkan sampai dewasa. Padepokan mengajarkan aksara, tembang, dan olah tubuh sekaligus, dan muridnya tinggal bersama guru. Dari Karang Wulung jaraknya tiga hari ke arah timur, cukup jauh untuk membuat seorang anak belajar tidak menunggu dijemput."
     ]
   },
   "gua": {
@@ -24,7 +23,7 @@ window.LOKASI = {
     "swara": "geni",
     "rona": "wengi",
     "isi": [
-      "Gua itu bukan gua biasa. Dindingnya yang kapur dipenuhi aksara yang tak ia kenal, tetapi ia bisa membacanya dengan cara yang tak bisa ia jelaskan. Di tengahnya, ada sebuah altar tua dari batu hitam, dan di atas altar itu, satu nama terukir ribuan kali dalam lingkaran yang tak berujung. <em>Tamaskara.</em>"
+      "Gua kapur dibentuk oleh air yang mengikis batu selama ribuan tahun. Aneh rasanya menemukan jejak sebanyak itu di wilayah yang orangnya kekurangan air. Dinding kapur juga memantulkan bunyi, jadi satu suara pelan bisa terdengar seperti jawaban. Nama yang terukir di altarnya dilarang diucapkan di kraton. Di sini nama itu tetap terbaca, tujuh hari perjalanan jauhnya dari orang-orang yang melarangnya."
     ]
   },
   "istanamati": {
@@ -33,7 +32,7 @@ window.LOKASI = {
     "swara": "kapur",
     "rona": "wengi",
     "isi": [
-      "Istana tua di punggung bukit ditemukan pada musim kemarau tahun itu, oleh dua anak yang mengejar kambing. Pendapa yang tiangnya masih berdiri, atap yang tinggal rangka, lantai batu yang ditumbuhi rumput sampai sebetis. Tak ada orang dukuh yang tahu pasti siapa yang membangunnya atau kapan ditinggalkan, dan Ki Surakalang, yang seumur hidupnya bercerita tentang kerajaan-kerajaan yang tak pernah ada, menyebutnya Istana Mati pada hari pertama ia melihatnya. Nama itu melekat sebelum ada yang sempat mengusulkan nama lain."
+      "Selatan dikenal sebagai wilayah termiskin, tetapi di punggung bukitnya berdiri bangunan yang hanya sanggup didirikan orang berkuasa. Tidak ada prasasti dan tidak ada silsilah yang mengaku memilikinya. Namanya pun bukan nama asli, hanya sebutan dari seorang dalang. Bagi orang yang tidak punya apa-apa, istana tanpa pemilik adalah undangan. Tidak ada yang bisa mengusir mereka dari tempat yang sudah dilupakan."
     ]
   },
   "candi": {
@@ -42,8 +41,7 @@ window.LOKASI = {
     "swara": "alas",
     "rona": "wengi",
     "isi": [
-      "Candi Sela Wangi berdiri di lereng utara, hitam dan tua, dengan bayangan yang menjulur panjang di bawah bulan purnama seperti tangan yang menunjuk.",
-      "Di dalam candi, sebuah ruangan bundar tanpa atap, dengan lubang lebar di langit-langit yang membiarkan cahaya bulan jatuh lurus ke tengah lantai, menunggu mereka."
+      "Sela adalah kata lama untuk batu, jadi namanya kurang lebih berarti batu yang harum. Calon penguasa bertapa di sini sebelum naik takhta, tanpa makanan, lampu, atau teman bicara. Tujuannya sederhana dan berat: orang yang akan memerintah banyak orang harus lebih dulu tahan berhadapan dengan dirinya sendiri. Api suci untuk upacara besar kraton juga dibawa dari candi ini."
     ]
   },
   "gunungseta": {
@@ -52,7 +50,7 @@ window.LOKASI = {
     "swara": "alas",
     "rona": "kabut",
     "isi": [
-      "Di Astana Gunung Seta, di lereng utara bukit yang selalu terselimut kabut, Resi Candrasa dan dua abdi tua menggelar hamparan kain putih di pelataran puncak, di depan cungkup tempat Prabu Dharmakusuma dan Ratu Sri Kusumawardani dimakamkan berdampingan. Di tengah hamparan itu, tepat menghadap timur, di tempat berkas matahari pertama akan jatuh, ditempatkan sebuah dhampar rendah berlapis kain putih. Di sampingnya, di atas bantalan beludru hitam, terbaring Kyai Wiranagara, keris pusaka Giriwangi, dengan warangka emas gelap dan hulu gading berukir naga."
+      "Astana berarti tempat peristirahatan raja, dan seta berarti putih, warna kabut yang hampir selalu menutupinya. Raja-raja dimakamkan di tempat tinggi supaya dianggap dekat dengan leluhur. Tangga batunya membuat setiap peziarah harus mendaki, siapa pun dia. Yang menjaga makam ini satu keluarga secara turun-temurun. Raja boleh berganti nama dan aturan, sedangkan juru kuncinya mewarisi tugas yang sama."
     ]
   },
   "pendapa": {
@@ -61,7 +59,7 @@ window.LOKASI = {
     "swara": "geni",
     "rona": "kencana",
     "isi": [
-      "Di pendapa agung, tujuh puluh tujuh anak tangga batu naik ke sebuah lantai yang diterangi cahaya dari atap terbuka. Dan di puncaknya, bertengger di atas panggung bertingkat tujuh, berdiri Dhampar Kencana: singgasana Giriwangi yang diukir dari kayu jati tertua di seluruh kerajaan, dilapisi emas tipis, dengan sepasang naga yang menjulang di kedua sisi sandarannya."
+      "Rumah besar Jawa selalu punya pendapa, ruang terbuka di bagian depan untuk menerima orang banyak. Di kraton, ruang itu dibuat sangat tinggi: ada tujuh puluh tujuh anak tangga batu sebelum lantainya. Orang yang menghadap akan tiba dengan napas pendek, dan mungkin memang itu maksudnya. Di sini raja menjamu, menghukum, dan mengangkat orang, sering kali di hadapan penonton yang sama."
     ]
   },
   "alunalun": {
@@ -70,7 +68,7 @@ window.LOKASI = {
     "swara": "wengi",
     "rona": "wengi",
     "isi": [
-      "Di tengah alun-alun, di atas sebuah penyangga batu setinggi dada, berdiri sebuah pelita perunggu besar, seluas baskom, dengan sumbu tunggal. Seorang pendeta memercikkan api dari Candi Sela Wangi ke atas sumbu itu."
+      "Lapangan di depan kraton ini adalah tempat raja dan rakyat bisa saling melihat. Dalam tradisi Jawa ada kebiasaan bernama pepe: orang yang merasa diperlakukan tidak adil duduk berjemur di alun-alun sampai raja mau mendengarnya. Karena terbuka dari segala arah, tidak ada kedatangan yang bisa dirahasiakan di sini. Siapa pun yang memilih lewat jalan ini memang ingin disaksikan."
     ]
   },
   "balekencana": {
@@ -79,7 +77,7 @@ window.LOKASI = {
     "swara": "geni",
     "rona": "kencana",
     "isi": [
-      "Bale Kencana malam itu diterangi dua lilin. Di atas meja rendah terhidang sepiring buah, sepoci tuak ketan, dan dua cangkir perak. Raja duduk bersila di balik meja, jubahnya sederhana, wajahnya letih tanpa kemarahan."
+      "Bale berarti bangunan atau balai, kencana berarti emas. Diundang ke ruang jamuan ini adalah kehormatan, sehingga hampir mustahil ditolak. Di situlah letak bahayanya. Kalau raja meminta para penabuh, pengawal, dan patih menyingkir, yang ikut pergi adalah para saksi. Apa pun yang terjadi di dalam hanya akan diceritakan oleh orang yang keluar dari pintunya."
     ]
   },
   "balepenghadapan": {
@@ -88,7 +86,7 @@ window.LOKASI = {
     "swara": "geni",
     "rona": "kencana",
     "isi": [
-      "Bale Penghadapan adalah ruangan segi enam yang lebih kecil dan lebih sunyi daripada pendapa agung, tempat para raja Giriwangi menerima tamu yang tak boleh dilihat rakyat. Dindingnya ditutupi lukisan tua tentang gunung dan sungai. Di tengahnya, sebuah dhampar rendah, dan di kakinya, hamparan tikar anyaman yang telah disiapkan bagi seorang tamu."
+      "Urusan yang boleh diketahui rakyat dibawa ke pendapa agung. Sisanya dibicarakan di sini. Jendelanya dipasang tinggi, jadi cahaya bisa masuk tetapi orang di luar tidak bisa mengintip. Bentuk ruangnya kecil dan bersegi enam, membuat tamu dan tuan rumah duduk lebih dekat daripada yang nyaman. Di pendapa, takhta dilindungi oleh jarak. Di ruangan ini perlindungan itu hampir tidak ada."
     ]
   },
   "balepemujaan": {
@@ -97,7 +95,7 @@ window.LOKASI = {
     "swara": "geni",
     "rona": "kencana",
     "isi": [
-      "Prabu Dharmakusuma Wirantaka dibawa ke Bale Pemujaan dan dibaringkan di atas pembaringan batu putih, di bawah atap yang tiang-tiangnya dibalut kain mori."
+      "Di sinilah kraton berdoa, dan di sini pula penghuninya dimandikan untuk terakhir kali. Mori yang membalut tiangnya adalah kain putih polos, bahan yang sama dengan kain kafan. Tepat di bawah lantainya ada bilik batu tempat Mayangsari pernah dikurung. Selama lima tahun, orang bersembahyang di atas kepala seorang perempuan yang dipasung, dan upacara tetap berjalan seperti biasa."
     ]
   },
   "bilikbatu": {
@@ -106,7 +104,7 @@ window.LOKASI = {
     "swara": "watu",
     "rona": "peteng",
     "isi": [
-      "Nitya turun sendirian, tanpa pengawal, tanpa obor. Tangga batu menurun sembilan belas anak tangga, dan di dasarnya, di balik jeruji besi yang telah diperkuat, cahaya kuning lembut dari seribu cermin menyambutnya seperti napas yang tertahan."
+      "Letaknya di bawah bangunan suci kraton, sembilan belas anak tangga dari permukaan. Di tempat ini tidak ada siang, sehingga hari hanya bisa dihitung dari kapan makanan datang. Pasung mengunci kaki di antara dua balok kayu. Untuk seorang penari, hukuman itu mengambil hal yang paling ia miliki. Mereka takut pada tariannya, dan ketakutan itu yang membentuk ruangan ini."
     ]
   },
   "balepusaka": {
@@ -115,7 +113,7 @@ window.LOKASI = {
     "swara": "geni",
     "rona": "peteng",
     "isi": [
-      "Bale Pusaka dengan dua prajurit yang berganti pada bunyi kentongan ketiga."
+      "Tombak, keris, payung, mahkota, dan lontar aturan lama disimpan di satu tempat ini, dijaga siang dan malam. Pusaka tidak dianggap barang mati. Ia diberi nama, dimandikan dengan air kembang, dan hanya dikeluarkan pada hari tertentu. Kekuasaan raja tampak di pendapa, tetapi buktinya disimpan di sini. Yang hafal isinya justru para juru tulis dan penjaga, bukan orang yang memakainya."
     ]
   },
   "keputren": {
@@ -124,7 +122,7 @@ window.LOKASI = {
     "swara": "wengi",
     "rona": "senja",
     "isi": [
-      "Kamar tidur sang ratu berada di sayap terdalam keputren, di balik tiga lapis pintu yang kuncinya hanya dipegang oleh satu orang selain Nitya sendiri."
+      "Namanya berasal dari kata putri: bagian kraton tempat para perempuan tinggal, dari permaisuri sampai dayang. Mayangsari pernah punya kamar di sini, sebelum kraton berpura-pura ia tidak pernah ada. Dindingnya rapat dan lorongnya panjang, tetapi rahasia jarang bertahan lama, karena selalu ada orang yang membawa nampan, mengganti lilin, atau belum tidur. Yang tertutup di sini hanya pintunya."
     ]
   },
   "sendang": {
@@ -133,7 +131,7 @@ window.LOKASI = {
     "swara": "banyu",
     "rona": "wengi",
     "isi": [
-      "Jalan setapak di belakang taman keputren sudah ditumbuhi semak sejak lama. Sendangnya hitam dan tak beriak. Di baliknya, reruntuhan candi menjulang seperti tulang rahang raksasa yang patah. Dan di sana, di atas sebongkah batu, di tengah bekas lingkaran abu yang bahkan angin pun enggan menghapus, masih tampak noda cokelat kehitaman yang membentuk jejak telapak tangan seorang perempuan."
+      "Sendang adalah kolam yang diisi mata air. Di banyak dukuh, tempat seperti ini dirawat bersama untuk mandi, mengambil air, dan selamatan. Karena airnya hidup, permukaannya mestinya selalu bergerak sedikit. Yang ini diam sama sekali. Kraton tidak pernah menimbunnya, hanya melarang orang mendekat dan membiarkan semak menutup jalannya. Larangan yang tidak dijelaskan biasanya punya cerita."
     ]
   },
   "reruntuhan": {
@@ -142,8 +140,7 @@ window.LOKASI = {
     "swara": "banyu",
     "rona": "wengi",
     "isi": [
-      "Maka pada malam bulan mati, ketika seluruh istana tidur, ia menyelinap lewat pintu belakang taman keputren. Ia berjalan telanjang kaki melewati sendang tua yang dilarang didekati. Di balik sendang itu ada reruntuhan candi yang dipercaya telah ditinggalkan para dewa terang berabad-abad lalu.",
-      "Di sana, di atas batu yang masih menyimpan bau darah kering, Mayangsari berlutut."
+      "Candi didirikan sebagai rumah bagi yang disembah. Ketika pemujanya pergi, atapnya runtuh dan arcanya patah, tetapi tanahnya tetap tanah yang pernah menerima sesaji. Orang kraton percaya dewa-dewa terang sudah lama meninggalkan tempat ini. Mereka lupa bertanya apakah sesudah itu ada yang datang menempatinya. Jaraknya dari kamar para putri hanya sepanjang sebuah taman."
     ]
   },
   "bangsalwungu": {
@@ -152,8 +149,7 @@ window.LOKASI = {
     "swara": "geni",
     "rona": "wungu",
     "isi": [
-      "Di ujung lorong paling dalam keputren, lebih jauh daripada kamar tidurnya sendiri, ada sebuah pintu kayu yang catnya sudah mengelupas sampai ke serat. Nitya telah melewatinya ribuan kali seumur hidupnya dan tak pernah sekali pun membukanya, karena sejak ia kecil pintu itu selalu tertutup, dan karena tak seorang pun pernah menyebutnya dalam kalimat yang butuh dijawab.",
-      "Bangsal Wungu. Begitu namanya di lontar bangunan, menurut Ki Patih, yang menyebutkannya dari ingatan tanpa bertanya mengapa ratunya ingin tahu."
+      "Wungu adalah warna ungu. Dalam bahasa Jawa halus, kata yang sama juga berarti bangun dari tidur. Dulu ruangan ini tempat ibunda Nitya menenun, dan sejak ia wafat tidak ada yang sanggup memutuskan mau dipakai untuk apa. Pintunya dua, satu ke lorong dan satu ke taman yang ditutup. Untuk menyembunyikan sesuatu, ruangan yang sudah berhenti ditanyakan orang lebih aman daripada ruangan yang dijaga."
     ]
   },
   "gerbang": {
@@ -162,7 +158,7 @@ window.LOKASI = {
     "swara": "pati",
     "rona": "pati",
     "isi": [
-      "Ki Juru Kunci muncul dari bayangan gerbang itu, mengenakan kain sederhana dan membawa sebuah gelung kunci perunggu yang lebih besar dari tubuh seorang anak."
+      "Kedhaton berarti istana, dan pati berarti kematian. Gerbang istana di atas tanah dibangun untuk menahan orang: ada penjaga, sandi, dan pangkat yang diperiksa. Gerbang ini tidak menanyakan satu pun dari itu. Letaknya jauh di bawah kraton, lebih dalam daripada akar pohon dan dasar sendang. Orang Giriwangi berjalan di atasnya setiap hari tanpa tahu."
     ]
   },
   "kalipati": {
@@ -171,7 +167,7 @@ window.LOKASI = {
     "swara": "kali",
     "rona": "pati",
     "isi": [
-      "Siraman dilakukan di tepi Kali Pati, sungai kelabu yang mengalir tanpa riak di bawah tiang-tiang batu, oleh tujuh perempuan yang namanya tak pernah disebutkan dan wajahnya tak pernah benar-benar jelas, seolah mereka adalah ingatan dari tujuh orang yang telah lama dilupakan. Air sungai itu tak basah. Ia menyentuh kulit sedingin kabut, mengalir di rambut, di bahu, di punggung, dan di mana ia lewat, Ardhya merasakan sesuatu terlepas, sisa-sisa kecil dari dunia manusia, seperti debu yang tertinggal di pakaian setelah perjalanan jauh."
+      "Dalam adat Jawa, siraman dilakukan ketika hidup seseorang akan berubah, misalnya sebelum menikah atau sebelum dimakamkan. Di sungai ini siraman menandai perubahan terakhir. Sungai biasa membawa orang ke suatu tempat, tetapi tidak ada yang tahu ke mana Kali Pati mengalir. Yang dihanyutkan pun bukan kotoran, melainkan sisa beban yang masih dibawa dari kehidupan sebelumnya."
     ]
   },
   "pintupertimbangan": {
@@ -180,7 +176,7 @@ window.LOKASI = {
     "swara": "pati",
     "rona": "pati",
     "isi": [
-      "Mereka berjalan melewati Pintu Pertimbangan, sebuah gerbang tanpa daun pintu, dengan ribuan orang dalam antrean yang tak terhitung panjangnya, masing-masing berdiri sendirian menghadap sebuah cermin besar dari perunggu tua. Tak ada yang bersuara. Dan di antara antrean itu, seseorang berdiri paling dekat dengan cermin, dengan wajah yang tak mau dilihat Nitya terlalu lama."
+      "Sebelum ada kaca, orang bercermin pada perunggu yang digosok sampai mengilap. Bayangannya sedikit buram dan kemerahan, sehingga orang harus menatap lebih lama untuk mengenali dirinya. Di pintu ini tidak ada hakim yang membacakan putusan. Tidak ada pula daun pintu yang menahan siapa pun. Yang membuat antreannya panjang adalah mereka yang belum sanggup mengakui apa yang mereka lihat."
     ]
   },
   "pendapapati": {
@@ -189,8 +185,7 @@ window.LOKASI = {
     "swara": "pati",
     "rona": "pati",
     "isi": [
-      "Pendapa Kedhaton Pati lebih luas daripada yang dapat dimuat mata.",
-      "Tiang-tiangnya setinggi pohon, hitam dan berukir, dan di antaranya terbentang sebuah lantai yang memantulkan ribuan akar berpendar di atasnya, seolah berdiri di atas langit yang terbalik. Di tengah, di atas sebuah panggung bertingkat tujuh, berdiri dua dhampar batu hitam. Yang satu besar, terukir dengan ular-ular yang merayap dan sepasang mata yang tak berkedip di sandarannya. Dan yang kedua, lebih kecil, lebih ramping, dengan ukiran melati dan kantil dan bulan sabit, kosong, tak pernah diduduki, dengan debu tipis yang menutup alas kainnya."
+      "Susunannya mengingatkan pada pendapa di Giriwangi: panggungnya juga bertingkat tujuh. Bedanya, di atas sana hanya ada satu takhta, sedangkan di sini ada dua. Yang kecil dihiasi melati dan kantil, bunga yang di dunia atas dipakai untuk pengantin dan makam. Debu di alasnya menunjukkan bahwa kursi itu sudah lama disediakan untuk seseorang, dan selama itu pula tidak ada yang berani mencobanya."
     ]
   },
   "ruangarsip": {
@@ -199,7 +194,7 @@ window.LOKASI = {
     "swara": "pati",
     "rona": "pati",
     "isi": [
-      "Di ruang arsip kedhaton, sebuah ruangan bundar tanpa langit-langit yang dindingnya penuh lontar-lontar yang berpendar, ia diperkenalkan dengan <em>Serat Pati</em>, catatan setiap jiwa yang pernah melewati gerbang itu. Jutaan nama. Ribuan generasi. Ia membaca satu halaman secara acak, dan menemukan nama seorang petani dari Dukuh Wanasari yang meninggal pada usia delapan puluh tahun, dengan sebuah catatan kecil di pinggir: <em>Menyisihkan sebutir nasi untuk burung gereja setiap pagi.</em>"
+      "Lontar di dunia atas mudah dimakan serangga dan harus disalin ulang supaya isinya tidak hilang. Di ruangan ini tidak ada yang lapuk, jadi tidak ada satu nama pun yang perlu dipilih untuk diselamatkan. Tidak ada lampu, karena tulisannya sendiri yang bercahaya. Semakin banyak orang yang wafat, semakin terang ruangannya. Ini mungkin satu-satunya tempat di mana lupa tidak diizinkan masuk."
     ]
   },
   "serambi": {
@@ -208,7 +203,7 @@ window.LOKASI = {
     "swara": "pati",
     "rona": "pati",
     "isi": [
-      "Bukan dari sutra atau benang emas. Para penenun, ratusan jiwa yang duduk bersila di sepanjang serambi tak berujung, menarik benang-benang tipis dari udara, benang yang dipintal dari ingatan. Seorang tukang kayu menyumbangkan aroma serbuk gergaji dari rumahnya yang telah lama roboh. Seorang ibu menyumbangkan nyanyian pengantar tidur yang tak pernah selesai dinyanyikan. Seorang prajurit muda menyumbangkan suara ombak yang ia dengar sekali di pesisir ketika berumur dua belas tahun. Dan dari ribuan benang yang tak terlihat itu, di atas sebuah alat tenun besar sebesar rumah, terjalin sehelai dodot berwarna hitam yang berkilau, dengan sulaman perak yang tampak seperti bintang-bintang yang hampir padam."
+      "Kain tenun terbentuk dari dua arah benang: lungsi yang membujur dan pakan yang melintang. Kalau salah satunya dicabut, yang lain terurai. Para penenun di serambi ini bekerja dengan bahan yang tidak bisa dibeli, yaitu kenangan yang diberikan dengan sukarela. Kebanyakan berupa hal sepele, seperti bau atau bunyi. Ternyata itulah yang paling lama tinggal pada seseorang setelah hidupnya selesai."
     ]
   },
   "lautpungkur": {
@@ -217,7 +212,7 @@ window.LOKASI = {
     "swara": "kali",
     "rona": "pati",
     "isi": [
-      "Laut Pungkur tidak berombak. Ia hanya bergerak, pelan, naik dan turun seperti dada seseorang yang tidur, dan warnanya bukan hitam dan bukan pula warna mana pun yang punya nama. Di tepinya, di atas pasir yang tidak berbunyi ketika diinjak, berdiri beberapa sosok lain yang sedang mengucapkan sesuatu kepada air itu sebelum melangkah masuk."
+      "Pungkur berarti belakang. Ada tembang macapat bernama Pangkur yang sering diartikan sebagai saat orang mulai membelakangi urusan dunia, dan laut ini membawa arti yang sama. Letaknya di ujung kedhaton. Orang yang masuk ke airnya melepaskan semua ingatan, yang pahit dan yang manis sekaligus. Tidak ada yang dipaksa melangkah. Karena itu banyak yang berdiri dulu di tepinya, menyelesaikan sesuatu sebelum pergi."
     ]
   }
 };
